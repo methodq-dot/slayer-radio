@@ -4,7 +4,7 @@
       "date": "2026-11-29",
       "label": "Sun, 29 Nov 2026",
       "audioUrl": "./audio/2026-11-29.mp3",
-      "durationSec": 1858.09,
+      "durationSec": 1816.19,
       "segments": [
         {
           "id": "intro",
@@ -26,52 +26,52 @@
           "id": "news",
           "type": "news",
           "start": 20.23,
-          "end": 96.38,
+          "end": 148.56,
           "title": "International News Bulletin",
           "kicker": "02 · INTERNATIONAL NEWS",
           "heading": "6 Verified Stories",
-          "body": "From BBC World: Dozens killed in Myanmar military strikes on wedding venue and school. Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days. From Al Jazeera: Men in Vienna rally against violence towards women. Organisers say 2,500 people joined the rally, Austria's ",
+          "body": "From Al Jazeera: Australia’s Labor suffers landslide defeat in Victoria state election. The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold. From Al Jazeera: Police officer set on fire during Albania protests. Student-led anti-government protests in Albania escalated into vio",
           "meta": [
             {
-              "label": "BBC World",
-              "value": "Dozens killed in Myanmar military strikes on ",
-              "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+              "label": "Al Jazeera",
+              "value": "Australia’s Labor suffers landslide defeat in",
+              "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss"
             },
             {
               "label": "Al Jazeera",
-              "value": "Men in Vienna rally against violence towards ",
-              "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss"
+              "value": "Police officer set on fire during Albania pro",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss"
             },
             {
               "label": "Al Jazeera",
-              "value": "Can the US regain influence in the Sahel?",
-              "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss"
+              "value": "Electric scooter interrupts Polish football m",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss"
             },
             {
-              "label": "Al Jazeera",
-              "value": "Pilot ordered to abort landing as earthquake ",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
+              "label": "WHO News",
+              "value": "New WHO technical package to help countries i",
+              "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response"
             },
             {
-              "label": "Al Jazeera",
-              "value": "Iran war live: Tanker on fire in Hormuz as fi",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
+              "label": "WHO News",
+              "value": "COVID-19 disrupting mental health services in",
+              "url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey"
             },
             {
-              "label": "Al Jazeera",
-              "value": "Iran warns Iraq against becoming Trump’s ‘ins",
-              "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss"
+              "label": "WHO News",
+              "value": "Global partnership to make available 120 mill",
+              "url": "https://www.who.int/news/item/28-09-2020-global-partnership-to-make-available-120-million-affordable-quality-covid-19-rapid-tests-for-low--and-middle-income-countries"
             }
           ]
         },
         {
           "id": "m1",
           "type": "music",
-          "start": 96.38,
-          "end": 426.38,
-          "title": "Russian Folk: St. Stephens, 05/04/06",
+          "start": 148.56,
+          "end": 278.57,
+          "title": "Russian Folk: St. Stephens, 06/07/05",
           "kicker": "03 · MUSIC — RUSSIAN FOLK",
-          "heading": "St. Stephens, 05/04/06",
+          "heading": "St. Stephens, 06/07/05",
           "body": "Performed by Children of the Drone",
           "meta": [
             {
@@ -80,186 +80,186 @@
             },
             {
               "label": "Archive",
-              "value": "CoTD_050406",
-              "url": "https://archive.org/details/CoTD_050406"
+              "value": "CoTD_060705",
+              "url": "https://archive.org/details/CoTD_060705"
             }
           ]
         },
         {
           "id": "m2",
           "type": "music",
-          "start": 426.38,
-          "end": 648.01,
-          "title": "Bulgarian Folk: Seka Aleksić - Balkan",
+          "start": 278.57,
+          "end": 608.57,
+          "title": "Bulgarian Folk: BalkanRock - Kafa e \"kafane\"",
           "kicker": "04 · MUSIC — BULGARIAN FOLK",
-          "heading": "Seka Aleksić - Balkan",
-          "body": "Performed by Seka Aleksić",
+          "heading": "BalkanRock - Kafa e \"kafane\"",
+          "body": "Performed by balkanrock",
           "meta": [
             {
               "label": "Artist",
-              "value": "Seka Aleksić"
+              "value": "balkanrock"
             },
             {
               "label": "Archive",
-              "value": "seka-aleksic-balkan_202609",
-              "url": "https://archive.org/details/seka-aleksic-balkan_202609"
+              "value": "BalkanrockPuntataDel10Ottobre2014",
+              "url": "https://archive.org/details/BalkanrockPuntataDel10Ottobre2014"
             }
           ]
         },
         {
           "id": "m3",
           "type": "music",
-          "start": 648.01,
-          "end": 978.01,
-          "title": "Future Rave: オーディオギャラクシー vol.256",
+          "start": 608.57,
+          "end": 938.57,
+          "title": "Future Rave: ASOT 1101",
           "kicker": "05 · MUSIC — FUTURE RAVE",
-          "heading": "オーディオギャラクシー vol.256",
-          "body": "Performed by RAM RIDER",
+          "heading": "ASOT 1101",
+          "body": "Performed by Armin van Buuren",
           "meta": [
             {
               "label": "Artist",
-              "value": "RAM RIDER"
+              "value": "Armin van Buuren"
             },
             {
               "label": "Archive",
-              "value": "ag256",
-              "url": "https://archive.org/details/ag256"
+              "value": "asot-1101",
+              "url": "https://archive.org/details/asot-1101"
             }
           ]
         },
         {
           "id": "m4",
           "type": "music",
-          "start": 978.01,
-          "end": 1308.01,
-          "title": "Neurofunk: Kaiza_feat_Try_and_Error_-_Onchet_FISH010C_GOLD",
+          "start": 938.57,
+          "end": 1223.88,
+          "title": "Neurofunk: Dizkothyme A Little Green",
           "kicker": "06 · MUSIC — NEUROFUNK",
-          "heading": "Kaiza_feat_Try_and_Error_-_Onchet_FISH010C_GOLD",
-          "body": "Performed by Archive Artist",
+          "heading": "Dizkothyme A Little Green",
+          "body": "Performed by Dizkothyme",
           "meta": [
             {
               "label": "Artist",
-              "value": "Archive Artist"
+              "value": "Dizkothyme"
             },
             {
               "label": "Archive",
-              "value": "Kaiza_feat_Try_and_Error_-_Onchet_FISH010C_GOLD",
-              "url": "https://archive.org/details/Kaiza_feat_Try_and_Error_-_Onchet_FISH010C_GOLD"
+              "value": "cck035-dizkothyme",
+              "url": "https://archive.org/details/cck035-dizkothyme"
             }
           ]
         },
         {
           "id": "arts",
           "type": "events",
-          "start": 1308.01,
-          "end": 1355.98,
+          "start": 1223.88,
+          "end": 1274.86,
           "title": "Singapore Arts & Cultural Guide",
           "kicker": "07 · SINGAPORE ARTS",
           "heading": "5 Events This Week",
-          "body": "Upcoming K-Pop Concerts In Singapore In 2026 And 2027: Dates and Tickets - Harper's Bazaar Singapore (See official event page for ticket pricing) · 13 Upcoming Kids’ Theatre Shows, Musicals & Concerts In Singapore 2026 & 2027 - Sassy Mama Singapore (See official event page for ticket pricing) · 2026 F1 Singapore Concert Lineup, Tickets, S",
+          "body": "Upcoming Concerts And Festivals In Singapore: Dates, Venues And Tickets - Harper's Bazaar Singapore (See official event page for ticket pricing) · \"The Hayley Williams Show\" - The Star Performing Arts Centre (See official event page for ticket pricing) · Singapore events: Week of Nov 13 - https://www.tabla.com.sg/ (See official event page",
           "meta": [
             {
               "label": "SG Arts Listing",
-              "value": "Upcoming K-Pop Concerts In Singapore I (See official event page for ticket pricing)",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sdy1oRkMteXh3N1dOeWxJZWM5cHdpalMxYm1iOEJ3M2JodUd5YVlaM0Z3QnpWckRSQWtMNzhOTnB3dk9iSzZYOUZnNUU0UW5MTU1SWG9CSjk1bkY3OVlWTVFRUVZNV3c4MmU0T2VQQ1F2Rlp5?oc=5"
+              "value": "Upcoming Concerts And Festivals In Sin (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
             },
             {
               "label": "SG Arts Listing",
-              "value": "13 Upcoming Kids’ Theatre Shows, Music (See official event page for ticket pricing)",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6Qm9scFJ1WURRMnNKZnlNbTBRR25oVFl2UFd0eXBuQmEyN1lRVVl2QUtMcTBsQ2FYTXhqel9uZVBCWmY2Y0Q2QU41S19hSFZJWkhseGRoeW9kLW5Ca3FnWmlOczNSSVE5Y2NhdmR1Z3Ezdmxp?oc=5"
+              "value": "\"The Hayley Williams Show\" - The Star  (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hZXpMWUtjQTVOUUdKUWQ2X3JOVHpPS3dzREVRSFM4NThDX1N4RFRIVWpkZnM5MEIxblpGeUk0b3VrNS16NFFKWlhRdGhjWDJoaDNLNlZFYmZOQUlqTFlldXIwcw?oc=5"
             },
             {
               "label": "SG Arts Listing",
-              "value": "2026 F1 Singapore Concert Lineup, Tick (See official event page for ticket pricing)",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BdC1DXzZ5QkcyOUxIbW5wc3prWDNHNG5jdjJYSlpCbWJxWXc1ZFk2elZTQXVOWlhFRkN0aTBEc0w4TFppLVY0M2VjVVd6Z051TGxuSUxvaHE?oc=5"
+              "value": "Singapore events: Week of Nov 13 - htt (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZk9LYkYycFlfNjh6N2J2T2hGUU0wVUpvcjB3MXRvZU5IZTBWSFA2R1IxZTdHU0ZEc0VTV0VLNWhlbUt6SWJ4ZGZjblp5cnhHZkh3Umo4ZTM5eFpxdEppdHd1SEt6d0ttZ2ZwZDhmQmxXcFdKZkpGdw?oc=5"
             },
             {
               "label": "SG Arts Listing",
-              "value": "New Boyz Meraung – Live in Singapore - (See official event page for ticket pricing)",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1ak10UGQ0dVl3RkNKTmlvX01PNzBXbU9uMUFnRE90THI3cWZRbFhraVV5V3FoVjNmMERoSEZBMC10bDZSdXE0OXBBS05KVm9ITTZKRWpuUEx4SkhCVXhnRXpfTVVBTTgweVhJV0xCY2o?oc=5"
+              "value": "Singapore Art Week 2027: SEA’s Largest (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBhgFBVV95cUxNLWZQOE9SY21ld3dhV3pVUE1lQ3hseXN6a1NBN0piWkZybzFLQkpJcjVmNUFfbHBGVTJ4dFdfc2hhTXFZR08tTU43NXFITXZIOWROVnVOODJaSmhqUEwxQ3hQYUhqZXVIYWxtdWNRUnBPZUFFUW9PeVZqcC1WelhYbjRoeUZEQQ?oc=5"
             },
             {
               "label": "SG Arts Listing",
-              "value": "Guns N' Roses World Tour 2026 - The Ka (See official event page for ticket pricing)",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMS1jM1JpZmhEV3hYblUweFlnd210cjdjS01qbEx5QUxCMVdyN3Z3RXN1WlVSRGJKaklOYURiNGNKR0V0Ny1uVE0yNVlrZEpLaWpGdWlLVjNTeTR4Tko3ZFZ6djZBTGQwN0d5TTM1UVM5MExuSU5KdzhhMEpRZWRHR2NpRlVYNGM1SjRtTGRZMFA?oc=5"
+              "value": "Bruno Mars’ Singapore concert: Be on g (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM3R4NzNSWWNHbFZxU1NFZm53dEZkajBManR1TkN4Uy0tUXJkQ0ZGZ0FueU5PMGtYWEtqRTY3NFU3WFRYTG1HRUozT3YxLU1YRE5xYjNVSkY1MmJUeURBLXZzZVhpU3FGUzZWMzVrZF9iajNNbzZzbWdldmx1YTJLNXdzQTZ0Y0l4Mk9lSTdVbjhQNDVmVFVkZ0RLWnJZcFpnNG9SSk9UREZYYS1obGFIaHU5Si1xbFI0TDd2dHdma2xGbVBsUDVn?oc=5"
             }
           ]
         },
         {
           "id": "m5",
           "type": "music",
-          "start": 1355.98,
-          "end": 1685.98,
-          "title": "Cumbia: Joy Jazz - Güney'in Sesi 14. program - 20.03.2021",
+          "start": 1274.86,
+          "end": 1604.86,
+          "title": "Cumbia: 2014 28 07 AGRUPACION ILEGAL LOS IMPARCIALES SANGUCHE FM LA TRIBU",
           "kicker": "08 · MUSIC — CUMBIA",
-          "heading": "Joy Jazz - Güney'in Sesi 14. program - 20.03.2021",
-          "body": "Performed by Karaca Yiğit Pehlivanlı",
+          "heading": "2014 28 07 AGRUPACION ILEGAL LOS IMPARCIALES SANGUCHE FM LA TRIBU",
+          "body": "Performed by Cristian Estrella",
           "meta": [
             {
               "label": "Artist",
-              "value": "Karaca Yiğit Pehlivanlı"
+              "value": "Cristian Estrella"
             },
             {
               "label": "Archive",
-              "value": "guneyin-sesi-joy-jazz-14.-program-20-mart-2021",
-              "url": "https://archive.org/details/guneyin-sesi-joy-jazz-14.-program-20-mart-2021"
+              "value": "20142807AGRUPACIONILEGALLOSIMPARCIALESSANGUCHEFMLATRIBU",
+              "url": "https://archive.org/details/20142807AGRUPACIONILEGALLOSIMPARCIALESSANGUCHEFMLATRIBU"
             }
           ]
         },
         {
           "id": "m6",
           "type": "music",
-          "start": 1685.98,
-          "end": 1826.03,
-          "title": "Black Metal: Kill Is My Name-Guerra Sangrienta (Demo 2008)",
+          "start": 1604.86,
+          "end": 1781.91,
+          "title": "Black Metal: Oscura Obsesion - Bastard Throne",
           "kicker": "09 · MUSIC — BLACK METAL",
-          "heading": "Kill Is My Name-Guerra Sangrienta (Demo 2008)",
-          "body": "Performed by OkramBM",
+          "heading": "Oscura Obsesion - Bastard Throne",
+          "body": "Performed by Bastard Throne",
           "meta": [
             {
               "label": "Artist",
-              "value": "OkramBM"
+              "value": "Bastard Throne"
             },
             {
               "label": "Archive",
-              "value": "01KillIsMyNameGuerraSangrienta",
-              "url": "https://archive.org/details/01KillIsMyNameGuerraSangrienta"
+              "value": "OscuraObsesion-BastardThrone",
+              "url": "https://archive.org/details/OscuraObsesion-BastardThrone"
             }
           ]
         },
         {
           "id": "psych",
           "type": "psych",
-          "start": 1826.03,
-          "end": 1843.88,
+          "start": 1781.91,
+          "end": 1799.29,
           "title": "Personal Psychological Reinforcement",
           "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
-          "heading": "It is the relationship that heals. — Irvin Yalom",
-          "body": "Even when a specific technique stalls, the consistent safety and attunement you provide is actively doing its work beneath the surface. You show up day after day as a reliable anchor in other people's hardest chapters. That quiet consistency matters more than any single outcome.",
+          "heading": "The goal is not to get rid of all pain, but to live a life worth living alongside it. — Steven Hayes",
+          "body": "You aren't responsible for erasing every distress a client carries; you're helping them build a wider, freer life even while uncertainty remains. Let go of carrying your clients' outcomes on your shoulders alone. Walk beside them with clear boundaries and steady confidence.",
           "meta": [
             {
               "label": "Clinical",
-              "value": "Even when a specific technique stalls, the consistent safety and ..."
+              "value": "You aren't responsible for erasing every distress a client carrie..."
             },
             {
               "label": "Motivational",
-              "value": "You show up day after day as a reliable anchor in other people's ..."
+              "value": "Let go of carrying your clients' outcomes on your shoulders alone..."
             }
           ]
         },
         {
           "id": "closing",
           "type": "closing",
-          "start": 1843.88,
-          "end": 1858.09,
+          "start": 1799.29,
+          "end": 1816.19,
           "title": "Daily Closing Reflection",
           "kicker": "11 · CLOSING REFLECTION",
-          "heading": "Rest & Cognitive Renewal",
-          "body": "Closing reflection on Rest & Cognitive Renewal: Protecting unhurried space for music, culture, and reflection keeps analytical judgement sharp. Thank you for listening to Slayer. Have a grounded day ahead.",
+          "heading": "Intellectual Curiosity & Perspective",
+          "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Slayer. Have a grounded day ahead.",
           "meta": [
             {
               "label": "Theme",
-              "value": "Rest & Cognitive Renewal"
+              "value": "Intellectual Curiosity & Perspective"
             }
           ]
         }
