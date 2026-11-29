@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "label": "Sun, 29 Nov 2026",
   "audioUrl": "./audio/2026-11-29.mp3",
-  "durationSec": 1816.19,
+  "durationSec": 1810.33,
   "segments": [
     {
       "id": "intro",
@@ -24,133 +24,133 @@
       "id": "news",
       "type": "news",
       "start": 20.23,
-      "end": 148.56,
+      "end": 105.19,
       "title": "International News Bulletin",
       "kicker": "02 · INTERNATIONAL NEWS",
       "heading": "6 Verified Stories",
-      "body": "From Al Jazeera: Australia’s Labor suffers landslide defeat in Victoria state election. The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold. From Al Jazeera: Police officer set on fire during Albania protests. Student-led anti-government protests in Albania escalated into vio",
+      "body": "From BBC World: Israeli leadership rivals to hold critical talks to break election deadlock. Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration. From BBC World: 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war. It offers thousands of vi",
       "meta": [
         {
-          "label": "Al Jazeera",
-          "value": "Australia’s Labor suffers landslide defeat in",
-          "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss"
+          "label": "BBC World",
+          "value": "Israeli leadership rivals to hold critical ta",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "'They just kept killing': Ex-president's murd",
+          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Taiwan's opposition fends off Beijing critic ",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Google halts 'illegal construction' of Belgia",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Macy's Thanksgiving Day Parade returns for 10",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
         },
         {
           "label": "Al Jazeera",
-          "value": "Police officer set on fire during Albania pro",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss"
-        },
-        {
-          "label": "Al Jazeera",
-          "value": "Electric scooter interrupts Polish football m",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss"
-        },
-        {
-          "label": "WHO News",
-          "value": "New WHO technical package to help countries i",
-          "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response"
-        },
-        {
-          "label": "WHO News",
-          "value": "COVID-19 disrupting mental health services in",
-          "url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey"
-        },
-        {
-          "label": "WHO News",
-          "value": "Global partnership to make available 120 mill",
-          "url": "https://www.who.int/news/item/28-09-2020-global-partnership-to-make-available-120-million-affordable-quality-covid-19-rapid-tests-for-low--and-middle-income-countries"
+          "value": "Spain votes as far right eyes first governmen",
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
         }
       ]
     },
     {
       "id": "m1",
       "type": "music",
-      "start": 148.56,
-      "end": 278.57,
-      "title": "Russian Folk: St. Stephens, 06/07/05",
+      "start": 105.19,
+      "end": 216.82,
+      "title": "Russian Folk: мы в город изумрудный",
       "kicker": "03 · MUSIC — RUSSIAN FOLK",
-      "heading": "St. Stephens, 06/07/05",
-      "body": "Performed by Children of the Drone",
+      "heading": "мы в город изумрудный",
+      "body": "Performed by Archive Artist",
       "meta": [
         {
           "label": "Artist",
-          "value": "Children of the Drone"
+          "value": "Archive Artist"
         },
         {
           "label": "Archive",
-          "value": "CoTD_060705",
-          "url": "https://archive.org/details/CoTD_060705"
+          "value": "20200816_20200816_0349",
+          "url": "https://archive.org/details/20200816_20200816_0349"
         }
       ]
     },
     {
       "id": "m2",
       "type": "music",
-      "start": 278.57,
-      "end": 608.57,
-      "title": "Bulgarian Folk: BalkanRock - Kafa e \"kafane\"",
+      "start": 216.82,
+      "end": 407.48,
+      "title": "Bulgarian Folk: На Балканском Бојном Пољу",
       "kicker": "04 · MUSIC — BULGARIAN FOLK",
-      "heading": "BalkanRock - Kafa e \"kafane\"",
-      "body": "Performed by balkanrock",
+      "heading": "На Балканском Бојном Пољу",
+      "body": "Performed by Royal Serbian Tamouritza Orchestra",
       "meta": [
         {
           "label": "Artist",
-          "value": "balkanrock"
+          "value": "Royal Serbian Tamouritza Orchestra"
         },
         {
           "label": "Archive",
-          "value": "BalkanrockPuntataDel10Ottobre2014",
-          "url": "https://archive.org/details/BalkanrockPuntataDel10Ottobre2014"
+          "value": "20260328_20260328_0304",
+          "url": "https://archive.org/details/20260328_20260328_0304"
         }
       ]
     },
     {
       "id": "m3",
       "type": "music",
-      "start": 608.57,
-      "end": 938.57,
-      "title": "Future Rave: ASOT 1101",
+      "start": 407.48,
+      "end": 737.48,
+      "title": "Future Rave: TheVal On'Air - MixSeptember2020",
       "kicker": "05 · MUSIC — FUTURE RAVE",
-      "heading": "ASOT 1101",
-      "body": "Performed by Armin van Buuren",
+      "heading": "TheVal On'Air - MixSeptember2020",
+      "body": "Performed by TheVal On'Air",
       "meta": [
         {
           "label": "Artist",
-          "value": "Armin van Buuren"
+          "value": "TheVal On'Air"
         },
         {
           "label": "Archive",
-          "value": "asot-1101",
-          "url": "https://archive.org/details/asot-1101"
+          "value": "the-val-on-air-mix-september-2020",
+          "url": "https://archive.org/details/the-val-on-air-mix-september-2020"
         }
       ]
     },
     {
       "id": "m4",
       "type": "music",
-      "start": 938.57,
-      "end": 1223.88,
-      "title": "Neurofunk: Dizkothyme A Little Green",
+      "start": 737.48,
+      "end": 1067.48,
+      "title": "Neurofunk: TKSET013 | Rifhes - Studio mix 2015",
       "kicker": "06 · MUSIC — NEUROFUNK",
-      "heading": "Dizkothyme A Little Green",
-      "body": "Performed by Dizkothyme",
+      "heading": "TKSET013 | Rifhes - Studio mix 2015",
+      "body": "Performed by Archive Artist",
       "meta": [
         {
           "label": "Artist",
-          "value": "Dizkothyme"
+          "value": "Archive Artist"
         },
         {
           "label": "Archive",
-          "value": "cck035-dizkothyme",
-          "url": "https://archive.org/details/cck035-dizkothyme"
+          "value": "tkset013",
+          "url": "https://archive.org/details/tkset013"
         }
       ]
     },
     {
       "id": "arts",
       "type": "events",
-      "start": 1223.88,
-      "end": 1274.86,
+      "start": 1067.48,
+      "end": 1118.46,
       "title": "Singapore Arts & Cultural Guide",
       "kicker": "07 · SINGAPORE ARTS",
       "heading": "5 Events This Week",
@@ -186,78 +186,78 @@
     {
       "id": "m5",
       "type": "music",
-      "start": 1274.86,
-      "end": 1604.86,
-      "title": "Cumbia: 2014 28 07 AGRUPACION ILEGAL LOS IMPARCIALES SANGUCHE FM LA TRIBU",
+      "start": 1118.46,
+      "end": 1448.46,
+      "title": "Cumbia: Entrevista telefÃ³nica a Jorge y La RevoluciÃ³n Carpera en Cumbia de La Pura-Radio Madre AM 530",
       "kicker": "08 · MUSIC — CUMBIA",
-      "heading": "2014 28 07 AGRUPACION ILEGAL LOS IMPARCIALES SANGUCHE FM LA TRIBU",
-      "body": "Performed by Cristian Estrella",
+      "heading": "Entrevista telefÃ³nica a Jorge y La RevoluciÃ³n Carpera en Cumbia de La Pura-Radio Madre AM 530",
+      "body": "Performed by Eugenio Dichocho",
       "meta": [
         {
           "label": "Artist",
-          "value": "Cristian Estrella"
+          "value": "Eugenio Dichocho"
         },
         {
           "label": "Archive",
-          "value": "20142807AGRUPACIONILEGALLOSIMPARCIALESSANGUCHEFMLATRIBU",
-          "url": "https://archive.org/details/20142807AGRUPACIONILEGALLOSIMPARCIALESSANGUCHEFMLATRIBU"
+          "value": "EntrevistaTelefnicaAJorgeYLaRevolucinCarperaEnCumbiaDeLa",
+          "url": "https://archive.org/details/EntrevistaTelefnicaAJorgeYLaRevolucinCarperaEnCumbiaDeLa"
         }
       ]
     },
     {
       "id": "m6",
       "type": "music",
-      "start": 1604.86,
-      "end": 1781.91,
-      "title": "Black Metal: Oscura Obsesion - Bastard Throne",
+      "start": 1448.46,
+      "end": 1778.46,
+      "title": "Black Metal: Black Metal Ritus YouTube audio archive",
       "kicker": "09 · MUSIC — BLACK METAL",
-      "heading": "Oscura Obsesion - Bastard Throne",
-      "body": "Performed by Bastard Throne",
+      "heading": "Black Metal Ritus YouTube audio archive",
+      "body": "Performed by Archive Artist",
       "meta": [
         {
           "label": "Artist",
-          "value": "Bastard Throne"
+          "value": "Archive Artist"
         },
         {
           "label": "Archive",
-          "value": "OscuraObsesion-BastardThrone",
-          "url": "https://archive.org/details/OscuraObsesion-BastardThrone"
+          "value": "drakonhail-grisailles...-demo-2005",
+          "url": "https://archive.org/details/drakonhail-grisailles...-demo-2005"
         }
       ]
     },
     {
       "id": "psych",
       "type": "psych",
-      "start": 1781.91,
-      "end": 1799.29,
+      "start": 1778.46,
+      "end": 1795.74,
       "title": "Personal Psychological Reinforcement",
       "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
-      "heading": "The goal is not to get rid of all pain, but to live a life worth living alongside it. — Steven Hayes",
-      "body": "You aren't responsible for erasing every distress a client carries; you're helping them build a wider, freer life even while uncertainty remains. Let go of carrying your clients' outcomes on your shoulders alone. Walk beside them with clear boundaries and steady confidence.",
+      "heading": "Radical acceptance rests on letting go of the illusion of control and a willingness to notice and accept things as they are right now. — Marsha Linehan",
+      "body": "When progress moves slower than you hoped, resist turning that frustration inward. Meet the reality of the case with clear eyes and calm clinical curiosity. Slow progress is not failure—it is the honest pace of real human change, and you are equipped to hold it.",
       "meta": [
         {
           "label": "Clinical",
-          "value": "You aren't responsible for erasing every distress a client carrie..."
+          "value": "When progress moves slower than you hoped, resist turning that fr..."
         },
         {
           "label": "Motivational",
-          "value": "Let go of carrying your clients' outcomes on your shoulders alone..."
+          "value": "Slow progress is not failure—it is the honest pace of real human ..."
         }
       ]
     },
     {
       "id": "closing",
       "type": "closing",
-      "start": 1799.29,
-      "end": 1816.19,
+      "start": 1795.74,
+      "end": 1810.33,
       "title": "Daily Closing Reflection",
       "kicker": "11 · CLOSING REFLECTION",
-      "heading": "Intellectual Curiosity & Perspective",
-      "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Slayer. Have a grounded day ahead.",
+      "heading": "Meaning in Daily Craft",
+      "body": "Closing reflection on Meaning in Daily Craft: Quiet consistency in clinical and creative work compounds over years in ways rarely visible in a single day. Thank you for listening to Slayer. Have a grounded day ahead.",
       "meta": [
         {
           "label": "Theme",
-          "value": "Intellectual Curiosity & Perspective"
+          "value": "Meaning in Daily Craft"
         }
       ]
     }
