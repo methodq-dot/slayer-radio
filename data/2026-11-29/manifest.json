@@ -1,0 +1,265 @@
+{
+  "date": "2026-11-29",
+  "label": "Sun, 29 Nov 2026",
+  "audioUrl": "./audio/2026-11-29.mp3",
+  "durationSec": 1858.09,
+  "segments": [
+    {
+      "id": "intro",
+      "type": "station",
+      "start": 0.0,
+      "end": 20.23,
+      "title": "Slayer Opening",
+      "kicker": "01 · OPENING",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Sun, 29 Nov 2026. Today we cover international developments, six distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+      "meta": [
+        {
+          "label": "Broadcast",
+          "value": "07:00 SGT"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "start": 20.23,
+      "end": 96.38,
+      "title": "International News Bulletin",
+      "kicker": "02 · INTERNATIONAL NEWS",
+      "heading": "6 Verified Stories",
+      "body": "From BBC World: Dozens killed in Myanmar military strikes on wedding venue and school. Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days. From Al Jazeera: Men in Vienna rally against violence towards women. Organisers say 2,500 people joined the rally, Austria's ",
+      "meta": [
+        {
+          "label": "BBC World",
+          "value": "Dozens killed in Myanmar military strikes on ",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Men in Vienna rally against violence towards ",
+          "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Can the US regain influence in the Sahel?",
+          "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Pilot ordered to abort landing as earthquake ",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Iran war live: Tanker on fire in Hormuz as fi",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Iran warns Iraq against becoming Trump’s ‘ins",
+          "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "type": "music",
+      "start": 96.38,
+      "end": 426.38,
+      "title": "Russian Folk: St. Stephens, 05/04/06",
+      "kicker": "03 · MUSIC — RUSSIAN FOLK",
+      "heading": "St. Stephens, 05/04/06",
+      "body": "Performed by Children of the Drone",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Children of the Drone"
+        },
+        {
+          "label": "Archive",
+          "value": "CoTD_050406",
+          "url": "https://archive.org/details/CoTD_050406"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "type": "music",
+      "start": 426.38,
+      "end": 648.01,
+      "title": "Bulgarian Folk: Seka Aleksić - Balkan",
+      "kicker": "04 · MUSIC — BULGARIAN FOLK",
+      "heading": "Seka Aleksić - Balkan",
+      "body": "Performed by Seka Aleksić",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Seka Aleksić"
+        },
+        {
+          "label": "Archive",
+          "value": "seka-aleksic-balkan_202609",
+          "url": "https://archive.org/details/seka-aleksic-balkan_202609"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "type": "music",
+      "start": 648.01,
+      "end": 978.01,
+      "title": "Future Rave: オーディオギャラクシー vol.256",
+      "kicker": "05 · MUSIC — FUTURE RAVE",
+      "heading": "オーディオギャラクシー vol.256",
+      "body": "Performed by RAM RIDER",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "RAM RIDER"
+        },
+        {
+          "label": "Archive",
+          "value": "ag256",
+          "url": "https://archive.org/details/ag256"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "type": "music",
+      "start": 978.01,
+      "end": 1308.01,
+      "title": "Neurofunk: Kaiza_feat_Try_and_Error_-_Onchet_FISH010C_GOLD",
+      "kicker": "06 · MUSIC — NEUROFUNK",
+      "heading": "Kaiza_feat_Try_and_Error_-_Onchet_FISH010C_GOLD",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "Kaiza_feat_Try_and_Error_-_Onchet_FISH010C_GOLD",
+          "url": "https://archive.org/details/Kaiza_feat_Try_and_Error_-_Onchet_FISH010C_GOLD"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "type": "events",
+      "start": 1308.01,
+      "end": 1355.98,
+      "title": "Singapore Arts & Cultural Guide",
+      "kicker": "07 · SINGAPORE ARTS",
+      "heading": "5 Events This Week",
+      "body": "Upcoming K-Pop Concerts In Singapore In 2026 And 2027: Dates and Tickets - Harper's Bazaar Singapore (See official event page for ticket pricing) · 13 Upcoming Kids’ Theatre Shows, Musicals & Concerts In Singapore 2026 & 2027 - Sassy Mama Singapore (See official event page for ticket pricing) · 2026 F1 Singapore Concert Lineup, Tickets, S",
+      "meta": [
+        {
+          "label": "SG Arts Listing",
+          "value": "Upcoming K-Pop Concerts In Singapore I (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sdy1oRkMteXh3N1dOeWxJZWM5cHdpalMxYm1iOEJ3M2JodUd5YVlaM0Z3QnpWckRSQWtMNzhOTnB3dk9iSzZYOUZnNUU0UW5MTU1SWG9CSjk1bkY3OVlWTVFRUVZNV3c4MmU0T2VQQ1F2Rlp5?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "13 Upcoming Kids’ Theatre Shows, Music (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6Qm9scFJ1WURRMnNKZnlNbTBRR25oVFl2UFd0eXBuQmEyN1lRVVl2QUtMcTBsQ2FYTXhqel9uZVBCWmY2Y0Q2QU41S19hSFZJWkhseGRoeW9kLW5Ca3FnWmlOczNSSVE5Y2NhdmR1Z3Ezdmxp?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "2026 F1 Singapore Concert Lineup, Tick (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BdC1DXzZ5QkcyOUxIbW5wc3prWDNHNG5jdjJYSlpCbWJxWXc1ZFk2elZTQXVOWlhFRkN0aTBEc0w4TFppLVY0M2VjVVd6Z051TGxuSUxvaHE?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "New Boyz Meraung – Live in Singapore - (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1ak10UGQ0dVl3RkNKTmlvX01PNzBXbU9uMUFnRE90THI3cWZRbFhraVV5V3FoVjNmMERoSEZBMC10bDZSdXE0OXBBS05KVm9ITTZKRWpuUEx4SkhCVXhnRXpfTVVBTTgweVhJV0xCY2o?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "Guns N' Roses World Tour 2026 - The Ka (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMS1jM1JpZmhEV3hYblUweFlnd210cjdjS01qbEx5QUxCMVdyN3Z3RXN1WlVSRGJKaklOYURiNGNKR0V0Ny1uVE0yNVlrZEpLaWpGdWlLVjNTeTR4Tko3ZFZ6djZBTGQwN0d5TTM1UVM5MExuSU5KdzhhMEpRZWRHR2NpRlVYNGM1SjRtTGRZMFA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "type": "music",
+      "start": 1355.98,
+      "end": 1685.98,
+      "title": "Cumbia: Joy Jazz - Güney'in Sesi 14. program - 20.03.2021",
+      "kicker": "08 · MUSIC — CUMBIA",
+      "heading": "Joy Jazz - Güney'in Sesi 14. program - 20.03.2021",
+      "body": "Performed by Karaca Yiğit Pehlivanlı",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Karaca Yiğit Pehlivanlı"
+        },
+        {
+          "label": "Archive",
+          "value": "guneyin-sesi-joy-jazz-14.-program-20-mart-2021",
+          "url": "https://archive.org/details/guneyin-sesi-joy-jazz-14.-program-20-mart-2021"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "type": "music",
+      "start": 1685.98,
+      "end": 1826.03,
+      "title": "Black Metal: Kill Is My Name-Guerra Sangrienta (Demo 2008)",
+      "kicker": "09 · MUSIC — BLACK METAL",
+      "heading": "Kill Is My Name-Guerra Sangrienta (Demo 2008)",
+      "body": "Performed by OkramBM",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "OkramBM"
+        },
+        {
+          "label": "Archive",
+          "value": "01KillIsMyNameGuerraSangrienta",
+          "url": "https://archive.org/details/01KillIsMyNameGuerraSangrienta"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "type": "psych",
+      "start": 1826.03,
+      "end": 1843.88,
+      "title": "Personal Psychological Reinforcement",
+      "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+      "heading": "It is the relationship that heals. — Irvin Yalom",
+      "body": "Even when a specific technique stalls, the consistent safety and attunement you provide is actively doing its work beneath the surface. You show up day after day as a reliable anchor in other people's hardest chapters. That quiet consistency matters more than any single outcome.",
+      "meta": [
+        {
+          "label": "Clinical",
+          "value": "Even when a specific technique stalls, the consistent safety and ..."
+        },
+        {
+          "label": "Motivational",
+          "value": "You show up day after day as a reliable anchor in other people's ..."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "start": 1843.88,
+      "end": 1858.09,
+      "title": "Daily Closing Reflection",
+      "kicker": "11 · CLOSING REFLECTION",
+      "heading": "Rest & Cognitive Renewal",
+      "body": "Closing reflection on Rest & Cognitive Renewal: Protecting unhurried space for music, culture, and reflection keeps analytical judgement sharp. Thank you for listening to Slayer. Have a grounded day ahead.",
+      "meta": [
+        {
+          "label": "Theme",
+          "value": "Rest & Cognitive Renewal"
+        }
+      ]
+    }
+  ]
+}
