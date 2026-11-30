@@ -1,6 +1,271 @@
 {
   "episodes": [
     {
+      "date": "2026-11-30",
+      "label": "Mon, 30 Nov 2026",
+      "audioUrl": "./audio/2026-11-30.mp3",
+      "durationSec": 2169.14,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 20.04,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Mon, 30 Nov 2026. Today we cover international developments, six distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 20.04,
+          "end": 102.91,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "6 Verified Stories",
+          "body": "From BBC World: Israeli leadership rivals discuss differences but no more talks planned, reports say. Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them. From BBC World: Switzerland votes to ease strict arms export rules. The move will allow arms sales to 36 ",
+          "meta": [
+            {
+              "label": "BBC World",
+              "value": "Israeli leadership rivals discuss differences",
+              "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Switzerland votes to ease strict arms export ",
+              "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "North Korean barbecue boom points to cash inf",
+              "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "About 2,000 migrants arrive in Crete by boat ",
+              "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Harry Styles fan injured after falling from b",
+              "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Houthis say they targeted Saudi gas facilitie",
+              "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 102.91,
+          "end": 432.91,
+          "title": "Russian Folk: Хрустальный Зов",
+          "kicker": "03 · MUSIC — RUSSIAN FOLK",
+          "heading": "Хрустальный Зов",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "20260424_20260424_1334",
+              "url": "https://archive.org/details/20260424_20260424_1334"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 432.91,
+          "end": 762.91,
+          "title": "Bulgarian Folk: Pirate Cat Radio — Unicorn Universe",
+          "kicker": "04 · MUSIC — BULGARIAN FOLK",
+          "heading": "Pirate Cat Radio — Unicorn Universe",
+          "body": "Performed by Pirate Cat Radio (KPCR)",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Pirate Cat Radio (KPCR)"
+            },
+            {
+              "label": "Archive",
+              "value": "pirate-cat-radio-unicornuniverse",
+              "url": "https://archive.org/details/pirate-cat-radio-unicornuniverse"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 762.91,
+          "end": 1092.91,
+          "title": "Future Rave: ASOT 1286",
+          "kicker": "05 · MUSIC — FUTURE RAVE",
+          "heading": "ASOT 1286",
+          "body": "Performed by Armin van Buuren",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Armin van Buuren"
+            },
+            {
+              "label": "Archive",
+              "value": "asot-1286",
+              "url": "https://archive.org/details/asot-1286"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 1092.91,
+          "end": 1422.91,
+          "title": "Neurofunk: Live At Therapy Sessions ( 19.03.08)",
+          "kicker": "06 · MUSIC — NEUROFUNK",
+          "heading": "Live At Therapy Sessions ( 19.03.08)",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "live-at-therapy-sessions-19.03.08",
+              "url": "https://archive.org/details/live-at-therapy-sessions-19.03.08"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1422.91,
+          "end": 1474.49,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "07 · SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "13 Upcoming Kids’ Theatre Shows, Musicals & Concerts In Singapore 2026 & 2027 - Sassy Mama Singapore (See official event page for ticket pricing) · 2026 F1 Singapore Concert Lineup, Tickets, Stages, How to Watch - oversteer48 (See official event page for ticket pricing) · Upcoming K-Pop Concerts In Singapore In 2026 And 2027: Dates and Ti",
+          "meta": [
+            {
+              "label": "SG Arts Listing",
+              "value": "13 Upcoming Kids’ Theatre Shows, Music (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6Qm9scFJ1WURRMnNKZnlNbTBRR25oVFl2UFd0eXBuQmEyN1lRVVl2QUtMcTBsQ2FYTXhqel9uZVBCWmY2Y0Q2QU41S19hSFZJWkhseGRoeW9kLW5Ca3FnWmlOczNSSVE5Y2NhdmR1Z3Ezdmxp?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "2026 F1 Singapore Concert Lineup, Tick (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BdC1DXzZ5QkcyOUxIbW5wc3prWDNHNG5jdjJYSlpCbWJxWXc1ZFk2elZTQXVOWlhFRkN0aTBEc0w4TFppLVY0M2VjVVd6Z051TGxuSUxvaHE?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "Upcoming K-Pop Concerts In Singapore I (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sdy1oRkMteXh3N1dOeWxJZWM5cHdpalMxYm1iOEJ3M2JodUd5YVlaM0Z3QnpWckRSQWtMNzhOTnB3dk9iSzZYOUZnNUU0UW5MTU1SWG9CSjk1bkY3OVlWTVFRUVZNV3c4MmU0T2VQQ1F2Rlp5?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "Bruno Mars’ Singapore concert: Be on g (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM3R4NzNSWWNHbFZxU1NFZm53dEZkajBManR1TkN4Uy0tUXJkQ0ZGZ0FueU5PMGtYWEtqRTY3NFU3WFRYTG1HRUozT3YxLU1YRE5xYjNVSkY1MmJUeURBLXZzZVhpU3FGUzZWMzVrZF9iajNNbzZzbWdldmx1YTJLNXdzQTZ0Y0l4Mk9lSTdVbjhQNDVmVFVkZ0RLWnJZcFpnNG9SSk9UREZYYS1obGFIaHU5Si1xbFI0TDd2dHdma2xGbVBsUDVn?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "Malcolm Todd: Do That Again Tour in Si (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VYWMzRGppV243b29ZaUQyWW03RG1Kc0hOWkhsazctT3duelJuZldqbXJZWTZ2aE42YU5RUHF6djhuNkR4bUJNWW15ZUFBM0RSOFhwa1JSZm56cDdRaFgyTnE4VUtOQXRXTVlmQjN2ZG9BUF9NWmlGajBJODNqdw?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1474.49,
+          "end": 1804.49,
+          "title": "Cumbia: Columna de Movida NorteÃ±a de Eugenio Dichocho en Cumbia de La Pura el 07-06-14",
+          "kicker": "08 · MUSIC — CUMBIA",
+          "heading": "Columna de Movida NorteÃ±a de Eugenio Dichocho en Cumbia de La Pura el 07-06-14",
+          "body": "Performed by Eugenio Dichocho",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Eugenio Dichocho"
+            },
+            {
+              "label": "Archive",
+              "value": "ColumnaDeMovidaNorteaDeEugenioDichochoEnCumbiaDeLaPuraEl07-06-14",
+              "url": "https://archive.org/details/ColumnaDeMovidaNorteaDeEugenioDichochoEnCumbiaDeLaPuraEl07-06-14"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1804.49,
+          "end": 2134.49,
+          "title": "Black Metal: DS 2 US Satan Wears Sneakers Full",
+          "kicker": "09 · MUSIC — BLACK METAL",
+          "heading": "DS 2 US Satan Wears Sneakers Full",
+          "body": "Performed by DS2US Reverend Stephen Warner",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "DS2US Reverend Stephen Warner"
+            },
+            {
+              "label": "Archive",
+              "value": "DS2USSatanWearsSneakersFull",
+              "url": "https://archive.org/details/DS2USSatanWearsSneakersFull"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 2134.49,
+          "end": 2154.94,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "We suffer more often in imagination than in reality. — Seneca",
+          "body": "Notice when anticipatory self-criticism is louder than the actual evidence in front of you. Return to what is observable, concrete, and within your control. You have navigated complex clinical and academic demands for nearly two decades. You are far more prepared for today than any passing doubt suggests.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "Notice when anticipatory self-criticism is louder than the actual..."
+            },
+            {
+              "label": "Motivational",
+              "value": "You have navigated complex clinical and academic demands for near..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 2154.94,
+          "end": 2169.14,
+          "title": "Daily Closing Reflection",
+          "kicker": "11 · CLOSING REFLECTION",
+          "heading": "Rest & Cognitive Renewal",
+          "body": "Closing reflection on Rest & Cognitive Renewal: Protecting unhurried space for music, culture, and reflection keeps analytical judgement sharp. Thank you for listening to Slayer. Have a grounded day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Rest & Cognitive Renewal"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "label": "Sun, 29 Nov 2026",
       "audioUrl": "./audio/2026-11-29.mp3",
