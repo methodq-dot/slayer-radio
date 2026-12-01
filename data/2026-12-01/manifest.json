@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-01",
+  "label": "Tue, 01 Dec 2026",
+  "audioUrl": "./audio/2026-12-01.mp3",
+  "durationSec": 2009.47,
+  "segments": [
+    {
+      "id": "intro",
+      "type": "station",
+      "start": 0.0,
+      "end": 20.02,
+      "title": "Slayer Opening",
+      "kicker": "01 · OPENING",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Tue, 01 Dec 2026. Today we cover international developments, six distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+      "meta": [
+        {
+          "label": "Broadcast",
+          "value": "07:00 SGT"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "start": 20.02,
+      "end": 109.8,
+      "title": "International News Bulletin",
+      "kicker": "02 · INTERNATIONAL NEWS",
+      "heading": "6 Verified Stories",
+      "body": "From BBC World: Los Angeles braces for 'life-threatening' storms and flash floods. Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves. From BBC World: Nvidia's Huang faces national security questions from Congress over alleged China spy. The Nvidia ",
+      "meta": [
+        {
+          "label": "BBC World",
+          "value": "Los Angeles braces for 'life-threatening' sto",
+          "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Nvidia's Huang faces national security questi",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "US judge pauses planned firing squad executio",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Estonia's border shutdown with Russia poses d",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Pakistan asks Netflix to block Indian content",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "New Israeli government is opportunity for res",
+          "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "type": "music",
+      "start": 109.8,
+      "end": 439.8,
+      "title": "Russian Folk: St. Mary Arches, 27/07/09",
+      "kicker": "03 · MUSIC — RUSSIAN FOLK",
+      "heading": "St. Mary Arches, 27/07/09",
+      "body": "Performed by Children of the Drone",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Children of the Drone"
+        },
+        {
+          "label": "Archive",
+          "value": "COTD_270709",
+          "url": "https://archive.org/details/COTD_270709"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "type": "music",
+      "start": 439.8,
+      "end": 769.8,
+      "title": "Bulgarian Folk: Mundofonias 202655",
+      "kicker": "04 · MUSIC — BULGARIAN FOLK",
+      "heading": "Mundofonias 202655",
+      "body": "Performed by Juan Antonio Vázquez, Araceli Tzigane, Mundofonías",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Juan Antonio Vázquez, Araceli Tzigane, Mundofonías"
+        },
+        {
+          "label": "Archive",
+          "value": "mundofonias-202655",
+          "url": "https://archive.org/details/mundofonias-202655"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "type": "music",
+      "start": 769.8,
+      "end": 1099.8,
+      "title": "Future Rave: MuchLove Music ♥",
+      "kicker": "05 · MUSIC — FUTURE RAVE",
+      "heading": "MuchLove Music ♥",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "future-rave-2021-mix-best-of-edm-electro-house-music-festival-party-mix",
+          "url": "https://archive.org/details/future-rave-2021-mix-best-of-edm-electro-house-music-festival-party-mix"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "type": "music",
+      "start": 1099.8,
+      "end": 1429.8,
+      "title": "Neurofunk: Deeper.Wounds Der. Ausländer",
+      "kicker": "06 · MUSIC — NEUROFUNK",
+      "heading": "Deeper.Wounds Der. Ausländer",
+      "body": "Performed by Sebastien Maucuer",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Sebastien Maucuer"
+        },
+        {
+          "label": "Archive",
+          "value": "Deeper.WoundsDer.Auslander3",
+          "url": "https://archive.org/details/Deeper.WoundsDer.Auslander3"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "type": "events",
+      "start": 1429.8,
+      "end": 1481.64,
+      "title": "Singapore Arts & Cultural Guide",
+      "kicker": "07 · SINGAPORE ARTS",
+      "heading": "5 Events This Week",
+      "body": "New wave of BTS Singapore concert tickets sold out within 35 minutes of release - The Straits Times (See official event page for ticket pricing) · BTS to release more Singapore concert tickets on Dec 1 after voiding scalped passes - The Star (See official event page for ticket pricing) · BTS Singapore concert tickets linked to unauthorise",
+      "meta": [
+        {
+          "label": "SG Arts Listing",
+          "value": "New wave of BTS Singapore concert tick (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWNRMWZlYUdjaXRZcm5sUjRjTGFmTHZmUXRPTHJqVFl3amJDaklaWTFTTUFZRlU5QVBsTXBKcW1iUV9rVVBGcjRlR3hxUlJHSml5R1BkdmdoVUp6bFVzLXJwX19rN0JhbXJrZmN3SjVVTjcwaFRGYTdNU1dkc0NrSkRvX0VqeFdxTmJRUGNYWTE1cFZ0LW1kaGJFdjdFR1lyOENBZ3NzYjJERGkwN0FBWDg1Mkh0Y1YzUk9QY0xmbzJMRWp1dXc?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "BTS to release more Singapore concert  (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVnppUXdLZDVFMEZkclVtczdaT3AxTnNobWk2dkZDTEpnM2NvTzNuZnk2d3JDblhocUdGR2cxZ1VHQXQwc2RqQTFwVUk1cUJ6OU1JbUZwQmpEY0pzTVhhdmtWOHI5eVZLT2NaM2tjNGtYNUxac0s3Rk41dkU2NE5GdEZmTV85MXRaZ2ZqU1VFdnUzUGJYeGZrRE1wV09SMEJlcXdFTHk1aGJ3aWtYNzIzQTFZZVAtZGlIYU5MVnZELTduakE5NUl2dWRQckdRd1FoeWh5dVpjSTZxVWtVX0hV?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "BTS Singapore concert tickets linked t (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQek5ObFJSZF90WFhjbUdJQk1icTN1N2NSdFBTWXhzSmtDREpiV0pTdjdSd01TZUR2bGFHVWVqeGZNdG9TX3V6UjZPMmx5U3puQVp3NVd4ZWRkcHdSVVBzY094QjVOSjU4WVJDbDFBaTFLalRraUxmTWF1QUp1a0NzOEtaZXhiWUJCVFpJbU5DaGxBTnJzTlpnRVhaTTRYUGliVW9mVnN2TE51a0dpbnBMS09BWW0?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "2026 F1 Singapore Concert Lineup, Tick (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BdC1DXzZ5QkcyOUxIbW5wc3prWDNHNG5jdjJYSlpCbWJxWXc1ZFk2elZTQXVOWlhFRkN0aTBEc0w4TFppLVY0M2VjVVd6Z051TGxuSUxvaHE?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "BTS Arirang tour in Singapore: More ti (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc3VDWDZDV1dBWU80eWtHcjY1OVpfdUhZbEc0bVFTdzFtQW43aXV4MWloaEdReW1fYlNYSnM2NWE1Z3JxdHo1NVViXzVGX0RVbkpJeU9nTE5Qak5ZNHZfU0duOGJ0TDhOS2dyNlpkaVVBV1h3RjFkdUpZaWJ0M2RnbDRablhkRU4zbHdUcVM1NnZpNHkxdXNmOHBHMHVLdEtvVmpaUlJjenQxOHREQWE3UG95NFhOZHVaTlMtRzI4eWx4VFBCQnVCTldqSEtjUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "type": "music",
+      "start": 1481.64,
+      "end": 1811.64,
+      "title": "Cumbia: 2019.05.07 EL ZAGUAN DESPELOTANGO",
+      "kicker": "08 · MUSIC — CUMBIA",
+      "heading": "2019.05.07 EL ZAGUAN DESPELOTANGO",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "2019.05.07ELZAGUANDESPELOTANGO",
+          "url": "https://archive.org/details/2019.05.07ELZAGUANDESPELOTANGO"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "type": "music",
+      "start": 1811.64,
+      "end": 1974.98,
+      "title": "Black Metal: V.G.F. / Warhorness",
+      "kicker": "09 · MUSIC — BLACK METAL",
+      "heading": "V.G.F. / Warhorness",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "v.g.f.-warhorness",
+          "url": "https://archive.org/details/v.g.f.-warhorness"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "type": "psych",
+      "start": 1974.98,
+      "end": 1992.58,
+      "title": "Personal Psychological Reinforcement",
+      "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+      "heading": "Do the best you can until you know better. Then when you know better, do better. — Maya Angelou",
+      "body": "Every difficult case refines your judgement. Treat hindsight as clinical data to sharpen your craft, never as fuel for harsh self-judgement. Growth at an advanced stage of your career isn't about starting over—it's about trusting your foundation while staying open to learning.",
+      "meta": [
+        {
+          "label": "Clinical",
+          "value": "Every difficult case refines your judgement. Treat hindsight as c..."
+        },
+        {
+          "label": "Motivational",
+          "value": "Growth at an advanced stage of your career isn't about starting o..."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "start": 1992.58,
+      "end": 2009.47,
+      "title": "Daily Closing Reflection",
+      "kicker": "11 · CLOSING REFLECTION",
+      "heading": "Intellectual Curiosity & Perspective",
+      "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Slayer. Have a grounded day ahead.",
+      "meta": [
+        {
+          "label": "Theme",
+          "value": "Intellectual Curiosity & Perspective"
+        }
+      ]
+    }
+  ]
+}
