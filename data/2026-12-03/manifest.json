@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-03",
+  "label": "Thu, 03 Dec 2026",
+  "audioUrl": "./audio/2026-12-03.mp3",
+  "durationSec": 1940.26,
+  "segments": [
+    {
+      "id": "intro",
+      "type": "station",
+      "start": 0.0,
+      "end": 19.97,
+      "title": "Slayer Opening",
+      "kicker": "01 · OPENING",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Thu, 03 Dec 2026. Today we cover international developments, six distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+      "meta": [
+        {
+          "label": "Broadcast",
+          "value": "07:00 SGT"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "start": 19.97,
+      "end": 105.91,
+      "title": "International News Bulletin",
+      "kicker": "02 · INTERNATIONAL NEWS",
+      "heading": "6 Verified Stories",
+      "body": "From BBC World: Rubio warns Ukraine war risks spreading into other countries. The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory. From BBC World: South Africa police investigate funeral parlour fraud after 122 bodies found in Cape To",
+      "meta": [
+        {
+          "label": "BBC World",
+          "value": "Rubio warns Ukraine war risks spreading into ",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "South Africa police investigate funeral parlo",
+          "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "US considering new Arctic strategy that would",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "EU force boards suspected Russian 'shadow fle",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "North Korea and China pledged closer ties in ",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Two children and police officer killed by man",
+          "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "type": "music",
+      "start": 105.91,
+      "end": 290.83,
+      "title": "Russian Folk: TOVARISCHI SRC 1164 B GOLOVA TI MOYA OUDOLAYA",
+      "kicker": "03 · MUSIC — RUSSIAN FOLK",
+      "heading": "TOVARISCHI SRC 1164 B GOLOVA TI MOYA OUDOLAYA",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "TOVARISCHI_SRC-1164-B__GOLOVA_TI_MOYA_OUDOLAYA",
+          "url": "https://archive.org/details/TOVARISCHI_SRC-1164-B__GOLOVA_TI_MOYA_OUDOLAYA"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "type": "music",
+      "start": 290.83,
+      "end": 620.83,
+      "title": "Bulgarian Folk: veljo-radio",
+      "kicker": "04 · MUSIC — BULGARIAN FOLK",
+      "heading": "veljo-radio",
+      "body": "Performed by veljo",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "veljo"
+        },
+        {
+          "label": "Archive",
+          "value": "veljo-radio",
+          "url": "https://archive.org/details/veljo-radio"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "type": "music",
+      "start": 620.83,
+      "end": 950.83,
+      "title": "Future Rave: ASOT 1268",
+      "kicker": "05 · MUSIC — FUTURE RAVE",
+      "heading": "ASOT 1268",
+      "body": "Performed by Armin van Buuren",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Armin van Buuren"
+        },
+        {
+          "label": "Archive",
+          "value": "asot-1268",
+          "url": "https://archive.org/details/asot-1268"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "type": "music",
+      "start": 950.83,
+      "end": 1280.83,
+      "title": "Neurofunk: Live At Therapy Sessions @ Bulgaria 2009",
+      "kicker": "06 · MUSIC — NEUROFUNK",
+      "heading": "Live At Therapy Sessions @ Bulgaria 2009",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "live-at-therapy-sessions-bulgaria-2009",
+          "url": "https://archive.org/details/live-at-therapy-sessions-bulgaria-2009"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "type": "events",
+      "start": 1280.83,
+      "end": 1333.24,
+      "title": "Singapore Arts & Cultural Guide",
+      "kicker": "07 · SINGAPORE ARTS",
+      "heading": "5 Events This Week",
+      "body": "New wave of BTS’ Singapore concert tickets sold out within 35 minutes of release - The Straits Times (See official event page for ticket pricing) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 - CNA (See official event page for ticket pricing) · BTS to release more Singapore con",
+      "meta": [
+        {
+          "label": "SG Arts Listing",
+          "value": "New wave of BTS’ Singapore concert tic (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWNRMWZlYUdjaXRZcm5sUjRjTGFmTHZmUXRPTHJqVFl3amJDaklaWTFTTUFZRlU5QVBsTXBKcW1iUV9rVVBGcjRlR3hxUlJHSml5R1BkdmdoVUp6bFVzLXJwX19rN0JhbXJrZmN3SjVVTjcwaFRGYTdNU1dkc0NrSkRvX0VqeFdxTmJRUGNYWTE1cFZ0LW1kaGJFdjdFR1lyOENBZ3NzYjJERGkwN0FBWDg1Mkh0Y1YzUk9QY0xmbzJMRWp1dXc?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "BTS Singapore concert tickets linked t (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "BTS to release more Singapore concert  (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVnppUXdLZDVFMEZkclVtczdaT3AxTnNobWk2dkZDTEpnM2NvTzNuZnk2d3JDblhocUdGR2cxZ1VHQXQwc2RqQTFwVUk1cUJ6OU1JbUZwQmpEY0pzTVhhdmtWOHI5eVZLT2NaM2tjNGtYNUxac0s3Rk41dkU2NE5GdEZmTV85MXRaZ2ZqU1VFdnUzUGJYeGZrRE1wV09SMEJlcXdFTHk1aGJ3aWtYNzIzQTFZZVAtZGlIYU5MVnZELTduakE5NUl2dWRQckdRd1FoeWh5dVpjSTZxVWtVX0hV?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "More BTS Singapore Concert Tickets on  (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbExqU2FSWFo3OHN5Sm4zVm5VQ290MGhkZUE1dHVLcTFUbmd2TUNwV3lVX2RxQ1FFQllGRzZBd2Ixakhwdm9pMHJtaEhieFRIU29iZ2VsVFo3d3o0TVZURXdlMHg0OFk1UDNmTWVnYTlkTkhTMXBSejNOcDQxR1IySjJwWWJVbzFLMVE?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "\"The Hayley Williams Show\" - The Star  (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hZXpMWUtjQTVOUUdKUWQ2X3JOVHpPS3dzREVRSFM4NThDX1N4RFRIVWpkZnM5MEIxblpGeUk0b3VrNS16NFFKWlhRdGhjWDJoaDNLNlZFYmZOQUlqTFlldXIwcw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "type": "music",
+      "start": 1333.24,
+      "end": 1663.24,
+      "title": "Cumbia: rmx-chicha-vs-cumbia",
+      "kicker": "08 · MUSIC — CUMBIA",
+      "heading": "rmx-chicha-vs-cumbia",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "rmx-chicha-vs-cumbia_202103",
+          "url": "https://archive.org/details/rmx-chicha-vs-cumbia_202103"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "type": "music",
+      "start": 1663.24,
+      "end": 1908.05,
+      "title": "Black Metal: Tatzelwurm / Cryptorsatan - ...Old World (Split)",
+      "kicker": "09 · MUSIC — BLACK METAL",
+      "heading": "Tatzelwurm / Cryptorsatan - ...Old World (Split)",
+      "body": "Performed by Tatzelwurm, Cryptorsatan,",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Tatzelwurm, Cryptorsatan,"
+        },
+        {
+          "label": "Archive",
+          "value": "20220102_20220102_1930",
+          "url": "https://archive.org/details/20220102_20220102_1930"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "type": "psych",
+      "start": 1908.05,
+      "end": 1925.67,
+      "title": "Personal Psychological Reinforcement",
+      "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+      "heading": "Live the questions now. Perhaps you will then gradually, without noticing it, live along some distant day into the answer. — Rainer Maria Rilke",
+      "body": "Complex presentations rarely resolve on a neat timetable. Holding ambiguity without rushing to premature certainty is a mark of clinical maturity. You don't need every answer before stepping into the room today. Your willingness to listen deeply is already enough.",
+      "meta": [
+        {
+          "label": "Clinical",
+          "value": "Complex presentations rarely resolve on a neat timetable. Holding..."
+        },
+        {
+          "label": "Motivational",
+          "value": "You don't need every answer before stepping into the room today. ..."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "start": 1925.67,
+      "end": 1940.26,
+      "title": "Daily Closing Reflection",
+      "kicker": "11 · CLOSING REFLECTION",
+      "heading": "Meaning in Daily Craft",
+      "body": "Closing reflection on Meaning in Daily Craft: Quiet consistency in clinical and creative work compounds over years in ways rarely visible in a single day. Thank you for listening to Slayer. Have a grounded day ahead.",
+      "meta": [
+        {
+          "label": "Theme",
+          "value": "Meaning in Daily Craft"
+        }
+      ]
+    }
+  ]
+}
