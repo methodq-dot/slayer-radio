@@ -1,6 +1,271 @@
 {
   "episodes": [
     {
+      "date": "2026-12-04",
+      "label": "Fri, 04 Dec 2026",
+      "audioUrl": "./audio/2026-12-04.mp3",
+      "durationSec": 1674.18,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 19.97,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Fri, 04 Dec 2026. Today we cover international developments, six distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 19.97,
+          "end": 105.38,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "6 Verified Stories",
+          "body": "From BBC World: Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing. The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns. From BBC World: Tech companies issue urgent call for advanced security",
+          "meta": [
+            {
+              "label": "BBC World",
+              "value": "Jensen Huang says AI chips likely were smuggl",
+              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Tech companies issue urgent call for advanced",
+              "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Naval chief was killed during Saudi exercise,",
+              "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Ethiopia backs plans for Prime Minister Abiy ",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "China seeks to regulate relationships between",
+              "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Russia strikes shopping centre as wave of dea",
+              "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 105.38,
+          "end": 292.74,
+          "title": "Russian Folk: Peter Gritchen Sings: Troyka Album",
+          "kicker": "03 · MUSIC — RUSSIAN FOLK",
+          "heading": "Peter Gritchen Sings: Troyka Album",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "Peter_Gritchen_Sings__Troyka_Album",
+              "url": "https://archive.org/details/Peter_Gritchen_Sings__Troyka_Album"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 292.74,
+          "end": 622.74,
+          "title": "Bulgarian Folk: krivodarvo2",
+          "kicker": "04 · MUSIC — BULGARIAN FOLK",
+          "heading": "krivodarvo2",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "krivodarvo2",
+              "url": "https://archive.org/details/krivodarvo2"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 622.74,
+          "end": 817.74,
+          "title": "Future Rave: Revolution",
+          "kicker": "05 · MUSIC — FUTURE RAVE",
+          "heading": "Revolution",
+          "body": "Performed by Linn Sandin, Midranger, Poylow",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Linn Sandin, Midranger, Poylow"
+            },
+            {
+              "label": "Archive",
+              "value": "revolution_202411",
+              "url": "https://archive.org/details/revolution_202411"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 817.74,
+          "end": 1147.74,
+          "title": "Neurofunk: KOSSA - DiSCORDiA",
+          "kicker": "06 · MUSIC — NEUROFUNK",
+          "heading": "KOSSA - DiSCORDiA",
+          "body": "Performed by KOSSA",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "KOSSA"
+            },
+            {
+              "label": "Archive",
+              "value": "KOSSADiSCORDiA",
+              "url": "https://archive.org/details/KOSSADiSCORDiA"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1147.74,
+          "end": 1200.16,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "07 · SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "New wave of BTS’ Singapore concert tickets sold out within 35 minutes of release - The Straits Times (See official event page for ticket pricing) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 - CNA (See official event page for ticket pricing) · BTS to release more Singapore con",
+          "meta": [
+            {
+              "label": "SG Arts Listing",
+              "value": "New wave of BTS’ Singapore concert tic (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWNRMWZlYUdjaXRZcm5sUjRjTGFmTHZmUXRPTHJqVFl3amJDaklaWTFTTUFZRlU5QVBsTXBKcW1iUV9rVVBGcjRlR3hxUlJHSml5R1BkdmdoVUp6bFVzLXJwX19rN0JhbXJrZmN3SjVVTjcwaFRGYTdNU1dkc0NrSkRvX0VqeFdxTmJRUGNYWTE1cFZ0LW1kaGJFdjdFR1lyOENBZ3NzYjJERGkwN0FBWDg1Mkh0Y1YzUk9QY0xmbzJMRWp1dXc?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "BTS Singapore concert tickets linked t (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "BTS to release more Singapore concert  (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVnppUXdLZDVFMEZkclVtczdaT3AxTnNobWk2dkZDTEpnM2NvTzNuZnk2d3JDblhocUdGR2cxZ1VHQXQwc2RqQTFwVUk1cUJ6OU1JbUZwQmpEY0pzTVhhdmtWOHI5eVZLT2NaM2tjNGtYNUxac0s3Rk41dkU2NE5GdEZmTV85MXRaZ2ZqU1VFdnUzUGJYeGZrRE1wV09SMEJlcXdFTHk1aGJ3aWtYNzIzQTFZZVAtZGlIYU5MVnZELTduakE5NUl2dWRQckdRd1FoeWh5dVpjSTZxVWtVX0hV?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "More BTS Singapore Concert Tickets on  (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbExqU2FSWFo3OHN5Sm4zVm5VQ290MGhkZUE1dHVLcTFUbmd2TUNwV3lVX2RxQ1FFQllGRzZBd2Ixakhwdm9pMHJtaEhieFRIU29iZ2VsVFo3d3o0TVZURXdlMHg0OFk1UDNmTWVnYTlkTkhTMXBSejNOcDQxR1IySjJwWWJVbzFLMVE?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "\"The Hayley Williams Show\" - The Star  (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hZXpMWUtjQTVOUUdKUWQ2X3JOVHpPS3dzREVRSFM4NThDX1N4RFRIVWpkZnM5MEIxblpGeUk0b3VrNS16NFFKWlhRdGhjWDJoaDNLNlZFYmZOQUlqTFlldXIwcw?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1200.16,
+          "end": 1530.16,
+          "title": "Cumbia: RASTAMAN VIBRATION @radiotimbo.com and nrbg.rs No 4",
+          "kicker": "08 · MUSIC — CUMBIA",
+          "heading": "RASTAMAN VIBRATION @radiotimbo.com and nrbg.rs No 4",
+          "body": "Performed by Miss I Dread",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Miss I Dread"
+            },
+            {
+              "label": "Archive",
+              "value": "RastamanVibrationradiotimbo.comAndNrbg.rsNo4",
+              "url": "https://archive.org/details/RastamanVibrationradiotimbo.comAndNrbg.rsNo4"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1530.16,
+          "end": 1641.46,
+          "title": "Black Metal: Spectral Lore - II",
+          "kicker": "09 · MUSIC — BLACK METAL",
+          "heading": "Spectral Lore - II",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "2.-the-thorns-that-guide-my-warpath",
+              "url": "https://archive.org/details/2.-the-thorns-that-guide-my-warpath"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1641.46,
+          "end": 1659.97,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "Between stimulus and response there is a space. In that space is our power to choose our response. — Viktor Frankl",
+          "body": "When a session feels tense or stuck, you don't have to react to the urgency in the room. Pause in that space—your steadiness is often the most therapeutic intervention you offer. You've spent years building the capacity to stay calm where others feel overwhelmed. Trust that hard-earned poise today.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "When a session feels tense or stuck, you don't have to react to t..."
+            },
+            {
+              "label": "Motivational",
+              "value": "You've spent years building the capacity to stay calm where other..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1659.97,
+          "end": 1674.18,
+          "title": "Daily Closing Reflection",
+          "kicker": "11 · CLOSING REFLECTION",
+          "heading": "Rest & Cognitive Renewal",
+          "body": "Closing reflection on Rest & Cognitive Renewal: Protecting unhurried space for music, culture, and reflection keeps analytical judgement sharp. Thank you for listening to Slayer. Have a grounded day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Rest & Cognitive Renewal"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "label": "Thu, 03 Dec 2026",
       "audioUrl": "./audio/2026-12-03.mp3",
