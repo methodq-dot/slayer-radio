@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-05",
+  "label": "Sat, 05 Dec 2026",
+  "audioUrl": "./audio/2026-12-05.mp3",
+  "durationSec": 1805.28,
+  "segments": [
+    {
+      "id": "intro",
+      "type": "station",
+      "start": 0.0,
+      "end": 19.9,
+      "title": "Slayer Opening",
+      "kicker": "01 · OPENING",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Sat, 05 Dec 2026. Today we cover international developments, six distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+      "meta": [
+        {
+          "label": "Broadcast",
+          "value": "07:00 SGT"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "start": 19.9,
+      "end": 102.07,
+      "title": "International News Bulletin",
+      "kicker": "02 · INTERNATIONAL NEWS",
+      "heading": "6 Verified Stories",
+      "body": "From BBC World: Five killed in explosion at Russian nuclear centre, officials say. Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility. From BBC World: Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress. The US president called chips \"the most powerfu",
+      "meta": [
+        {
+          "label": "BBC World",
+          "value": "Five killed in explosion at Russian nuclear c",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Trump defends Jensen Huang day after Nvidia C",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Ex-Trump adviser John Bolton jailed for misha",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "She spent millions on her ex-husband and his ",
+          "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Russia's claims of Burnham-Macron call 'a new",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Nvidia shares tumble and US markets slide on ",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "type": "music",
+      "start": 102.07,
+      "end": 231.53,
+      "title": "Russian Folk: UNDER THE APPLE TREE",
+      "kicker": "03 · MUSIC — RUSSIAN FOLK",
+      "heading": "UNDER THE APPLE TREE",
+      "body": "Performed by VASILY ANDREEYEV",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "VASILY ANDREEYEV"
+        },
+        {
+          "label": "Archive",
+          "value": "UNDERTHEAPPLETREEOsipovBalalaikaOrchestra",
+          "url": "https://archive.org/details/UNDERTHEAPPLETREEOsipovBalalaikaOrchestra"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "type": "music",
+      "start": 231.53,
+      "end": 561.53,
+      "title": "Bulgarian Folk: Mundofonias 2025262",
+      "kicker": "04 · MUSIC — BULGARIAN FOLK",
+      "heading": "Mundofonias 2025262",
+      "body": "Performed by Juan Antonio Vázquez, Araceli Tzigane, Mundofonías",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Juan Antonio Vázquez, Araceli Tzigane, Mundofonías"
+        },
+        {
+          "label": "Archive",
+          "value": "mundofonias-2025261_202509",
+          "url": "https://archive.org/details/mundofonias-2025261_202509"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "type": "music",
+      "start": 561.53,
+      "end": 891.53,
+      "title": "Future Rave: ASOT 1195",
+      "kicker": "05 · MUSIC — FUTURE RAVE",
+      "heading": "ASOT 1195",
+      "body": "Performed by Armin van Buuren",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Armin van Buuren"
+        },
+        {
+          "label": "Archive",
+          "value": "asot-1195",
+          "url": "https://archive.org/details/asot-1195"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "type": "music",
+      "start": 891.53,
+      "end": 1221.53,
+      "title": "Neurofunk: Neurotoxic Drum & Bass mix by Mador",
+      "kicker": "06 · MUSIC — NEUROFUNK",
+      "heading": "Neurotoxic Drum & Bass mix by Mador",
+      "body": "Performed by Matador",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Matador"
+        },
+        {
+          "label": "Archive",
+          "value": "NeurotoxicDrumBassMixByMador",
+          "url": "https://archive.org/details/NeurotoxicDrumBassMixByMador"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "type": "events",
+      "start": 1221.53,
+      "end": 1270.49,
+      "title": "Singapore Arts & Cultural Guide",
+      "kicker": "07 · SINGAPORE ARTS",
+      "heading": "5 Events This Week",
+      "body": "New wave of BTS’ Singapore concert tickets sold out within 35 minutes of release - The Straits Times (See official event page for ticket pricing) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 - CNA (See official event page for ticket pricing) · \"The Hayley Williams Show\" - The ",
+      "meta": [
+        {
+          "label": "SG Arts Listing",
+          "value": "New wave of BTS’ Singapore concert tic (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWNRMWZlYUdjaXRZcm5sUjRjTGFmTHZmUXRPTHJqVFl3amJDaklaWTFTTUFZRlU5QVBsTXBKcW1iUV9rVVBGcjRlR3hxUlJHSml5R1BkdmdoVUp6bFVzLXJwX19rN0JhbXJrZmN3SjVVTjcwaFRGYTdNU1dkc0NrSkRvX0VqeFdxTmJRUGNYWTE1cFZ0LW1kaGJFdjdFR1lyOENBZ3NzYjJERGkwN0FBWDg1Mkh0Y1YzUk9QY0xmbzJMRWp1dXc?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "BTS Singapore concert tickets linked t (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "\"The Hayley Williams Show\" - The Star  (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hZXpMWUtjQTVOUUdKUWQ2X3JOVHpPS3dzREVRSFM4NThDX1N4RFRIVWpkZnM5MEIxblpGeUk0b3VrNS16NFFKWlhRdGhjWDJoaDNLNlZFYmZOQUlqTFlldXIwcw?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "Upcoming Concerts And Festivals In Sin (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
+          "value": "More BTS Singapore Concert Tickets on  (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbExqU2FSWFo3OHN5Sm4zVm5VQ290MGhkZUE1dHVLcTFUbmd2TUNwV3lVX2RxQ1FFQllGRzZBd2Ixakhwdm9pMHJtaEhieFRIU29iZ2VsVFo3d3o0TVZURXdlMHg0OFk1UDNmTWVnYTlkTkhTMXBSejNOcDQxR1IySjJwWWJVbzFLMVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "type": "music",
+      "start": 1270.49,
+      "end": 1441.85,
+      "title": "Cumbia: Re Piola - Con La Cumbia En La Sangre 2003",
+      "kicker": "08 · MUSIC — CUMBIA",
+      "heading": "Re Piola - Con La Cumbia En La Sangre 2003",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "RePiola-ConLaCumbiaEnLaSangre-2003",
+          "url": "https://archive.org/details/RePiola-ConLaCumbiaEnLaSangre-2003"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "type": "music",
+      "start": 1441.85,
+      "end": 1771.85,
+      "title": "Black Metal: Tuesday Night Mix Tape # 7",
+      "kicker": "09 · MUSIC — BLACK METAL",
+      "heading": "Tuesday Night Mix Tape # 7",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "tuesday-night-mix-tape-7",
+          "url": "https://archive.org/details/tuesday-night-mix-tape-7"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "type": "psych",
+      "start": 1771.85,
+      "end": 1788.39,
+      "title": "Personal Psychological Reinforcement",
+      "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+      "heading": "The curious paradox is that when I accept myself just as I am, then I can change. — Carl Rogers",
+      "body": "Release the pressure to be a flawless clinician in every interaction. Meeting your own limits with honesty models the exact self-acceptance you invite your clients to practice. Your effectiveness doesn't come from perfection; it comes from genuine, grounded presence.",
+      "meta": [
+        {
+          "label": "Clinical",
+          "value": "Release the pressure to be a flawless clinician in every interact..."
+        },
+        {
+          "label": "Motivational",
+          "value": "Your effectiveness doesn't come from perfection; it comes from ge..."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "start": 1788.39,
+      "end": 1805.28,
+      "title": "Daily Closing Reflection",
+      "kicker": "11 · CLOSING REFLECTION",
+      "heading": "Intellectual Curiosity & Perspective",
+      "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Slayer. Have a grounded day ahead.",
+      "meta": [
+        {
+          "label": "Theme",
+          "value": "Intellectual Curiosity & Perspective"
+        }
+      ]
+    }
+  ]
+}
