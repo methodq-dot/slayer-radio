@@ -1,6 +1,271 @@
 {
   "episodes": [
     {
+      "date": "2026-12-06",
+      "label": "Sun, 06 Dec 2026",
+      "audioUrl": "./audio/2026-12-06.mp3",
+      "durationSec": 1934.05,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 19.9,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Sun, 06 Dec 2026. Today we cover international developments, six distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 19.9,
+          "end": 103.51,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "6 Verified Stories",
+          "body": "From BBC World: US military executes Fort Hood attacker by firing squad. The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle. From BBC World: Three foreigners among eight killed in militant attack on Pakistan mine. Dozens more were held hostage in the attack on the Reko Diq",
+          "meta": [
+            {
+              "label": "BBC World",
+              "value": "US military executes Fort Hood attacker by fi",
+              "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Three foreigners among eight killed in milita",
+              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "From 'Signalgate' to White House press secret",
+              "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Luigi Mangione's lawyers ask for 25-year maxi",
+              "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Pilot rescued after US fighter jet downed in ",
+              "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Hezbollah says it is launching political move",
+              "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 103.51,
+          "end": 275.66,
+          "title": "Russian Folk: TOVARISCHI SRC 1149 TOVARISCHI CHASTUSHKI",
+          "kicker": "03 · MUSIC — RUSSIAN FOLK",
+          "heading": "TOVARISCHI SRC 1149 TOVARISCHI CHASTUSHKI",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "TOVARISCHI_SRC-1149_TOVARISCHI_CHASTUSHKI",
+              "url": "https://archive.org/details/TOVARISCHI_SRC-1149_TOVARISCHI_CHASTUSHKI"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 275.66,
+          "end": 605.66,
+          "title": "Bulgarian Folk: Mundofonias 2025263",
+          "kicker": "04 · MUSIC — BULGARIAN FOLK",
+          "heading": "Mundofonias 2025263",
+          "body": "Performed by Juan Antonio Vázquez, Araceli Tzigane, Mundofonías",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Juan Antonio Vázquez, Araceli Tzigane, Mundofonías"
+            },
+            {
+              "label": "Archive",
+              "value": "mundofonias-2025263",
+              "url": "https://archive.org/details/mundofonias-2025263"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 605.66,
+          "end": 935.66,
+          "title": "Future Rave: ASOT 1084",
+          "kicker": "05 · MUSIC — FUTURE RAVE",
+          "heading": "ASOT 1084",
+          "body": "Performed by Armin van Buuren",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Armin van Buuren"
+            },
+            {
+              "label": "Archive",
+              "value": "asot-1084",
+              "url": "https://archive.org/details/asot-1084"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 935.66,
+          "end": 1265.66,
+          "title": "Neurofunk: coderedfm17022024",
+          "kicker": "06 · MUSIC — NEUROFUNK",
+          "heading": "coderedfm17022024",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "coderedfm17022024",
+              "url": "https://archive.org/details/coderedfm17022024"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1265.66,
+          "end": 1314.48,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "07 · SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "New wave of BTS’ Singapore concert tickets sold out within 35 minutes of release - The Straits Times (See official event page for ticket pricing) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 - CNA (See official event page for ticket pricing) · Upcoming Concerts And Festivals I",
+          "meta": [
+            {
+              "label": "SG Arts Listing",
+              "value": "New wave of BTS’ Singapore concert tic (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWNRMWZlYUdjaXRZcm5sUjRjTGFmTHZmUXRPTHJqVFl3amJDaklaWTFTTUFZRlU5QVBsTXBKcW1iUV9rVVBGcjRlR3hxUlJHSml5R1BkdmdoVUp6bFVzLXJwX19rN0JhbXJrZmN3SjVVTjcwaFRGYTdNU1dkc0NrSkRvX0VqeFdxTmJRUGNYWTE1cFZ0LW1kaGJFdjdFR1lyOENBZ3NzYjJERGkwN0FBWDg1Mkh0Y1YzUk9QY0xmbzJMRWp1dXc?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "BTS Singapore concert tickets linked t (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "Upcoming Concerts And Festivals In Sin (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "\"The Hayley Williams Show\" - The Star  (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hZXpMWUtjQTVOUUdKUWQ2X3JOVHpPS3dzREVRSFM4NThDX1N4RFRIVWpkZnM5MEIxblpGeUk0b3VrNS16NFFKWlhRdGhjWDJoaDNLNlZFYmZOQUlqTFlldXIwcw?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "More BTS Singapore Concert Tickets on  (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbExqU2FSWFo3OHN5Sm4zVm5VQ290MGhkZUE1dHVLcTFUbmd2TUNwV3lVX2RxQ1FFQllGRzZBd2Ixakhwdm9pMHJtaEhieFRIU29iZ2VsVFo3d3o0TVZURXdlMHg0OFk1UDNmTWVnYTlkTkhTMXBSejNOcDQxR1IySjJwWWJVbzFLMVE?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1314.48,
+          "end": 1571.6,
+          "title": "Cumbia: LA POLI",
+          "kicker": "08 · MUSIC — CUMBIA",
+          "heading": "LA POLI",
+          "body": "Performed by daleduro/luisao",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "daleduro/luisao"
+            },
+            {
+              "label": "Archive",
+              "value": "LaPoli",
+              "url": "https://archive.org/details/LaPoli"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1571.6,
+          "end": 1901.6,
+          "title": "Black Metal: HOT AS IN HELL",
+          "kicker": "09 · MUSIC — BLACK METAL",
+          "heading": "HOT AS IN HELL",
+          "body": "Performed by DJAXOV",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "DJAXOV"
+            },
+            {
+              "label": "Archive",
+              "value": "hot-as-hell-final-mix",
+              "url": "https://archive.org/details/hot-as-hell-final-mix"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1901.6,
+          "end": 1919.46,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "It is the relationship that heals. — Irvin Yalom",
+          "body": "Even when a specific technique stalls, the consistent safety and attunement you provide is actively doing its work beneath the surface. You show up day after day as a reliable anchor in other people's hardest chapters. That quiet consistency matters more than any single outcome.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "Even when a specific technique stalls, the consistent safety and ..."
+            },
+            {
+              "label": "Motivational",
+              "value": "You show up day after day as a reliable anchor in other people's ..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1919.46,
+          "end": 1934.05,
+          "title": "Daily Closing Reflection",
+          "kicker": "11 · CLOSING REFLECTION",
+          "heading": "Meaning in Daily Craft",
+          "body": "Closing reflection on Meaning in Daily Craft: Quiet consistency in clinical and creative work compounds over years in ways rarely visible in a single day. Thank you for listening to Slayer. Have a grounded day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Meaning in Daily Craft"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "label": "Sat, 05 Dec 2026",
       "audioUrl": "./audio/2026-12-05.mp3",
