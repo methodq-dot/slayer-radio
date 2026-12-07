@@ -1,6 +1,251 @@
 {
   "episodes": [
     {
+      "date": "2026-12-07",
+      "label": "Mon, 07 Dec 2026",
+      "audioUrl": "./audio/2026-12-07.mp3",
+      "durationSec": 1942.46,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 19.94,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Mon, 07 Dec 2026. Today we cover international developments, six distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 19.94,
+          "end": 101.42,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "6 Verified Stories",
+          "body": "From BBC World: Eisenkot says he's ready to form Israeli government. His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government. From BBC World: Fighter jet downed near Hormuz was 'friendly fire' incident, US military says. The pilot ejected and was rescued by a drone boat after the F-16 figh",
+          "meta": [
+            {
+              "label": "BBC World",
+              "value": "Eisenkot says he's ready to form Israeli gove",
+              "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Fighter jet downed near Hormuz was 'friendly ",
+              "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "One year on from Bondi Beach shooting, Austra",
+              "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Democratic Senate leader Chuck Schumer will n",
+              "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "New Yorkers march to honour immigrant chef ki",
+              "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Hamas military chief killed in overnight Gaza",
+              "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 101.42,
+          "end": 431.42,
+          "title": "Russian Folk: Balalaika Favorites",
+          "kicker": "03 · MUSIC — RUSSIAN FOLK",
+          "heading": "Balalaika Favorites",
+          "body": "Performed by Osipov State Russian Folk Orchestra",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Osipov State Russian Folk Orchestra"
+            },
+            {
+              "label": "Archive",
+              "value": "BalalaikaFavorites",
+              "url": "https://archive.org/details/BalalaikaFavorites"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 431.42,
+          "end": 583.8,
+          "title": "Bulgarian Folk: Spatsiba, mon amour",
+          "kicker": "04 · MUSIC — BULGARIAN FOLK",
+          "heading": "Spatsiba, mon amour",
+          "body": "Performed by Don Claude",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Don Claude"
+            },
+            {
+              "label": "Archive",
+              "value": "SpatsibaMonAmour",
+              "url": "https://archive.org/details/SpatsibaMonAmour"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 583.8,
+          "end": 913.8,
+          "title": "Future Rave: ASOT 1285",
+          "kicker": "05 · MUSIC — FUTURE RAVE",
+          "heading": "ASOT 1285",
+          "body": "Performed by Armin van Buuren",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Armin van Buuren"
+            },
+            {
+              "label": "Archive",
+              "value": "asot-1285",
+              "url": "https://archive.org/details/asot-1285"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 913.8,
+          "end": 1243.8,
+          "title": "Neurofunk: Smithee Vs. Androgen - Extended Vision Mix",
+          "kicker": "06 · MUSIC — NEUROFUNK",
+          "heading": "Smithee Vs. Androgen - Extended Vision Mix",
+          "body": "Performed by Smithee & Androgen",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Smithee & Androgen"
+            },
+            {
+              "label": "Archive",
+              "value": "SmitheeVsAndrogenExtendedVisionMix",
+              "url": "https://archive.org/details/SmitheeVsAndrogenExtendedVisionMix"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1243.8,
+          "end": 1250.88,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "07 · SINGAPORE ARTS",
+          "heading": "0 Events This Week",
+          "body": "Check current Singapore performances and exhibitions at Esplanade, National Gallery Singapore, and SISTIC.",
+          "meta": [
+            {
+              "label": "Esplanade",
+              "value": "What's On",
+              "url": "https://www.esplanade.com/whats-on"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1250.88,
+          "end": 1580.88,
+          "title": "Cumbia: Apertura 20 7 18",
+          "kicker": "08 · MUSIC — CUMBIA",
+          "heading": "Apertura 20 7 18",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "Apertura20718",
+              "url": "https://archive.org/details/Apertura20718"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1580.88,
+          "end": 1910.88,
+          "title": "Black Metal: Formless Black - Ponosni otac školskog strelca",
+          "kicker": "09 · MUSIC — BLACK METAL",
+          "heading": "Formless Black - Ponosni otac školskog strelca",
+          "body": "Performed by Justin Barger",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Justin Barger"
+            },
+            {
+              "label": "Archive",
+              "value": "FormlessBlackPonosniotackolskogstrelca",
+              "url": "https://archive.org/details/FormlessBlackPonosniotackolskogstrelca"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1910.88,
+          "end": 1928.25,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "The goal is not to get rid of all pain, but to live a life worth living alongside it. — Steven Hayes",
+          "body": "You aren't responsible for erasing every distress a client carries; you're helping them build a wider, freer life even while uncertainty remains. Let go of carrying your clients' outcomes on your shoulders alone. Walk beside them with clear boundaries and steady confidence.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "You aren't responsible for erasing every distress a client carrie..."
+            },
+            {
+              "label": "Motivational",
+              "value": "Let go of carrying your clients' outcomes on your shoulders alone..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1928.25,
+          "end": 1942.46,
+          "title": "Daily Closing Reflection",
+          "kicker": "11 · CLOSING REFLECTION",
+          "heading": "Rest & Cognitive Renewal",
+          "body": "Closing reflection on Rest & Cognitive Renewal: Protecting unhurried space for music, culture, and reflection keeps analytical judgement sharp. Thank you for listening to Slayer. Have a grounded day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Rest & Cognitive Renewal"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "label": "Sun, 06 Dec 2026",
       "audioUrl": "./audio/2026-12-06.mp3",
