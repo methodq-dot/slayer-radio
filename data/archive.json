@@ -1,6 +1,271 @@
 {
   "episodes": [
     {
+      "date": "2026-12-08",
+      "label": "Tue, 08 Dec 2026",
+      "audioUrl": "./audio/2026-12-08.mp3",
+      "durationSec": 1808.76,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 19.87,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Tue, 08 Dec 2026. Today we cover international developments, six distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 19.87,
+          "end": 102.31,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "6 Verified Stories",
+          "body": "From BBC World: Two years after Assad, optimism gives way to realism in Syria. It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads. From BBC World: Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down. The move is intended to pressure Democrats and",
+          "meta": [
+            {
+              "label": "BBC World",
+              "value": "Two years after Assad, optimism gives way to ",
+              "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Pentagon prepares to pull troops from Europe ",
+              "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "North Koreans told to use app to donate for w",
+              "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Eisenkot's plan could make him Israel's next ",
+              "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Nvidia shares fall further as Huang's affair ",
+              "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Belgian murderer swaps clothes with daughter ",
+              "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 102.31,
+          "end": 315.13,
+          "title": "Russian Folk: Moscow Nights: Russian Folk Songs",
+          "kicker": "03 · MUSIC — RUSSIAN FOLK",
+          "heading": "Moscow Nights: Russian Folk Songs",
+          "body": "Performed by M-Classic Records",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "M-Classic Records"
+            },
+            {
+              "label": "Archive",
+              "value": "11_20250508_202505",
+              "url": "https://archive.org/details/11_20250508_202505"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 315.13,
+          "end": 645.13,
+          "title": "Bulgarian Folk: //18-12-2008//23:24:46//19:09min",
+          "kicker": "04 · MUSIC — BULGARIAN FOLK",
+          "heading": "//18-12-2008//23:24:46//19:09min",
+          "body": "Performed by NotThisBody",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "NotThisBody"
+            },
+            {
+              "label": "Archive",
+              "value": "18-12-20082324461909min",
+              "url": "https://archive.org/details/18-12-20082324461909min"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 645.13,
+          "end": 975.13,
+          "title": "Future Rave: TheVal On'Air - MixJuly2020",
+          "kicker": "05 · MUSIC — FUTURE RAVE",
+          "heading": "TheVal On'Air - MixJuly2020",
+          "body": "Performed by TheVal On'Air",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "TheVal On'Air"
+            },
+            {
+              "label": "Archive",
+              "value": "the-val-on-air-mix-july-2020",
+              "url": "https://archive.org/details/the-val-on-air-mix-july-2020"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 975.13,
+          "end": 1305.13,
+          "title": "Neurofunk: Bulletstorm Code Red Radio Mix # 6",
+          "kicker": "06 · MUSIC — NEUROFUNK",
+          "heading": "Bulletstorm Code Red Radio Mix # 6",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "bulletstorm-code-red-radio-mix-6",
+              "url": "https://archive.org/details/bulletstorm-code-red-radio-mix-6"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1305.13,
+          "end": 1351.4,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "07 · SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "\"The Hayley Williams Show\" - The Star Performing Arts Centre (See official event page for ticket pricing) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 - CNA (See official event page for ticket pricing) · Upcoming Concerts And Festivals In Singapore: Dates, Venues And Tickets -",
+          "meta": [
+            {
+              "label": "SG Arts Listing",
+              "value": "\"The Hayley Williams Show\" - The Star  (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hZXpMWUtjQTVOUUdKUWQ2X3JOVHpPS3dzREVRSFM4NThDX1N4RFRIVWpkZnM5MEIxblpGeUk0b3VrNS16NFFKWlhRdGhjWDJoaDNLNlZFYmZOQUlqTFlldXIwcw?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "BTS Singapore concert tickets linked t (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "Upcoming Concerts And Festivals In Sin (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "New wave of BTS’ Singapore concert tic (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWNRMWZlYUdjaXRZcm5sUjRjTGFmTHZmUXRPTHJqVFl3amJDaklaWTFTTUFZRlU5QVBsTXBKcW1iUV9rVVBGcjRlR3hxUlJHSml5R1BkdmdoVUp6bFVzLXJwX19rN0JhbXJrZmN3SjVVTjcwaFRGYTdNU1dkc0NrSkRvX0VqeFdxTmJRUGNYWTE1cFZ0LW1kaGJFdjdFR1lyOENBZ3NzYjJERGkwN0FBWDg1Mkh0Y1YzUk9QY0xmbzJMRWp1dXc?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "Godzilla© Mascot, Ultraman, Free Magur (Free)",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMS1zb2VFbEIySlNwVGoxaWgyaFFxVGNubFUyREFYcVhfekl6RU9yUWFWTXB4NWhPRC0xanctZUE0Ti1wem1FTGZnc3FGSzZtcThpelNBRXFYOHdNOXNaLVlJTGMycjJ0VTJaOVJ1QThYU21TVmU5dUxpVHN0bFpMZg?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1351.4,
+          "end": 1444.58,
+          "title": "Cumbia: MrJuan — Vaibhav Music Archive",
+          "kicker": "08 · MUSIC — CUMBIA",
+          "heading": "MrJuan — Vaibhav Music Archive",
+          "body": "Performed by MrJuan",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "MrJuan"
+            },
+            {
+              "label": "Archive",
+              "value": "vaibhav-archive-music-mrjuan",
+              "url": "https://archive.org/details/vaibhav-archive-music-mrjuan"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1444.58,
+          "end": 1774.58,
+          "title": "Black Metal: Brep 0185",
+          "kicker": "09 · MUSIC — BLACK METAL",
+          "heading": "Brep 0185",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "Brep0185",
+              "url": "https://archive.org/details/Brep0185"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1774.58,
+          "end": 1791.86,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "Radical acceptance rests on letting go of the illusion of control and a willingness to notice and accept things as they are right now. — Marsha Linehan",
+          "body": "When progress moves slower than you hoped, resist turning that frustration inward. Meet the reality of the case with clear eyes and calm clinical curiosity. Slow progress is not failure—it is the honest pace of real human change, and you are equipped to hold it.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "When progress moves slower than you hoped, resist turning that fr..."
+            },
+            {
+              "label": "Motivational",
+              "value": "Slow progress is not failure—it is the honest pace of real human ..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1791.86,
+          "end": 1808.76,
+          "title": "Daily Closing Reflection",
+          "kicker": "11 · CLOSING REFLECTION",
+          "heading": "Intellectual Curiosity & Perspective",
+          "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Slayer. Have a grounded day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Intellectual Curiosity & Perspective"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "label": "Mon, 07 Dec 2026",
       "audioUrl": "./audio/2026-12-07.mp3",
