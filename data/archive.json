@@ -1,6 +1,271 @@
 {
   "episodes": [
     {
+      "date": "2026-12-09",
+      "label": "Wed, 09 Dec 2026",
+      "audioUrl": "./audio/2026-12-09.mp3",
+      "durationSec": 1877.06,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 19.94,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Wed, 09 Dec 2026. Today we cover international developments, six distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 19.94,
+          "end": 105.22,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "6 Verified Stories",
+          "body": "From BBC World: World on borrowed time with AI safety, Microsoft warns. Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting. From BBC World: Far right takes power in German state for first time since World War Two. Germany's chancellor warns of a \"profound turning-point\" after the",
+          "meta": [
+            {
+              "label": "BBC World",
+              "value": "World on borrowed time with AI safety, Micros",
+              "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Far right takes power in German state for fir",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Executive linked to Megaspeed charged with di",
+              "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Batman and Daredevil comic book author Frank ",
+              "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Estonia questions whether Nato ready to fend ",
+              "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "French right-winger Lisnard shakes up preside",
+              "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 105.22,
+          "end": 435.22,
+          "title": "Russian Folk: Balalaika",
+          "kicker": "03 · MUSIC — RUSSIAN FOLK",
+          "heading": "Balalaika",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "0002._202108",
+              "url": "https://archive.org/details/0002._202108"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 435.22,
+          "end": 663.32,
+          "title": "Bulgarian Folk: Martin Ajdarevic 2013 Takav Je Bog 01 Takav Je Bog",
+          "kicker": "04 · MUSIC — BULGARIAN FOLK",
+          "heading": "Martin Ajdarevic 2013 Takav Je Bog 01 Takav Je Bog",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "MartinAjdarevic2013TakavJeBog01TakavJeBog",
+              "url": "https://archive.org/details/MartinAjdarevic2013TakavJeBog01TakavJeBog"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 663.32,
+          "end": 961.84,
+          "title": "Future Rave: Stromtod",
+          "kicker": "05 · MUSIC — FUTURE RAVE",
+          "heading": "Stromtod",
+          "body": "Performed by Stromtod, Stanley Hottek, Sans-Fin, Stahlschlag, Maschinenkrieger KR52, 16Pad Noise Terrorist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Stromtod, Stanley Hottek, Sans-Fin, Stahlschlag, Maschinenkrieger KR52, 16Pad Noise Terrorist"
+            },
+            {
+              "label": "Archive",
+              "value": "stromtod",
+              "url": "https://archive.org/details/stromtod"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 961.84,
+          "end": 1291.84,
+          "title": "Neurofunk: Into the Light (fixed)",
+          "kicker": "06 · MUSIC — NEUROFUNK",
+          "heading": "Into the Light (fixed)",
+          "body": "Performed by Current Value",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Current Value"
+            },
+            {
+              "label": "Archive",
+              "value": "cv-itl",
+              "url": "https://archive.org/details/cv-itl"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1291.84,
+          "end": 1341.06,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "07 · SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "New wave of BTS’ Singapore concert tickets sold out within 35 minutes of release - The Straits Times (See official event page for ticket pricing) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 - CNA (See official event page for ticket pricing) · Upcoming Concerts And Festivals I",
+          "meta": [
+            {
+              "label": "SG Arts Listing",
+              "value": "New wave of BTS’ Singapore concert tic (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWNRMWZlYUdjaXRZcm5sUjRjTGFmTHZmUXRPTHJqVFl3amJDaklaWTFTTUFZRlU5QVBsTXBKcW1iUV9rVVBGcjRlR3hxUlJHSml5R1BkdmdoVUp6bFVzLXJwX19rN0JhbXJrZmN3SjVVTjcwaFRGYTdNU1dkc0NrSkRvX0VqeFdxTmJRUGNYWTE1cFZ0LW1kaGJFdjdFR1lyOENBZ3NzYjJERGkwN0FBWDg1Mkh0Y1YzUk9QY0xmbzJMRWp1dXc?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "BTS Singapore concert tickets linked t (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "Upcoming Concerts And Festivals In Sin (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "\"The Hayley Williams Show\" - The Star  (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hZXpMWUtjQTVOUUdKUWQ2X3JOVHpPS3dzREVRSFM4NThDX1N4RFRIVWpkZnM5MEIxblpGeUk0b3VrNS16NFFKWlhRdGhjWDJoaDNLNlZFYmZOQUlqTFlldXIwcw?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "Singapore Art Week 2027: SEA’s Largest (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBa0FVX3lxTE50ZU5XTzlONzNTUU4tcldhSmUwczlQamMyd1BlcG10b0FfeG44LU1xQ3RZN09oMGVQTHhwQlZCTUdrRzNpb29hRVVoLW0yRXM1S3gzaTZvX1lqRUZvSHBZNDRoYjNfNG9OV2pJ?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1341.06,
+          "end": 1512.02,
+          "title": "Cumbia: Grupo Rayo 1995 Wav",
+          "kicker": "08 · MUSIC — CUMBIA",
+          "heading": "Grupo Rayo 1995 Wav",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "grupo-rayo-1995-wav",
+              "url": "https://archive.org/details/grupo-rayo-1995-wav"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1512.02,
+          "end": 1842.02,
+          "title": "Black Metal: Setting Fire To Sinking Ships",
+          "kicker": "09 · MUSIC — BLACK METAL",
+          "heading": "Setting Fire To Sinking Ships",
+          "body": "Performed by Unruh",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Unruh"
+            },
+            {
+              "label": "Archive",
+              "value": "setting-fire-to-sinking-ships",
+              "url": "https://archive.org/details/setting-fire-to-sinking-ships"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1842.02,
+          "end": 1862.47,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "We suffer more often in imagination than in reality. — Seneca",
+          "body": "Notice when anticipatory self-criticism is louder than the actual evidence in front of you. Return to what is observable, concrete, and within your control. You have navigated complex clinical and academic demands for nearly two decades. You are far more prepared for today than any passing doubt suggests.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "Notice when anticipatory self-criticism is louder than the actual..."
+            },
+            {
+              "label": "Motivational",
+              "value": "You have navigated complex clinical and academic demands for near..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1862.47,
+          "end": 1877.06,
+          "title": "Daily Closing Reflection",
+          "kicker": "11 · CLOSING REFLECTION",
+          "heading": "Meaning in Daily Craft",
+          "body": "Closing reflection on Meaning in Daily Craft: Quiet consistency in clinical and creative work compounds over years in ways rarely visible in a single day. Thank you for listening to Slayer. Have a grounded day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Meaning in Daily Craft"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "label": "Tue, 08 Dec 2026",
       "audioUrl": "./audio/2026-12-08.mp3",
