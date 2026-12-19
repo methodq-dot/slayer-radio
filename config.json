@@ -1,10 +1,10 @@
 {
-  "genres": {
-    "future-rave": {
-      "archive_query": "collection:jamendo AND \"future rave\" AND mediatype:audio",
-      "name": "Future Rave"
-    }
+  "station_name": "Slayer",
+  "singapore_events": {
+    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(exhibition+OR+festival+OR+literary)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en",
+    "max_events": 4
   },
+  "voice": "en-US-AvaNeural",
   "hidden_genres": [
     "synthwave",
     "bulgarian-folk",
@@ -16,21 +16,48 @@
     "russian-folk",
     "neurofunk",
     "k-pop",
-    "dark-ambient"
+    "dark-ambient",
+    "future-rave"
   ],
-  "voice": "en-US-AvaNeural",
-  "station_name": "Slayer",
   "news_feeds": [
     {
-      "url": "https://feeds.npr.org/1004/rss.xml",
-      "name": "NPR World"
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "name": "BBC World"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "name": "WHO News",
+      "url": "https://www.who.int/rss-feeds/news-english.xml"
+    },
+    {
+      "name": "NPR World",
+      "url": "https://feeds.npr.org/1004/rss.xml"
+    },
+    {
+      "url": "https://www.sciencedaily.com/rss/all.xml",
+      "name": "ScienceDaily"
     }
   ],
-  "singapore_events": {
-    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(festival)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en",
-    "max_events": 4
+  "genres": {
+    "brazilian-cumbia": {
+      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"brazilian cumbia\" AND mediatype:audio",
+      "name": "brazilian cumbia"
+    },
+    "mexican-cumbia": {
+      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"mexican cumbia\" AND mediatype:audio",
+      "name": "mexican cumbia"
+    },
+    "argentinian-cumbia": {
+      "name": "argentinian cumbia",
+      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"argentinian cumbia\" AND mediatype:audio"
+    }
   },
   "music_order": [
-    "future-rave"
+    "mexican-cumbia",
+    "argentinian-cumbia",
+    "brazilian-cumbia"
   ]
 }
