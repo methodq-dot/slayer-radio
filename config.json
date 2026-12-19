@@ -1,80 +1,45 @@
 {
   "news_feeds": [
     {
-      "url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "name": "Al Jazeera"
-    },
-    {
-      "url": "https://www.sciencedaily.com/rss/all.xml",
-      "name": "ScienceDaily"
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "name": "WHO News"
     }
   ],
-  "singapore_events": {
-    "max_events": 5,
-    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(literary)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en"
-  },
-  "station_name": "Alyssa When Do You Want Dinner or Running",
+  "music_order": [
+    "future-rave",
+    "dark-ambient",
+    "witch-house"
+  ],
   "genres": {
-    "classical": {
-      "archive_query": "collection:jamendo AND classical AND mediatype:audio",
-      "name": "Classical"
-    },
-    "synthwave": {
-      "name": "Synthwave",
-      "archive_query": "collection:jamendo AND synthwave AND mediatype:audio"
-    },
-    "neurofunk": {
-      "name": "Neurofunk",
-      "archive_query": "collection:jamendo AND neurofunk AND mediatype:audio"
-    },
-    "korean-pop": {
-      "archive_query": "collection:jamendo AND \"korean pop\" AND mediatype:audio",
-      "name": "korean pop"
-    },
-    "black-metal": {
-      "archive_query": "collection:jamendo AND \"black metal\" AND mediatype:audio",
-      "name": "Black Metal"
-    },
-    "russian-folk": {
-      "name": "Russian Folk",
-      "archive_query": "collection:jamendo AND (\"russian folk\" OR balalaika) AND mediatype:audio"
-    },
-    "funky-beats": {
-      "archive_query": "collection:jamendo AND \"funky beats\" AND mediatype:audio",
-      "name": "funky beats"
-    },
-    "cumbia": {
-      "archive_query": "collection:jamendo AND cumbia AND mediatype:audio",
-      "name": "Cumbia"
-    },
-    "bulgarian-folk": {
-      "name": "Bulgarian Folk",
-      "archive_query": "collection:jamendo AND (\"bulgarian folk\" OR balkan) AND mediatype:audio"
-    },
-    "future-rave": {
-      "name": "Future Rave",
-      "archive_query": "collection:jamendo AND \"future rave\" AND mediatype:audio"
-    },
     "dark-ambient": {
       "archive_query": "collection:jamendo AND \"dark ambient\" AND mediatype:audio",
       "name": "Dark Ambient"
     },
-    "jazz": {
-      "name": "Jazz",
-      "archive_query": "collection:jamendo AND jazz AND mediatype:audio"
+    "witch-house": {
+      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"witch house\" AND mediatype:audio",
+      "name": "witch house"
     },
-    "k-pop": {
-      "archive_query": "collection:jamendo AND \"k pop\" AND mediatype:audio",
-      "name": "k pop"
-    },
-    "korean-pop-male-bands": {
-      "archive_query": "collection:jamendo AND \"korean pop male bands\" AND mediatype:audio",
-      "name": "korean pop male bands"
+    "future-rave": {
+      "archive_query": "collection:jamendo AND \"future rave\" AND mediatype:audio",
+      "name": "Future Rave"
     }
   },
-  "music_order": [
-    "korean-pop",
-    "funky-beats"
+  "singapore_events": {
+    "max_events": 4,
+    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(theatre)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en"
+  },
+  "station_name": "Slayer",
+  "hidden_genres": [
+    "synthwave",
+    "bulgarian-folk",
+    "cumbia",
+    "black-metal",
+    "classical",
+    "jazz",
+    "k-pop",
+    "disco",
+    "russian-folk",
+    "neurofunk"
   ],
-  "voice": "en-AU-NatashaNeural"
+  "voice": "en-US-AvaNeural"
 }
