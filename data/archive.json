@@ -1,6 +1,271 @@
 {
   "episodes": [
     {
+      "date": "2026-12-19",
+      "label": "Sat, 19 Dec 2026",
+      "audioUrl": "./audio/2026-12-19.mp3",
+      "durationSec": 2041.98,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 19.58,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Sat, 19 Dec 2026. Today we cover international developments, 6 distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 19.58,
+          "end": 104.23,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "6 Verified Stories",
+          "body": "From BBC World: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO. Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing. From BBC World: Chinese premiere of Dune: Part Three cancelled. Cinemas in several Chinese cities have als",
+          "meta": [
+            {
+              "label": "BBC World",
+              "value": "Luigi Mangione sentenced to more than 35 year",
+              "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Chinese premiere of Dune: Part Three cancelle",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "US says thousands of Somali refugees could be",
+              "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "Ukraine strikes Russian bridge to Crimea, Rus",
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "'Spirit just fell out of my body' - Rihanna d",
+              "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World",
+              "value": "US soldier found guilty of wire fraud in $400",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 104.23,
+          "end": 434.23,
+          "title": "Russian Folk: rainbow family circus & tribal zoo CO 2006 CD 1",
+          "kicker": "MUSIC — RUSSIAN FOLK",
+          "heading": "rainbow family circus & tribal zoo CO 2006 CD 1",
+          "body": "Performed by tenali",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "tenali"
+            },
+            {
+              "label": "Archive",
+              "value": "2006_CO_rainbow_gathering_CD1",
+              "url": "https://archive.org/details/2006_CO_rainbow_gathering_CD1"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 434.23,
+          "end": 637.88,
+          "title": "Bulgarian Folk: Croatian custom CD album of songs",
+          "kicker": "MUSIC — BULGARIAN FOLK",
+          "heading": "Croatian custom CD album of songs",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "customcroatiancdalbumfolkpop",
+              "url": "https://archive.org/details/customcroatiancdalbumfolkpop"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 637.88,
+          "end": 967.88,
+          "title": "Future Rave: OnderKoffer! MIX.1524 (Techno & Hardcore)",
+          "kicker": "MUSIC — FUTURE RAVE",
+          "heading": "OnderKoffer! MIX.1524 (Techno & Hardcore)",
+          "body": "Performed by OnderKoffer!",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "OnderKoffer!"
+            },
+            {
+              "label": "Archive",
+              "value": "mix.-1524",
+              "url": "https://archive.org/details/mix.-1524"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 967.88,
+          "end": 1297.88,
+          "title": "Neurofunk: John B Podcast 001; Live @ Therapy, London",
+          "kicker": "MUSIC — NEUROFUNK",
+          "heading": "John B Podcast 001; Live @ Therapy, London",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "john-b-podcast-001-live-therapy-london",
+              "url": "https://archive.org/details/john-b-podcast-001-live-therapy-london"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1297.88,
+          "end": 1349.89,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "07 · SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows - The Straits Times ($175) · BTS in Singapore: Ticket advisories, bag restrictions, concert timings and what to know before going - CNA (See official event page for ticket pricing) · At Least S$175,000 Lost in 188 BTS Singapore Concert Ticket Scam Cases",
+          "meta": [
+            {
+              "label": "SG Arts Listing",
+              "value": "At least $175,000 lost to BTS concert  ($175)",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "BTS in Singapore: Ticket advisories, b (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYThVMURUVzVPTURpc2hZQ19rMnRQSXpsQS1XWFYwbl9DZ2FoaFRpbWJlek9wVncxYjZqbnN1VUZ6aEpHeUFoS0QwLVFTVG9VcXJRZzY3NlM3Tk9JaGtWQ09QRENJSjE3LVNtVUx1c1NfNkl5YnljUkcyOWJLdUVqeUtkbDdLVnpQZmxtdVIxdTd5U3Y4R2dKaXNuTHhGZGt2elpnRnlNNmxkbkFLTmNFXzc5enpmMjNvcnpwN0JGVlp5ZS1XMVE?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "At Least S$175,000 Lost in 188 BTS Sin ($175)",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZTV1QzMwRjQ3OWNlSkYyNDJBdGxNdVJDZ0ZieUFFOTJsVWgzUkdLQ2JneFhuUWZuTFRfLWZyTWJSMmZ4TTN5MXU1LUo4TDJ1WG1NQUdXbVY5ZzhjLTJtbjBfOTl1dlZZbXlfVWFUSWlBQk1xS1dBZ3BhR2J3SVBLTDEtem1ucnJ2MmFuN1hBVGxZbndHdmJyanF3SzZVZEotajFVXw?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "Still waiting for a BTS ticket? Ticket (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ1hPOWwyZ3ZCOThWZ3pIeDk0RXhJdU5XNTExUVJnSzNHbzN6ZUczY0xleFVUc2U4NWxXT0ZBUEJWcFJ1VjU2QTNLakVlWkFWMW9zOVhwa0w4eTJaV0t2NGFfREtCR05aREc5M1J6U2NoTGhhNHJzTjRNVjRZM244ZnNfdFpFOU1CbHllWW0wUVlDdUFqUExvYnR6UU9odHZzQnNkYzB5dFctVlBybGdWOS1ybmF2TGpLaG42WGdDUHRFUDE0QUkxSjltYklqQmpTRnU0?oc=5"
+            },
+            {
+              "label": "SG Arts Listing",
+              "value": "Upcoming Concerts And Festivals In Sin (See official event page for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1349.89,
+          "end": 1679.89,
+          "title": "Cumbia: GipsyKumbiaOrchestra(radioZudaka)",
+          "kicker": "MUSIC — CUMBIA",
+          "heading": "GipsyKumbiaOrchestra(radioZudaka)",
+          "body": "Performed by RadioRelajo",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "RadioRelajo"
+            },
+            {
+              "label": "Archive",
+              "value": "GipsyKumbiaOrchestraradioZudaka",
+              "url": "https://archive.org/details/GipsyKumbiaOrchestraradioZudaka"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1679.89,
+          "end": 2009.89,
+          "title": "Black Metal: Sznur - Ludzina",
+          "kicker": "MUSIC — BLACK METAL",
+          "heading": "Sznur - Ludzina",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "thapelopower.co.za-sznur-ludzina-full-album-premiere-256-kbps",
+              "url": "https://archive.org/details/thapelopower.co.za-sznur-ludzina-full-album-premiere-256-kbps"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 2009.89,
+          "end": 2025.32,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "Between stimulus and response there is a space. In that space is our power to choose our response. — Viktor Frankl",
+          "body": "When a session feels tense or stuck, pause in that space—your steadiness is often the most therapeutic intervention you offer. You've spent years building the capacity to stay calm where others feel overwhelmed. Trust that hard-earned poise today.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "When a session feels tense or stuck, pause in that space—your ste..."
+            },
+            {
+              "label": "Motivational",
+              "value": "You've spent years building the capacity to stay calm where other..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 2025.32,
+          "end": 2041.98,
+          "title": "Daily Closing Reflection",
+          "kicker": "11 · CLOSING REFLECTION",
+          "heading": "Intellectual Curiosity & Perspective",
+          "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Slayer. Have a grounded day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Intellectual Curiosity & Perspective"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "label": "Wed, 09 Dec 2026",
       "audioUrl": "./audio/2026-12-09.mp3",
