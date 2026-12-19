@@ -2,17 +2,17 @@
   "date": "2026-12-19",
   "label": "Sat, 19 Dec 2026",
   "audioUrl": "./audio/2026-12-19.mp3",
-  "durationSec": 685.54,
+  "durationSec": 760.11,
   "segments": [
     {
       "id": "intro",
       "type": "station",
       "start": 0.0,
-      "end": 23.52,
-      "title": "Alyssa When Do You Want Dinner or Running Opening",
+      "end": 20.5,
+      "title": "Slayer Opening",
       "kicker": "01 · OPENING",
-      "heading": "Good Morning — This is Alyssa When Do You Want Dinner or Running",
-      "body": "Good morning. This is Alyssa When Do You Want Dinner or Running, your daily 07:00 Singapore broadcast for Sat, 19 Dec 2026. Today we cover international developments, 2 distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily Singapore broadcast for Saturday, 19 December 2026. Coming up today: international headlines, 3 curated music genres, a guide to arts and cultural events in Singapore, quote-based psychological reinforcement, and a closing reflection.",
       "meta": [
         {
           "label": "Broadcast",
@@ -23,109 +23,140 @@
     {
       "id": "news",
       "type": "news",
-      "start": 23.52,
-      "end": 83.95,
+      "start": 20.5,
+      "end": 165.02,
       "title": "International News Bulletin",
       "kicker": "02 · INTERNATIONAL NEWS",
-      "heading": "2 Verified Stories",
-      "body": "From ScienceDaily: Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength. Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, wit",
+      "heading": "5 Verified Stories",
+      "body": "From WHO News. Managing the COVID-19 infodemic, Promoting healthy behaviours and mitigating the harm from misinformation and disinformation. The Coronavirus disease, COVID-19, is the first pandemic in history in which technology and social media are being used on a massive scale to keep people safe, informed, productive and connected. At ",
       "meta": [
         {
-          "label": "ScienceDaily",
-          "value": "Goodbye plastic? Scientists grow a supermater",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+          "label": "WHO News",
+          "value": "Managing the COVID-19 infodemic: Promoting he",
+          "url": "https://www.who.int/news/item/23-09-2020-managing-the-covid-19-infodemic-promoting-healthy-behaviours-and-mitigating-the-harm-from-misinformation-and-disinformation"
         },
         {
-          "label": "ScienceDaily",
-          "value": "146,000-year-old discovery reveals the hidden",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+          "label": "WHO News",
+          "value": "WHO’s three messages for UNGA75",
+          "url": "https://www.who.int/news/item/15-09-2020-who-s-three-messages-for-unga75"
+        },
+        {
+          "label": "WHO News",
+          "value": "COVID-19 could reverse decades of progress to",
+          "url": "https://www.who.int/news/item/09-09-2020-covid-19-could-reverse-decades-of-progress-toward-eliminating-preventable-child-deaths-agencies-warn"
+        },
+        {
+          "label": "WHO News",
+          "value": "In WHO global pulse survey, 90% of countries ",
+          "url": "https://www.who.int/news/item/31-08-2020-in-who-global-pulse-survey-90-of-countries-report-disruptions-to-essential-health-services-since-covid-19-pandemic"
+        },
+        {
+          "label": "WHO News",
+          "value": "172 countries and multiple candidate vaccines",
+          "url": "https://www.who.int/news/item/24-08-2020-172-countries-and-multiple-candidate-vaccines-engaged-in-covid-19-vaccine-global-access-facility"
         }
       ]
     },
     {
       "id": "m1",
       "type": "music",
-      "start": 83.95,
-      "end": 413.95,
-      "title": "korean pop: VOA1 [Voice of America] - The Hits : April 25, 2019 11:00AM-12:00PM EDT",
-      "kicker": "MUSIC — KOREAN POP",
-      "heading": "VOA1 [Voice of America] - The Hits : April 25, 2019 11:00AM-12:00PM EDT",
-      "body": "Performed by Archive Artist",
+      "start": 165.02,
+      "end": 495.02,
+      "title": "Future Rave: Kinky Trix",
+      "kicker": "MUSIC — FUTURE RAVE",
+      "heading": "Kinky Trix",
+      "body": "Performed by John Rowe",
       "meta": [
         {
           "label": "Artist",
-          "value": "Archive Artist"
+          "value": "John Rowe"
         },
         {
           "label": "Archive",
-          "value": "VOA1_The_Hits_20190425_150000",
-          "url": "https://archive.org/details/VOA1_The_Hits_20190425_150000"
+          "value": "KinkyTrix",
+          "url": "https://archive.org/details/KinkyTrix"
         }
       ]
     },
     {
       "id": "m2",
       "type": "music",
-      "start": 413.95,
-      "end": 594.22,
-      "title": "funky beats: IUMA: The Future Funk Entertainment Project",
-      "kicker": "MUSIC — FUNKY BEATS",
-      "heading": "IUMA: The Future Funk Entertainment Project",
-      "body": "Performed by Archive Artist",
+      "start": 495.02,
+      "end": 610.18,
+      "title": "Dark Ambient: [GV571] Songs From A Tomb - Dream Inside Locked Room",
+      "kicker": "MUSIC — DARK AMBIENT",
+      "heading": "[GV571] Songs From A Tomb - Dream Inside Locked Room",
+      "body": "Performed by Songs From A Tomb",
       "meta": [
         {
           "label": "Artist",
-          "value": "Archive Artist"
+          "value": "Songs From A Tomb"
         },
         {
           "label": "Archive",
-          "value": "iuma-the_future_funk_entertainment_project",
-          "url": "https://archive.org/details/iuma-the_future_funk_entertainment_project"
+          "value": "gv571",
+          "url": "https://archive.org/details/gv571"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "type": "music",
+      "start": 610.18,
+      "end": 700.87,
+      "title": "witch house: I Joyfully Await The Exit",
+      "kicker": "MUSIC — WITCH HOUSE",
+      "heading": "I Joyfully Await The Exit",
+      "body": "Performed by Yoshiwaku",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Yoshiwaku"
+        },
+        {
+          "label": "Archive",
+          "value": "yoshiwaku-i-joyfully-await-the-exit",
+          "url": "https://archive.org/details/yoshiwaku-i-joyfully-await-the-exit"
         }
       ]
     },
     {
       "id": "arts",
       "type": "events",
-      "start": 594.22,
-      "end": 648.06,
+      "start": 700.87,
+      "end": 727.42,
       "title": "Singapore Arts & Cultural Guide",
       "kicker": "07 · SINGAPORE ARTS",
-      "heading": "5 Events This Week",
-      "body": "Singapore Writers Festival 2026 Closes with Record Demand - Tempo.co English (See official event page for ticket pricing) · What’s on at the Singapore Writers Festival 2026? - expatliving.sg (See official event page for ticket pricing) · Singapore events: Week of Nov 13 - https://www.tabla.com.sg/ (See official event page for ticket prici",
+      "heading": "4 Events This Week",
+      "body": "Ultimate Singapore Movie Ticket Price Guide [2026 Edition] (check the official listing for ticket pricing) · \"The Hayley Williams Show\" (check the official listing for ticket pricing) · Singapore events: Week of Nov 13 - https://www.tabla.com.sg/ (check the official listing for ticket pricing) · 13 Upcoming Kids’ Theatre Shows, Musicals &",
       "meta": [
         {
-          "label": "SG Arts Listing",
-          "value": "Singapore Writers Festival 2026 Closes (See official event page for ticket pricing)",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2VnazhCNnpyY2laWS1Qc0hzSE1Rb2FGcHVRVEY4V2ltMnB3UDBsdS0tRnpXWnZCVE0wTngyYjVyQUdBRFkxU1VCM3dmLUZOQm95WGpwZEI0ejVnN2twM05FN0wwektmbVF6by05aGhKbG53bkVSZzZkS1VONDZYNlQ1ZDdzVU5VU0UtZVRLY2Q1SnNM?oc=5"
+          "label": "Singapore Arts",
+          "value": "Ultimate Singapore Movie Ticket Price  (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtVEVlSFMxUlBwaUFtNFh3Rm1JMjNMcTNTYjRDNGo5QVlfd2REdm9hYzQ2LU81SlpkMUphZ3NsbGFPQ1FtRGNUSkc0bGp2blU3UGM5RVVzd21ZZlRjZGtNVFI2WGpuUmV0eThrNkNB?oc=5"
         },
         {
-          "label": "SG Arts Listing",
-          "value": "What’s on at the Singapore Writers Fes (See official event page for ticket pricing)",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWpyQ29MclB5UHZFS2w4TFVQQ3JCbWhIc0tCbHQybkxoYlNra1UtY2hjUkhUQTF4bzNiWkh0eUs1U2pHVk5vVE5tVDNkcjdVa0hQaFBDQ2Z1MDUxdXl5TThvai1tb2RMa2duSFEyZU4yTzkwd2V3ZjVhampIV1ZfNWVwdXZkSTFQV3NGTEVR?oc=5"
+          "label": "Singapore Arts",
+          "value": "\"The Hayley Williams Show\" (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hZXpMWUtjQTVOUUdKUWQ2X3JOVHpPS3dzREVRSFM4NThDX1N4RFRIVWpkZnM5MEIxblpGeUk0b3VrNS16NFFKWlhRdGhjWDJoaDNLNlZFYmZOQUlqTFlldXIwcw?oc=5"
         },
         {
-          "label": "SG Arts Listing",
-          "value": "Singapore events: Week of Nov 13 - htt (See official event page for ticket pricing)",
+          "label": "Singapore Arts",
+          "value": "Singapore events: Week of Nov 13 - htt (check the official listing for ticket pricing)",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZk9LYkYycFlfNjh6N2J2T2hGUU0wVUpvcjB3MXRvZU5IZTBWSFA2R1IxZTdHU0ZEc0VTV0VLNWhlbUt6SWJ4ZGZjblp5cnhHZkh3Umo4ZTM5eFpxdEppdHd1SEt6d0ttZ2ZwZDhmQmxXcFdKZkpGdw?oc=5"
         },
         {
-          "label": "SG Arts Listing",
-          "value": "A Guide To Singapore Writers Festival  (See official event page for ticket pricing)",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IUnhWcV9uR2F6Z1FxZ19LczRYQW1wdzlJbmtTczBVM1NYSUw2cmR6T0R0R3IwdzRiTW4wMldxZl84UGdwZi1wd1dTaGNSb08tdFhpVHBGM2dxZ205VkZfSUxQb3lZc1pIWUR1UFBuMl9GVEw1MXNtZDlB?oc=5"
-        },
-        {
-          "label": "SG Arts Listing",
-          "value": "Notes from the first weekend: Timely b (See official event page for ticket pricing)",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXZZSWk2Mk95ZDBmZXdPd09QTHhBNkFGTmZLQnRwZGtSN2ZkYzhLUGhDM01VM2Z6eFFKS1JRMk40XzRQckNOT2ZIQ3B2ZVZzX2xSby13TFpnd2pIbDNCNExySVBuLXJzdmZxTUFweVBvOXByYVhfRGdjOHNRaEo1R3h1TzYwV2RtelAwSFNocndBcDRQalhRLThRQ0RIRFNsQmtxaEEwRVRjNjQwTzNtbzdJZzhMVEVfbnUzYXN2MkpsVDNFSmMtbzFLYw?oc=5"
+          "label": "Singapore Arts",
+          "value": "13 Upcoming Kids’ Theatre Shows, Music (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6Qm9scFJ1WURRMnNKZnlNbTBRR25oVFl2UFd0eXBuQmEyN1lRVVl2QUtMcTBsQ2FYTXhqel9uZVBCWmY2Y0Q2QU41S19hSFZJWkhseGRoeW9kLW5Ca3FnWmlOczNSSVE5Y2NhdmR1Z3Ezdmxp?oc=5"
         }
       ]
     },
     {
       "id": "psych",
       "type": "psych",
-      "start": 648.06,
-      "end": 665.31,
+      "start": 727.42,
+      "end": 742.8,
       "title": "Personal Psychological Reinforcement",
       "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
       "heading": "Between stimulus and response there is a space. In that space is our power to choose our response. — Viktor Frankl",
@@ -144,12 +175,12 @@
     {
       "id": "closing",
       "type": "closing",
-      "start": 665.31,
-      "end": 685.54,
+      "start": 742.8,
+      "end": 760.11,
       "title": "Daily Closing Reflection",
       "kicker": "11 · CLOSING REFLECTION",
       "heading": "Intellectual Curiosity & Perspective",
-      "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Alyssa When Do You Want Dinner or Running. Have a grounded day ahead.",
+      "body": "Closing reflection on Intellectual Curiosity and Perspective. Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Slayer. Have a grounded day ahead.",
       "meta": [
         {
           "label": "Theme",
