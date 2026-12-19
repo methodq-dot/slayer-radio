@@ -2,7 +2,7 @@
   "date": "2026-12-20",
   "label": "Sun, 20 Dec 2026",
   "audioUrl": "./audio/2026-12-20.mp3",
-  "durationSec": 455.63,
+  "durationSec": 441.45,
   "segments": [
     {
       "id": "intro",
@@ -24,52 +24,52 @@
       "id": "news",
       "type": "news",
       "start": 20.5,
-      "end": 105.79,
+      "end": 111.36,
       "title": "International News Bulletin",
       "kicker": "02 · INTERNATIONAL NEWS",
       "heading": "6 Verified Stories",
-      "body": "From BBC World. Romania accuses Russia of attacking three cargo ships in Nato country's waters. Concern has been growing across Europe over Russian moves against countries backing Ukraine. From BBC World. Ukraine says it has identified suspect in Kyiv car bomb that killed senior general. Ukrainian officials have not released the name of t",
+      "body": "From BBC World. Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel. The US Department of State says it will sell 7 dollars.8bn, £6.1bn, in weapons to four allies. From BBC World. Anglo American copper mine in Chile ordered to suspend operations after spill. Chile's environmental watchdog has ordered the mine, east of the ca",
       "meta": [
         {
           "label": "BBC World",
-          "value": "Romania accuses Russia of attacking three car",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          "value": "Top Democrat 'outraged' by US plan to ship $6",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "label": "BBC World",
-          "value": "Ukraine says it has identified suspect in Kyi",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+          "value": "Anglo American copper mine in Chile ordered t",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
         },
         {
           "label": "BBC World",
-          "value": "Sydney to host William's environmental Earths",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+          "value": "First Lady Melania Trump calls anti-Trump Rep",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "label": "Al Jazeera",
-          "value": "Two killed by Israeli strike on southern Leba",
-          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
+          "value": "Arsenal vs Manchester United: Premier League ",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
         },
         {
           "label": "Al Jazeera",
-          "value": "Jerusalem Daily: Israel tightens grip on occu",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
+          "value": "Bangladeshi forces kill five and injure 61 at",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss"
         },
         {
           "label": "Al Jazeera",
-          "value": "US soldier convicted over Nicolas Maduro Poly",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
+          "value": "Police fire tear gas as anti-government prote",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
         }
       ]
     },
     {
       "id": "m1",
       "type": "music",
-      "start": 105.79,
-      "end": 387.73,
-      "title": "mexican cumbia: TUS MENTIRAS - CUMBIA",
+      "start": 111.36,
+      "end": 373.55,
+      "title": "mexican cumbia: La Novia Emferma",
       "kicker": "MUSIC — MEXICAN CUMBIA",
-      "heading": "TUS MENTIRAS - CUMBIA",
+      "heading": "La Novia Emferma",
       "body": "Performed by Archive Artist",
       "meta": [
         {
@@ -78,16 +78,16 @@
         },
         {
           "label": "Archive",
-          "value": "tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial",
-          "url": "https://archive.org/details/tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial"
+          "value": "GrupoEclipseLaNoviaEmferma",
+          "url": "https://archive.org/details/GrupoEclipseLaNoviaEmferma"
         }
       ]
     },
     {
       "id": "arts",
       "type": "events",
-      "start": 387.73,
-      "end": 422.94,
+      "start": 373.55,
+      "end": 408.76,
       "title": "Singapore Arts & Cultural Guide",
       "kicker": "07 · SINGAPORE ARTS",
       "heading": "4 Events This Week",
@@ -118,8 +118,8 @@
     {
       "id": "psych",
       "type": "psych",
-      "start": 422.94,
-      "end": 438.32,
+      "start": 408.76,
+      "end": 424.14,
       "title": "Personal Psychological Reinforcement",
       "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
       "heading": "Between stimulus and response there is a space. In that space is our power to choose our response. — Viktor Frankl",
@@ -138,8 +138,8 @@
     {
       "id": "closing",
       "type": "closing",
-      "start": 438.32,
-      "end": 455.63,
+      "start": 424.14,
+      "end": 441.45,
       "title": "Daily Closing Reflection",
       "kicker": "11 · CLOSING REFLECTION",
       "heading": "Intellectual Curiosity & Perspective",
