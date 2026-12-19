@@ -1,23 +1,55 @@
 {
-  "voice": "en-AU-NatashaNeural",
   "news_feeds": [
     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "name": "Al Jazeera"
     },
     {
       "url": "https://www.sciencedaily.com/rss/all.xml",
       "name": "ScienceDaily"
     }
   ],
+  "singapore_events": {
+    "max_events": 5,
+    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(literary)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en"
+  },
+  "station_name": "Alyssa When Do You Want Dinner or Running",
   "genres": {
+    "classical": {
+      "archive_query": "collection:jamendo AND classical AND mediatype:audio",
+      "name": "Classical"
+    },
     "synthwave": {
       "name": "Synthwave",
       "archive_query": "collection:jamendo AND synthwave AND mediatype:audio"
     },
+    "neurofunk": {
+      "name": "Neurofunk",
+      "archive_query": "collection:jamendo AND neurofunk AND mediatype:audio"
+    },
+    "korean-pop": {
+      "archive_query": "collection:jamendo AND \"korean pop\" AND mediatype:audio",
+      "name": "korean pop"
+    },
+    "black-metal": {
+      "archive_query": "collection:jamendo AND \"black metal\" AND mediatype:audio",
+      "name": "Black Metal"
+    },
+    "russian-folk": {
+      "name": "Russian Folk",
+      "archive_query": "collection:jamendo AND (\"russian folk\" OR balalaika) AND mediatype:audio"
+    },
+    "funky-beats": {
+      "archive_query": "collection:jamendo AND \"funky beats\" AND mediatype:audio",
+      "name": "funky beats"
+    },
     "cumbia": {
-      "name": "Cumbia",
-      "archive_query": "collection:jamendo AND cumbia AND mediatype:audio"
+      "archive_query": "collection:jamendo AND cumbia AND mediatype:audio",
+      "name": "Cumbia"
+    },
+    "bulgarian-folk": {
+      "name": "Bulgarian Folk",
+      "archive_query": "collection:jamendo AND (\"bulgarian folk\" OR balkan) AND mediatype:audio"
     },
     "future-rave": {
       "name": "Future Rave",
@@ -27,49 +59,22 @@
       "archive_query": "collection:jamendo AND \"dark ambient\" AND mediatype:audio",
       "name": "Dark Ambient"
     },
-    "russian-folk": {
-      "name": "Russian Folk",
-      "archive_query": "collection:jamendo AND (\"russian folk\" OR balalaika) AND mediatype:audio"
-    },
-    "korean-pop-male-bands": {
-      "name": "korean pop male bands",
-      "archive_query": "collection:jamendo AND \"korean pop male bands\" AND mediatype:audio"
-    },
-    "classical": {
-      "archive_query": "collection:jamendo AND classical AND mediatype:audio",
-      "name": "Classical"
-    },
-    "black-metal": {
-      "archive_query": "collection:jamendo AND \"black metal\" AND mediatype:audio",
-      "name": "Black Metal"
+    "jazz": {
+      "name": "Jazz",
+      "archive_query": "collection:jamendo AND jazz AND mediatype:audio"
     },
     "k-pop": {
       "archive_query": "collection:jamendo AND \"k pop\" AND mediatype:audio",
       "name": "k pop"
     },
-    "neurofunk": {
-      "name": "Neurofunk",
-      "archive_query": "collection:jamendo AND neurofunk AND mediatype:audio"
-    },
-    "bulgarian-folk": {
-      "name": "Bulgarian Folk",
-      "archive_query": "collection:jamendo AND (\"bulgarian folk\" OR balkan) AND mediatype:audio"
-    },
-    "korean-pop": {
-      "name": "korean pop",
-      "archive_query": "collection:jamendo AND \"korean pop\" AND mediatype:audio"
-    },
-    "jazz": {
-      "archive_query": "collection:jamendo AND jazz AND mediatype:audio",
-      "name": "Jazz"
+    "korean-pop-male-bands": {
+      "archive_query": "collection:jamendo AND \"korean pop male bands\" AND mediatype:audio",
+      "name": "korean pop male bands"
     }
   },
   "music_order": [
-    "korean-pop"
+    "korean-pop",
+    "funky-beats"
   ],
-  "station_name": "Alyssa When Do You Want Dinner or Running",
-  "singapore_events": {
-    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(literary)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en",
-    "max_events": 5
-  }
+  "voice": "en-AU-NatashaNeural"
 }
