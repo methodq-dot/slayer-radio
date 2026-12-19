@@ -2,17 +2,17 @@
   "date": "2026-12-19",
   "label": "Sat, 19 Dec 2026",
   "audioUrl": "./audio/2026-12-19.mp3",
-  "durationSec": 1739.48,
+  "durationSec": 552.14,
   "segments": [
     {
       "id": "intro",
       "type": "station",
       "start": 0.0,
-      "end": 22.63,
-      "title": "Aly Bread Rules Opening",
+      "end": 22.9,
+      "title": "Alyssa You Are Hardworking Opening",
       "kicker": "01 · OPENING",
-      "heading": "Good Morning — This is Aly Bread Rules",
-      "body": "Good morning. This is Aly Bread Rules, your daily 07:00 Singapore broadcast for Sat, 19 Dec 2026. Today we cover international developments, 6 distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+      "heading": "Good Morning — This is Alyssa You Are Hardworking",
+      "body": "Good morning. This is Alyssa You Are Hardworking, your daily 07:00 Singapore broadcast for Sat, 19 Dec 2026. Today we cover international developments, 1 distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
       "meta": [
         {
           "label": "Broadcast",
@@ -23,213 +23,108 @@
     {
       "id": "news",
       "type": "news",
-      "start": 22.63,
-      "end": 115.8,
+      "start": 22.9,
+      "end": 131.83,
       "title": "International News Bulletin",
       "kicker": "02 · INTERNATIONAL NEWS",
       "heading": "6 Verified Stories",
-      "body": "From BBC World: Fiji extends state of disaster as El Niño fuels severe drought. Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels. From BBC World: Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial. \"We are standing here, not because of hatre",
+      "body": "From Al Jazeera: Somali refugees in the US face deportation under new plans. US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card. From Al Jazeera: Amid the rubble, Gaza’s ‘red gold’ strawberries grow again. Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricult",
       "meta": [
         {
-          "label": "BBC World",
-          "value": "Fiji extends state of disaster as El Niño fue",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "label": "BBC World",
-          "value": "Chinese chef Liang Jie Cai, who was killed in",
-          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+          "label": "Al Jazeera",
+          "value": "Somali refugees in the US face deportation un",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"
         },
         {
           "label": "Al Jazeera",
-          "value": "Trump threatens to pull US troops from South ",
-          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+          "value": "Amid the rubble, Gaza’s ‘red gold’ strawberri",
+          "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss"
         },
         {
           "label": "Al Jazeera",
-          "value": "‘We need justice’: Families mourn Nepali sold",
-          "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
+          "value": "White House accused of ‘bypassing Congress’ i",
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
         },
         {
           "label": "Al Jazeera",
-          "value": "Israel launches large-scale ‘military operati",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
+          "value": "Diaz scores to put Bayern back on the winning",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss"
         },
         {
-          "label": "Al Jazeera",
-          "value": "Israeli army shuts roads, tightens restrictio",
-          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss"
+          "label": "ScienceDaily",
+          "value": "Engineers create revolutionary new sound tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm"
+        },
+        {
+          "label": "ScienceDaily",
+          "value": "Honeybee semen contains a secret weapon again",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
         }
       ]
     },
     {
       "id": "m1",
       "type": "music",
-      "start": 115.8,
-      "end": 257.81,
-      "title": "Russian Folk: BURAN Sasha Polinoff Mono",
-      "kicker": "MUSIC — RUSSIAN FOLK",
-      "heading": "BURAN Sasha Polinoff Mono",
-      "body": "Performed by Sasha Polinoff",
+      "start": 131.83,
+      "end": 461.83,
+      "title": "k pop: DT 1 P 2da Temporada 29 03 22",
+      "kicker": "MUSIC — K POP",
+      "heading": "DT 1 P 2da Temporada 29 03 22",
+      "body": "Performed by STATION K-POP",
       "meta": [
         {
           "label": "Artist",
-          "value": "Sasha Polinoff"
+          "value": "STATION K-POP"
         },
         {
           "label": "Archive",
-          "value": "buran-sasha-polinoff-mono",
-          "url": "https://archive.org/details/buran-sasha-polinoff-mono"
-        }
-      ]
-    },
-    {
-      "id": "m2",
-      "type": "music",
-      "start": 257.81,
-      "end": 587.81,
-      "title": "Bulgarian Folk: 2022-06-22 Wednesday Morning Prayer Meeting",
-      "kicker": "MUSIC — BULGARIAN FOLK",
-      "heading": "2022-06-22 Wednesday Morning Prayer Meeting",
-      "body": "Performed by Jeff Machota",
-      "meta": [
-        {
-          "label": "Artist",
-          "value": "Jeff Machota"
-        },
-        {
-          "label": "Archive",
-          "value": "2022-06-22-wmpm-209mb",
-          "url": "https://archive.org/details/2022-06-22-wmpm-209mb"
-        }
-      ]
-    },
-    {
-      "id": "m3",
-      "type": "music",
-      "start": 587.81,
-      "end": 727.8,
-      "title": "Future Rave: 15th Birthday Compilation",
-      "kicker": "MUSIC — FUTURE RAVE",
-      "heading": "15th Birthday Compilation",
-      "body": "Performed by Various Artists",
-      "meta": [
-        {
-          "label": "Artist",
-          "value": "Various Artists"
-        },
-        {
-          "label": "Archive",
-          "value": "kreislauf125",
-          "url": "https://archive.org/details/kreislauf125"
-        }
-      ]
-    },
-    {
-      "id": "m4",
-      "type": "music",
-      "start": 727.8,
-      "end": 1057.8,
-      "title": "Neurofunk: Sweet Dreams (noisia Remix)",
-      "kicker": "MUSIC — NEUROFUNK",
-      "heading": "Sweet Dreams (noisia Remix)",
-      "body": "Performed by Eurythmics",
-      "meta": [
-        {
-          "label": "Artist",
-          "value": "Eurythmics"
-        },
-        {
-          "label": "Archive",
-          "value": "eurythmics-sweet-dreams_noisia-remix",
-          "url": "https://archive.org/details/eurythmics-sweet-dreams_noisia-remix"
+          "value": "dt-1-p-2da-temporada-29-03-22",
+          "url": "https://archive.org/details/dt-1-p-2da-temporada-29-03-22"
         }
       ]
     },
     {
       "id": "arts",
       "type": "events",
-      "start": 1057.8,
-      "end": 1117.52,
+      "start": 461.83,
+      "end": 515.38,
       "title": "Singapore Arts & Cultural Guide",
       "kicker": "07 · SINGAPORE ARTS",
       "heading": "5 Events This Week",
-      "body": "At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows - The Straits Times ($175) · BTS in Singapore: Ticket advisories, bag restrictions, concert timings and what to know before going - CNA (See official event page for ticket pricing) · At Least S$175,000 Lost in 188 BTS Singapore Concert Ticket Scam Cases",
+      "body": "Singapore Writers Festival 2026 Closes with Record Demand - Tempo.co English (See official event page for ticket pricing) · What’s on at the Singapore Writers Festival 2026? - expatliving.sg (See official event page for ticket pricing) · A Guide To Singapore Writers Festival 2026: 10 Activities Not To Miss And More - Harper's Bazaar Singa",
       "meta": [
         {
           "label": "SG Arts Listing",
-          "value": "At least $175,000 lost to BTS concert  ($175)",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+          "value": "Singapore Writers Festival 2026 Closes (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2VnazhCNnpyY2laWS1Qc0hzSE1Rb2FGcHVRVEY4V2ltMnB3UDBsdS0tRnpXWnZCVE0wTngyYjVyQUdBRFkxU1VCM3dmLUZOQm95WGpwZEI0ejVnN2twM05FN0wwektmbVF6by05aGhKbG53bkVSZzZkS1VONDZYNlQ1ZDdzVU5VU0UtZVRLY2Q1SnNM?oc=5"
         },
         {
           "label": "SG Arts Listing",
-          "value": "BTS in Singapore: Ticket advisories, b (See official event page for ticket pricing)",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYThVMURUVzVPTURpc2hZQ19rMnRQSXpsQS1XWFYwbl9DZ2FoaFRpbWJlek9wVncxYjZqbnN1VUZ6aEpHeUFoS0QwLVFTVG9VcXJRZzY3NlM3Tk9JaGtWQ09QRENJSjE3LVNtVUx1c1NfNkl5YnljUkcyOWJLdUVqeUtkbDdLVnpQZmxtdVIxdTd5U3Y4R2dKaXNuTHhGZGt2elpnRnlNNmxkbkFLTmNFXzc5enpmMjNvcnpwN0JGVlp5ZS1XMVE?oc=5"
+          "value": "What’s on at the Singapore Writers Fes (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWpyQ29MclB5UHZFS2w4TFVQQ3JCbWhIc0tCbHQybkxoYlNra1UtY2hjUkhUQTF4bzNiWkh0eUs1U2pHVk5vVE5tVDNkcjdVa0hQaFBDQ2Z1MDUxdXl5TThvai1tb2RMa2duSFEyZU4yTzkwd2V3ZjVhampIV1ZfNWVwdXZkSTFQV3NGTEVR?oc=5"
         },
         {
           "label": "SG Arts Listing",
-          "value": "At Least S$175,000 Lost in 188 BTS Sin ($175)",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZTV1QzMwRjQ3OWNlSkYyNDJBdGxNdVJDZ0ZieUFFOTJsVWgzUkdLQ2JneFhuUWZuTFRfLWZyTWJSMmZ4TTN5MXU1LUo4TDJ1WG1NQUdXbVY5ZzhjLTJtbjBfOTl1dlZZbXlfVWFUSWlBQk1xS1dBZ3BhR2J3SVBLTDEtem1ucnJ2MmFuN1hBVGxZbndHdmJyanF3SzZVZEotajFVXw?oc=5"
+          "value": "A Guide To Singapore Writers Festival  (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IUnhWcV9uR2F6Z1FxZ19LczRYQW1wdzlJbmtTczBVM1NYSUw2cmR6T0R0R3IwdzRiTW4wMldxZl84UGdwZi1wd1dTaGNSb08tdFhpVHBGM2dxZ205VkZfSUxQb3lZc1pIWUR1UFBuMl9GVEw1MXNtZDlB?oc=5"
         },
         {
           "label": "SG Arts Listing",
-          "value": "Still waiting for a BTS ticket? Ticket (See official event page for ticket pricing)",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ1hPOWwyZ3ZCOThWZ3pIeDk0RXhJdU5XNTExUVJnSzNHbzN6ZUczY0xleFVUc2U4NWxXT0ZBUEJWcFJ1VjU2QTNLakVlWkFWMW9zOVhwa0w4eTJaV0t2NGFfREtCR05aREc5M1J6U2NoTGhhNHJzTjRNVjRZM244ZnNfdFpFOU1CbHllWW0wUVlDdUFqUExvYnR6UU9odHZzQnNkYzB5dFctVlBybGdWOS1ybmF2TGpLaG42WGdDUHRFUDE0QUkxSjltYklqQmpTRnU0?oc=5"
+          "value": "Notes from the first weekend: Timely b (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXZZSWk2Mk95ZDBmZXdPd09QTHhBNkFGTmZLQnRwZGtSN2ZkYzhLUGhDM01VM2Z6eFFKS1JRMk40XzRQckNOT2ZIQ3B2ZVZzX2xSby13TFpnd2pIbDNCNExySVBuLXJzdmZxTUFweVBvOXByYVhfRGdjOHNRaEo1R3h1TzYwV2RtelAwSFNocndBcDRQalhRLThRQ0RIRFNsQmtxaEEwRVRjNjQwTzNtbzdJZzhMVEVfbnUzYXN2MkpsVDNFSmMtbzFLYw?oc=5"
         },
         {
           "label": "SG Arts Listing",
-          "value": "Singapore events: Week of Nov 13 - htt (See official event page for ticket pricing)",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZk9LYkYycFlfNjh6N2J2T2hGUU0wVUpvcjB3MXRvZU5IZTBWSFA2R1IxZTdHU0ZEc0VTV0VLNWhlbUt6SWJ4ZGZjblp5cnhHZkh3Umo4ZTM5eFpxdEppdHd1SEt6d0ttZ2ZwZDhmQmxXcFdKZkpGdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "m5",
-      "type": "music",
-      "start": 1117.52,
-      "end": 1373.02,
-      "title": "Cumbia: Consuelo Castillo",
-      "kicker": "MUSIC — CUMBIA",
-      "heading": "Consuelo Castillo",
-      "body": "Performed by Archive Artist",
-      "meta": [
-        {
-          "label": "Artist",
-          "value": "Archive Artist"
-        },
-        {
-          "label": "Archive",
-          "value": "consuelo-castillo-cumbia-enganchado",
-          "url": "https://archive.org/details/consuelo-castillo-cumbia-enganchado"
-        }
-      ]
-    },
-    {
-      "id": "m6",
-      "type": "music",
-      "start": 1373.02,
-      "end": 1703.02,
-      "title": "Black Metal: Catastrophes of Darkness 160723",
-      "kicker": "MUSIC — BLACK METAL",
-      "heading": "Catastrophes of Darkness 160723",
-      "body": "Performed by Karon Diamond",
-      "meta": [
-        {
-          "label": "Artist",
-          "value": "Karon Diamond"
-        },
-        {
-          "label": "Archive",
-          "value": "co-d-160723-cut",
-          "url": "https://archive.org/details/co-d-160723-cut"
+          "value": "Singapore Writers Festival 2026 Return (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UWldCSHkwenhsYkhidl9iU2ZVdm5kcHZsaFpDLU9iTEZIY3RsNjRTUzROYWQ5ZjJsUWdNNmRvVjh2MGQ2TmZvVEEwWmZpektXYmstWVI2OXBaUUFvaS1peUs2RmF4Tm8wWWQ1S3ppOU7SAXZBVV95cUxPbWJXSUhBNHcyelFsMExsY0pERy1aaDFJOEdUWUJGS3VNeGVOUGdGYUlNd25pbkktb0d1NXl3M3o3SkQzMndad2pBTzBxNDhlTnVCdlhubnpyUFlUS3J5ZEs1TURFUFBUamRmUHVldFFEeDJIR3B3?oc=5"
         }
       ]
     },
     {
       "id": "psych",
       "type": "psych",
-      "start": 1703.02,
-      "end": 1720.28,
+      "start": 515.38,
+      "end": 532.63,
       "title": "Personal Psychological Reinforcement",
       "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
       "heading": "Between stimulus and response there is a space. In that space is our power to choose our response. — Viktor Frankl",
@@ -248,12 +143,12 @@
     {
       "id": "closing",
       "type": "closing",
-      "start": 1720.28,
-      "end": 1739.48,
+      "start": 532.63,
+      "end": 552.14,
       "title": "Daily Closing Reflection",
       "kicker": "11 · CLOSING REFLECTION",
       "heading": "Intellectual Curiosity & Perspective",
-      "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Aly Bread Rules. Have a grounded day ahead.",
+      "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Alyssa You Are Hardworking. Have a grounded day ahead.",
       "meta": [
         {
           "label": "Theme",
