@@ -1,71 +1,71 @@
 {
-  "voice": "en-AU-NatashaNeural",
-  "station_name": "Alyssa When Do You Want Dinner or Running",
   "singapore_events": {
-    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(literary)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en",
-    "max_events": 5
+    "max_events": 5,
+    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(literary)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en"
   },
-  "news_feeds": [
-    {
-      "url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "name": "Al Jazeera"
-    },
-    {
-      "name": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/rss/all.xml"
-    }
-  ],
-  "music_order": [
-    "korean-pop-male-bands"
-  ],
   "genres": {
-    "dark-ambient": {
-      "archive_query": "collection:jamendo AND \"dark ambient\" AND mediatype:audio",
-      "name": "Dark Ambient"
-    },
-    "jazz": {
-      "archive_query": "collection:jamendo AND jazz AND mediatype:audio",
-      "name": "Jazz"
-    },
-    "future-rave": {
-      "archive_query": "collection:jamendo AND \"future rave\" AND mediatype:audio",
-      "name": "Future Rave"
-    },
-    "russian-folk": {
-      "name": "Russian Folk",
-      "archive_query": "collection:jamendo AND (\"russian folk\" OR balalaika) AND mediatype:audio"
-    },
-    "korean-pop-male-bands": {
-      "name": "korean pop male bands",
-      "archive_query": "collection:jamendo AND \"korean pop male bands\" AND mediatype:audio"
-    },
     "black-metal": {
       "name": "Black Metal",
       "archive_query": "collection:jamendo AND \"black metal\" AND mediatype:audio"
+    },
+    "bulgarian-folk": {
+      "archive_query": "collection:jamendo AND (\"bulgarian folk\" OR balkan) AND mediatype:audio",
+      "name": "Bulgarian Folk"
     },
     "k-pop": {
       "archive_query": "collection:jamendo AND \"k pop\" AND mediatype:audio",
       "name": "k pop"
     },
-    "neurofunk": {
-      "name": "Neurofunk",
-      "archive_query": "collection:jamendo AND neurofunk AND mediatype:audio"
-    },
     "cumbia": {
       "name": "Cumbia",
       "archive_query": "collection:jamendo AND cumbia AND mediatype:audio"
+    },
+    "russian-folk": {
+      "archive_query": "collection:jamendo AND (\"russian folk\" OR balalaika) AND mediatype:audio",
+      "name": "Russian Folk"
+    },
+    "korean-pop-male-bands": {
+      "archive_query": "collection:jamendo AND \"korean pop male bands\" AND mediatype:audio",
+      "name": "korean pop male bands"
+    },
+    "classical": {
+      "name": "Classical",
+      "archive_query": "collection:jamendo AND classical AND mediatype:audio"
+    },
+    "jazz": {
+      "name": "Jazz",
+      "archive_query": "collection:jamendo AND jazz AND mediatype:audio"
     },
     "synthwave": {
       "name": "Synthwave",
       "archive_query": "collection:jamendo AND synthwave AND mediatype:audio"
     },
-    "bulgarian-folk": {
-      "name": "Bulgarian Folk",
-      "archive_query": "collection:jamendo AND (\"bulgarian folk\" OR balkan) AND mediatype:audio"
+    "future-rave": {
+      "name": "Future Rave",
+      "archive_query": "collection:jamendo AND \"future rave\" AND mediatype:audio"
     },
-    "classical": {
-      "name": "Classical",
-      "archive_query": "collection:jamendo AND classical AND mediatype:audio"
+    "dark-ambient": {
+      "archive_query": "collection:jamendo AND \"dark ambient\" AND mediatype:audio",
+      "name": "Dark Ambient"
+    },
+    "neurofunk": {
+      "archive_query": "collection:jamendo AND neurofunk AND mediatype:audio",
+      "name": "Neurofunk"
     }
-  }
+  },
+  "station_name": "Alyssa When Do You Want Dinner or Running",
+  "news_feeds": [
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "url": "https://www.sciencedaily.com/rss/all.xml",
+      "name": "ScienceDaily"
+    }
+  ],
+  "music_order": [
+    "korean-pop-male-bands"
+  ],
+  "voice": "en-AU-NatashaNeural"
 }
