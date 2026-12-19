@@ -2,17 +2,17 @@
   "date": "2026-12-19",
   "label": "Sat, 19 Dec 2026",
   "audioUrl": "./audio/2026-12-19.mp3",
-  "durationSec": 574.3,
+  "durationSec": 685.54,
   "segments": [
     {
       "id": "intro",
       "type": "station",
       "start": 0.0,
-      "end": 23.62,
+      "end": 23.52,
       "title": "Alyssa When Do You Want Dinner or Running Opening",
       "kicker": "01 · OPENING",
       "heading": "Good Morning — This is Alyssa When Do You Want Dinner or Running",
-      "body": "Good morning. This is Alyssa When Do You Want Dinner or Running, your daily 07:00 Singapore broadcast for Sat, 19 Dec 2026. Today we cover international developments, 1 distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+      "body": "Good morning. This is Alyssa When Do You Want Dinner or Running, your daily 07:00 Singapore broadcast for Sat, 19 Dec 2026. Today we cover international developments, 2 distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
       "meta": [
         {
           "label": "Broadcast",
@@ -23,75 +23,76 @@
     {
       "id": "news",
       "type": "news",
-      "start": 23.62,
-      "end": 161.81,
+      "start": 23.52,
+      "end": 83.95,
       "title": "International News Bulletin",
       "kicker": "02 · INTERNATIONAL NEWS",
-      "heading": "6 Verified Stories",
-      "body": "From Al Jazeera: Israeli air attack on central Gaza kills mother and her teenage daughter. People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering. From Al Jazeera: Powerful floods leave 11 dead and more missing in Ecuador. Intense flooding in western Ecuadoran towns of San Vicente",
+      "heading": "2 Verified Stories",
+      "body": "From ScienceDaily: Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength. Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, wit",
       "meta": [
         {
-          "label": "Al Jazeera",
-          "value": "Israeli air attack on central Gaza kills moth",
-          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
-        },
-        {
-          "label": "Al Jazeera",
-          "value": "Powerful floods leave 11 dead and more missin",
-          "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
+          "label": "ScienceDaily",
+          "value": "Goodbye plastic? Scientists grow a supermater",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
         },
         {
           "label": "ScienceDaily",
-          "value": "Ancient “penis worms” hold genetic secrets fr",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
-        },
-        {
-          "label": "ScienceDaily",
-          "value": "Astronomers accidentally discover the most ch",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
-        },
-        {
-          "label": "ScienceDaily",
-          "value": "Scientists discover a strange Arctic microbe ",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
-        },
-        {
-          "label": "ScienceDaily",
-          "value": "Scientists reveal the hidden cost of losing w",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm"
+          "value": "146,000-year-old discovery reveals the hidden",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
         }
       ]
     },
     {
       "id": "m1",
       "type": "music",
-      "start": 161.81,
-      "end": 483.27,
-      "title": "korean pop male bands: Hiroshima's Survivors, pt. 2",
-      "kicker": "MUSIC — KOREAN POP MALE BANDS",
-      "heading": "Hiroshima's Survivors, pt. 2",
-      "body": "Performed by Patrick Cox and Jennifer Goren",
+      "start": 83.95,
+      "end": 413.95,
+      "title": "korean pop: VOA1 [Voice of America] - The Hits : April 25, 2019 11:00AM-12:00PM EDT",
+      "kicker": "MUSIC — KOREAN POP",
+      "heading": "VOA1 [Voice of America] - The Hits : April 25, 2019 11:00AM-12:00PM EDT",
+      "body": "Performed by Archive Artist",
       "meta": [
         {
           "label": "Artist",
-          "value": "Patrick Cox and Jennifer Goren"
+          "value": "Archive Artist"
         },
         {
           "label": "Archive",
-          "value": "HiroshimasSurvivorsPt.2",
-          "url": "https://archive.org/details/HiroshimasSurvivorsPt.2"
+          "value": "VOA1_The_Hits_20190425_150000",
+          "url": "https://archive.org/details/VOA1_The_Hits_20190425_150000"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "type": "music",
+      "start": 413.95,
+      "end": 594.22,
+      "title": "funky beats: IUMA: The Future Funk Entertainment Project",
+      "kicker": "MUSIC — FUNKY BEATS",
+      "heading": "IUMA: The Future Funk Entertainment Project",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "iuma-the_future_funk_entertainment_project",
+          "url": "https://archive.org/details/iuma-the_future_funk_entertainment_project"
         }
       ]
     },
     {
       "id": "arts",
       "type": "events",
-      "start": 483.27,
-      "end": 536.81,
+      "start": 594.22,
+      "end": 648.06,
       "title": "Singapore Arts & Cultural Guide",
       "kicker": "07 · SINGAPORE ARTS",
       "heading": "5 Events This Week",
-      "body": "Singapore Writers Festival 2026 Closes with Record Demand - Tempo.co English (See official event page for ticket pricing) · What’s on at the Singapore Writers Festival 2026? - expatliving.sg (See official event page for ticket pricing) · A Guide To Singapore Writers Festival 2026: 10 Activities Not To Miss And More - Harper's Bazaar Singa",
+      "body": "Singapore Writers Festival 2026 Closes with Record Demand - Tempo.co English (See official event page for ticket pricing) · What’s on at the Singapore Writers Festival 2026? - expatliving.sg (See official event page for ticket pricing) · Singapore events: Week of Nov 13 - https://www.tabla.com.sg/ (See official event page for ticket prici",
       "meta": [
         {
           "label": "SG Arts Listing",
@@ -105,6 +106,11 @@
         },
         {
           "label": "SG Arts Listing",
+          "value": "Singapore events: Week of Nov 13 - htt (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZk9LYkYycFlfNjh6N2J2T2hGUU0wVUpvcjB3MXRvZU5IZTBWSFA2R1IxZTdHU0ZEc0VTV0VLNWhlbUt6SWJ4ZGZjblp5cnhHZkh3Umo4ZTM5eFpxdEppdHd1SEt6d0ttZ2ZwZDhmQmxXcFdKZkpGdw?oc=5"
+        },
+        {
+          "label": "SG Arts Listing",
           "value": "A Guide To Singapore Writers Festival  (See official event page for ticket pricing)",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IUnhWcV9uR2F6Z1FxZ19LczRYQW1wdzlJbmtTczBVM1NYSUw2cmR6T0R0R3IwdzRiTW4wMldxZl84UGdwZi1wd1dTaGNSb08tdFhpVHBGM2dxZ205VkZfSUxQb3lZc1pIWUR1UFBuMl9GVEw1MXNtZDlB?oc=5"
         },
@@ -112,19 +118,14 @@
           "label": "SG Arts Listing",
           "value": "Notes from the first weekend: Timely b (See official event page for ticket pricing)",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXZZSWk2Mk95ZDBmZXdPd09QTHhBNkFGTmZLQnRwZGtSN2ZkYzhLUGhDM01VM2Z6eFFKS1JRMk40XzRQckNOT2ZIQ3B2ZVZzX2xSby13TFpnd2pIbDNCNExySVBuLXJzdmZxTUFweVBvOXByYVhfRGdjOHNRaEo1R3h1TzYwV2RtelAwSFNocndBcDRQalhRLThRQ0RIRFNsQmtxaEEwRVRjNjQwTzNtbzdJZzhMVEVfbnUzYXN2MkpsVDNFSmMtbzFLYw?oc=5"
-        },
-        {
-          "label": "SG Arts Listing",
-          "value": "Singapore Writers Festival 2026 Return (See official event page for ticket pricing)",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UWldCSHkwenhsYkhidl9iU2ZVdm5kcHZsaFpDLU9iTEZIY3RsNjRTUzROYWQ5ZjJsUWdNNmRvVjh2MGQ2TmZvVEEwWmZpektXYmstWVI2OXBaUUFvaS1peUs2RmF4Tm8wWWQ1S3ppOU7SAXZBVV95cUxPbWJXSUhBNHcyelFsMExsY0pERy1aaDFJOEdUWUJGS3VNeGVOUGdGYUlNd25pbkktb0d1NXl3M3o3SkQzMndad2pBTzBxNDhlTnVCdlhubnpyUFlUS3J5ZEs1TURFUFBUamRmUHVldFFEeDJIR3B3?oc=5"
         }
       ]
     },
     {
       "id": "psych",
       "type": "psych",
-      "start": 536.81,
-      "end": 554.07,
+      "start": 648.06,
+      "end": 665.31,
       "title": "Personal Psychological Reinforcement",
       "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
       "heading": "Between stimulus and response there is a space. In that space is our power to choose our response. — Viktor Frankl",
@@ -143,8 +144,8 @@
     {
       "id": "closing",
       "type": "closing",
-      "start": 554.07,
-      "end": 574.3,
+      "start": 665.31,
+      "end": 685.54,
       "title": "Daily Closing Reflection",
       "kicker": "11 · CLOSING REFLECTION",
       "heading": "Intellectual Curiosity & Perspective",
