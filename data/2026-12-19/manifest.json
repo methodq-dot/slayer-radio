@@ -2,17 +2,17 @@
   "date": "2026-12-19",
   "label": "Sat, 19 Dec 2026",
   "audioUrl": "./audio/2026-12-19.mp3",
-  "durationSec": 2041.98,
+  "durationSec": 1739.48,
   "segments": [
     {
       "id": "intro",
       "type": "station",
       "start": 0.0,
-      "end": 19.58,
-      "title": "Slayer Opening",
+      "end": 22.63,
+      "title": "Aly Bread Rules Opening",
       "kicker": "01 · OPENING",
-      "heading": "Good Morning — This is Slayer",
-      "body": "Good morning. This is Slayer, your daily 07:00 Singapore broadcast for Sat, 19 Dec 2026. Today we cover international developments, 6 distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+      "heading": "Good Morning — This is Aly Bread Rules",
+      "body": "Good morning. This is Aly Bread Rules, your daily 07:00 Singapore broadcast for Sat, 19 Dec 2026. Today we cover international developments, 6 distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
       "meta": [
         {
           "label": "Broadcast",
@@ -23,134 +23,134 @@
     {
       "id": "news",
       "type": "news",
-      "start": 19.58,
-      "end": 104.23,
+      "start": 22.63,
+      "end": 115.8,
       "title": "International News Bulletin",
       "kicker": "02 · INTERNATIONAL NEWS",
       "heading": "6 Verified Stories",
-      "body": "From BBC World: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO. Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing. From BBC World: Chinese premiere of Dune: Part Three cancelled. Cinemas in several Chinese cities have als",
+      "body": "From BBC World: Fiji extends state of disaster as El Niño fuels severe drought. Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels. From BBC World: Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial. \"We are standing here, not because of hatre",
       "meta": [
         {
           "label": "BBC World",
-          "value": "Luigi Mangione sentenced to more than 35 year",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+          "value": "Fiji extends state of disaster as El Niño fue",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
         },
         {
           "label": "BBC World",
-          "value": "Chinese premiere of Dune: Part Three cancelle",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+          "value": "Chinese chef Liang Jie Cai, who was killed in",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "label": "BBC World",
-          "value": "US says thousands of Somali refugees could be",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+          "label": "Al Jazeera",
+          "value": "Trump threatens to pull US troops from South ",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
         },
         {
-          "label": "BBC World",
-          "value": "Ukraine strikes Russian bridge to Crimea, Rus",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+          "label": "Al Jazeera",
+          "value": "‘We need justice’: Families mourn Nepali sold",
+          "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
         },
         {
-          "label": "BBC World",
-          "value": "'Spirit just fell out of my body' - Rihanna d",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+          "label": "Al Jazeera",
+          "value": "Israel launches large-scale ‘military operati",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
         },
         {
-          "label": "BBC World",
-          "value": "US soldier found guilty of wire fraud in $400",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+          "label": "Al Jazeera",
+          "value": "Israeli army shuts roads, tightens restrictio",
+          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss"
         }
       ]
     },
     {
       "id": "m1",
       "type": "music",
-      "start": 104.23,
-      "end": 434.23,
-      "title": "Russian Folk: rainbow family circus & tribal zoo CO 2006 CD 1",
+      "start": 115.8,
+      "end": 257.81,
+      "title": "Russian Folk: BURAN Sasha Polinoff Mono",
       "kicker": "MUSIC — RUSSIAN FOLK",
-      "heading": "rainbow family circus & tribal zoo CO 2006 CD 1",
-      "body": "Performed by tenali",
+      "heading": "BURAN Sasha Polinoff Mono",
+      "body": "Performed by Sasha Polinoff",
       "meta": [
         {
           "label": "Artist",
-          "value": "tenali"
+          "value": "Sasha Polinoff"
         },
         {
           "label": "Archive",
-          "value": "2006_CO_rainbow_gathering_CD1",
-          "url": "https://archive.org/details/2006_CO_rainbow_gathering_CD1"
+          "value": "buran-sasha-polinoff-mono",
+          "url": "https://archive.org/details/buran-sasha-polinoff-mono"
         }
       ]
     },
     {
       "id": "m2",
       "type": "music",
-      "start": 434.23,
-      "end": 637.88,
-      "title": "Bulgarian Folk: Croatian custom CD album of songs",
+      "start": 257.81,
+      "end": 587.81,
+      "title": "Bulgarian Folk: 2022-06-22 Wednesday Morning Prayer Meeting",
       "kicker": "MUSIC — BULGARIAN FOLK",
-      "heading": "Croatian custom CD album of songs",
-      "body": "Performed by Archive Artist",
+      "heading": "2022-06-22 Wednesday Morning Prayer Meeting",
+      "body": "Performed by Jeff Machota",
       "meta": [
         {
           "label": "Artist",
-          "value": "Archive Artist"
+          "value": "Jeff Machota"
         },
         {
           "label": "Archive",
-          "value": "customcroatiancdalbumfolkpop",
-          "url": "https://archive.org/details/customcroatiancdalbumfolkpop"
+          "value": "2022-06-22-wmpm-209mb",
+          "url": "https://archive.org/details/2022-06-22-wmpm-209mb"
         }
       ]
     },
     {
       "id": "m3",
       "type": "music",
-      "start": 637.88,
-      "end": 967.88,
-      "title": "Future Rave: OnderKoffer! MIX.1524 (Techno & Hardcore)",
+      "start": 587.81,
+      "end": 727.8,
+      "title": "Future Rave: 15th Birthday Compilation",
       "kicker": "MUSIC — FUTURE RAVE",
-      "heading": "OnderKoffer! MIX.1524 (Techno & Hardcore)",
-      "body": "Performed by OnderKoffer!",
+      "heading": "15th Birthday Compilation",
+      "body": "Performed by Various Artists",
       "meta": [
         {
           "label": "Artist",
-          "value": "OnderKoffer!"
+          "value": "Various Artists"
         },
         {
           "label": "Archive",
-          "value": "mix.-1524",
-          "url": "https://archive.org/details/mix.-1524"
+          "value": "kreislauf125",
+          "url": "https://archive.org/details/kreislauf125"
         }
       ]
     },
     {
       "id": "m4",
       "type": "music",
-      "start": 967.88,
-      "end": 1297.88,
-      "title": "Neurofunk: John B Podcast 001; Live @ Therapy, London",
+      "start": 727.8,
+      "end": 1057.8,
+      "title": "Neurofunk: Sweet Dreams (noisia Remix)",
       "kicker": "MUSIC — NEUROFUNK",
-      "heading": "John B Podcast 001; Live @ Therapy, London",
-      "body": "Performed by Archive Artist",
+      "heading": "Sweet Dreams (noisia Remix)",
+      "body": "Performed by Eurythmics",
       "meta": [
         {
           "label": "Artist",
-          "value": "Archive Artist"
+          "value": "Eurythmics"
         },
         {
           "label": "Archive",
-          "value": "john-b-podcast-001-live-therapy-london",
-          "url": "https://archive.org/details/john-b-podcast-001-live-therapy-london"
+          "value": "eurythmics-sweet-dreams_noisia-remix",
+          "url": "https://archive.org/details/eurythmics-sweet-dreams_noisia-remix"
         }
       ]
     },
     {
       "id": "arts",
       "type": "events",
-      "start": 1297.88,
-      "end": 1349.89,
+      "start": 1057.8,
+      "end": 1117.52,
       "title": "Singapore Arts & Cultural Guide",
       "kicker": "07 · SINGAPORE ARTS",
       "heading": "5 Events This Week",
@@ -178,40 +178,19 @@
         },
         {
           "label": "SG Arts Listing",
-          "value": "Upcoming Concerts And Festivals In Sin (See official event page for ticket pricing)",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+          "value": "Singapore events: Week of Nov 13 - htt (See official event page for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZk9LYkYycFlfNjh6N2J2T2hGUU0wVUpvcjB3MXRvZU5IZTBWSFA2R1IxZTdHU0ZEc0VTV0VLNWhlbUt6SWJ4ZGZjblp5cnhHZkh3Umo4ZTM5eFpxdEppdHd1SEt6d0ttZ2ZwZDhmQmxXcFdKZkpGdw?oc=5"
         }
       ]
     },
     {
       "id": "m5",
       "type": "music",
-      "start": 1349.89,
-      "end": 1679.89,
-      "title": "Cumbia: GipsyKumbiaOrchestra(radioZudaka)",
+      "start": 1117.52,
+      "end": 1373.02,
+      "title": "Cumbia: Consuelo Castillo",
       "kicker": "MUSIC — CUMBIA",
-      "heading": "GipsyKumbiaOrchestra(radioZudaka)",
-      "body": "Performed by RadioRelajo",
-      "meta": [
-        {
-          "label": "Artist",
-          "value": "RadioRelajo"
-        },
-        {
-          "label": "Archive",
-          "value": "GipsyKumbiaOrchestraradioZudaka",
-          "url": "https://archive.org/details/GipsyKumbiaOrchestraradioZudaka"
-        }
-      ]
-    },
-    {
-      "id": "m6",
-      "type": "music",
-      "start": 1679.89,
-      "end": 2009.89,
-      "title": "Black Metal: Sznur - Ludzina",
-      "kicker": "MUSIC — BLACK METAL",
-      "heading": "Sznur - Ludzina",
+      "heading": "Consuelo Castillo",
       "body": "Performed by Archive Artist",
       "meta": [
         {
@@ -220,16 +199,37 @@
         },
         {
           "label": "Archive",
-          "value": "thapelopower.co.za-sznur-ludzina-full-album-premiere-256-kbps",
-          "url": "https://archive.org/details/thapelopower.co.za-sznur-ludzina-full-album-premiere-256-kbps"
+          "value": "consuelo-castillo-cumbia-enganchado",
+          "url": "https://archive.org/details/consuelo-castillo-cumbia-enganchado"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "type": "music",
+      "start": 1373.02,
+      "end": 1703.02,
+      "title": "Black Metal: Catastrophes of Darkness 160723",
+      "kicker": "MUSIC — BLACK METAL",
+      "heading": "Catastrophes of Darkness 160723",
+      "body": "Performed by Karon Diamond",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Karon Diamond"
+        },
+        {
+          "label": "Archive",
+          "value": "co-d-160723-cut",
+          "url": "https://archive.org/details/co-d-160723-cut"
         }
       ]
     },
     {
       "id": "psych",
       "type": "psych",
-      "start": 2009.89,
-      "end": 2025.32,
+      "start": 1703.02,
+      "end": 1720.28,
       "title": "Personal Psychological Reinforcement",
       "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
       "heading": "Between stimulus and response there is a space. In that space is our power to choose our response. — Viktor Frankl",
@@ -248,12 +248,12 @@
     {
       "id": "closing",
       "type": "closing",
-      "start": 2025.32,
-      "end": 2041.98,
+      "start": 1720.28,
+      "end": 1739.48,
       "title": "Daily Closing Reflection",
       "kicker": "11 · CLOSING REFLECTION",
       "heading": "Intellectual Curiosity & Perspective",
-      "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Slayer. Have a grounded day ahead.",
+      "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Aly Bread Rules. Have a grounded day ahead.",
       "meta": [
         {
           "label": "Theme",
