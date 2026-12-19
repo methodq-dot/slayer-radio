@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-20",
+  "label": "Sun, 20 Dec 2026",
+  "audioUrl": "./audio/2026-12-20.mp3",
+  "durationSec": 455.63,
+  "segments": [
+    {
+      "id": "intro",
+      "type": "station",
+      "start": 0.0,
+      "end": 20.5,
+      "title": "Slayer Opening",
+      "kicker": "01 · OPENING",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily Singapore broadcast for Sunday, 20 December 2026. Coming up today: international headlines, 1 curated music genres, a guide to arts and cultural events in Singapore, quote-based psychological reinforcement, and a closing reflection.",
+      "meta": [
+        {
+          "label": "Broadcast",
+          "value": "07:00 SGT"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "start": 20.5,
+      "end": 105.79,
+      "title": "International News Bulletin",
+      "kicker": "02 · INTERNATIONAL NEWS",
+      "heading": "6 Verified Stories",
+      "body": "From BBC World. Romania accuses Russia of attacking three cargo ships in Nato country's waters. Concern has been growing across Europe over Russian moves against countries backing Ukraine. From BBC World. Ukraine says it has identified suspect in Kyiv car bomb that killed senior general. Ukrainian officials have not released the name of t",
+      "meta": [
+        {
+          "label": "BBC World",
+          "value": "Romania accuses Russia of attacking three car",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Ukraine says it has identified suspect in Kyi",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC World",
+          "value": "Sydney to host William's environmental Earths",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Two killed by Israeli strike on southern Leba",
+          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Jerusalem Daily: Israel tightens grip on occu",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "US soldier convicted over Nicolas Maduro Poly",
+          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "type": "music",
+      "start": 105.79,
+      "end": 387.73,
+      "title": "mexican cumbia: TUS MENTIRAS - CUMBIA",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "TUS MENTIRAS - CUMBIA",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial",
+          "url": "https://archive.org/details/tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "type": "events",
+      "start": 387.73,
+      "end": 422.94,
+      "title": "Singapore Arts & Cultural Guide",
+      "kicker": "07 · SINGAPORE ARTS",
+      "heading": "4 Events This Week",
+      "body": "Things To Do In Singapore This Weekend: 18 To 20 December (check the official listing for ticket pricing) · Studio Ghibli Singapore Exhibition Now Open: Tickets & Zones (check the official listing for ticket pricing) · Singapore Art Week 2027: SEA’s Largest Pop Art Exhibition, Art Rave At SAM & A Live Cinema Show Narrated By Tilda Swinton",
+      "meta": [
+        {
+          "label": "Singapore Arts",
+          "value": "Things To Do In Singapore This Weekend (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ESGw2WDJNcTNpZDdHRkZveW42Ml9UT1luY1BSNzkzZWNvdjVYcE9jVjJVdEg1SnlxZnltYzYtVmY5anV4N1h3NHYzMWo5enlLTjAteEc1N0hYQmUzSlpXYkdTNnBIdmdxemltXw?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "Studio Ghibli Singapore Exhibition Now (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenAzMGRueTFUMGIwZlg0NjNZMDlMYVhQZWxENHRqNmItNy1BVkIzQ2JDYVd3dmJndHdnOEZfNXctckZyaElUUjJnLVRobFp6OVQ3V3p0SDNsSTlUM3BqdVczMWVBWjQ1NVFGb0s1TUhlLVZwczZNSDk1ZHNmRklJWlBkc3FRVTZxRXJnMHhWSElwNDlYOEE?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "Singapore Art Week 2027: SEA’s Largest (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBa0FVX3lxTE50ZU5XTzlONzNTUU4tcldhSmUwczlQamMyd1BlcG10b0FfeG44LU1xQ3RZN09oMGVQTHhwQlZCTUdrRzNpb29hRVVoLW0yRXM1S3gzaTZvX1lqRUZvSHBZNDRoYjNfNG9OV2pJ?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "Godzilla© Mascot, Ultraman, Free Magur (Free)",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMS1zb2VFbEIySlNwVGoxaWgyaFFxVGNubFUyREFYcVhfekl6RU9yUWFWTXB4NWhPRC0xanctZUE0Ti1wem1FTGZnc3FGSzZtcThpelNBRXFYOHdNOXNaLVlJTGMycjJ0VTJaOVJ1QThYU21TVmU5dUxpVHN0bFpMZg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "type": "psych",
+      "start": 422.94,
+      "end": 438.32,
+      "title": "Personal Psychological Reinforcement",
+      "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
+      "heading": "Between stimulus and response there is a space. In that space is our power to choose our response. — Viktor Frankl",
+      "body": "When a session feels tense or stuck, pause in that space—your steadiness is often the most therapeutic intervention you offer. You've spent years building the capacity to stay calm where others feel overwhelmed. Trust that hard-earned poise today.",
+      "meta": [
+        {
+          "label": "Clinical",
+          "value": "When a session feels tense or stuck, pause in that space—your ste..."
+        },
+        {
+          "label": "Motivational",
+          "value": "You've spent years building the capacity to stay calm where other..."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "start": 438.32,
+      "end": 455.63,
+      "title": "Daily Closing Reflection",
+      "kicker": "11 · CLOSING REFLECTION",
+      "heading": "Intellectual Curiosity & Perspective",
+      "body": "Closing reflection on Intellectual Curiosity and Perspective. Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Slayer. Have a grounded day ahead.",
+      "meta": [
+        {
+          "label": "Theme",
+          "value": "Intellectual Curiosity & Perspective"
+        }
+      ]
+    }
+  ]
+}
