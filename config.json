@@ -1,13 +1,5 @@
 {
-  "singapore_events": {
-    "max_events": 4,
-    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(festival)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en"
-  },
   "genres": {
-    "seventeen-k-pop": {
-      "name": "seventeen k-pop",
-      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"seventeen k-pop\" AND mediatype:audio"
-    },
     "future-rave": {
       "archive_query": "collection:jamendo AND \"future rave\" AND mediatype:audio",
       "name": "Future Rave"
@@ -26,9 +18,7 @@
     "k-pop",
     "dark-ambient"
   ],
-  "music_order": [
-    "seventeen-k-pop"
-  ],
+  "voice": "en-US-AvaNeural",
   "station_name": "Slayer",
   "news_feeds": [
     {
@@ -36,5 +26,11 @@
       "name": "NPR World"
     }
   ],
-  "voice": "en-US-AvaNeural"
+  "singapore_events": {
+    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(festival)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en",
+    "max_events": 4
+  },
+  "music_order": [
+    "future-rave"
+  ]
 }
