@@ -4,17 +4,17 @@
       "date": "2026-12-19",
       "label": "Sat, 19 Dec 2026",
       "audioUrl": "./audio/2026-12-19.mp3",
-      "durationSec": 552.14,
+      "durationSec": 574.3,
       "segments": [
         {
           "id": "intro",
           "type": "station",
           "start": 0.0,
-          "end": 22.9,
-          "title": "Alyssa You Are Hardworking Opening",
+          "end": 23.62,
+          "title": "Alyssa When Do You Want Dinner or Running Opening",
           "kicker": "01 · OPENING",
-          "heading": "Good Morning — This is Alyssa You Are Hardworking",
-          "body": "Good morning. This is Alyssa You Are Hardworking, your daily 07:00 Singapore broadcast for Sat, 19 Dec 2026. Today we cover international developments, 1 distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
+          "heading": "Good Morning — This is Alyssa When Do You Want Dinner or Running",
+          "body": "Good morning. This is Alyssa When Do You Want Dinner or Running, your daily 07:00 Singapore broadcast for Sat, 19 Dec 2026. Today we cover international developments, 1 distinct music genres, quote-based clinical reinforcement, Singapore arts and cultural events, and a closing reflection.",
           "meta": [
             {
               "label": "Broadcast",
@@ -25,71 +25,71 @@
         {
           "id": "news",
           "type": "news",
-          "start": 22.9,
-          "end": 131.83,
+          "start": 23.62,
+          "end": 161.81,
           "title": "International News Bulletin",
           "kicker": "02 · INTERNATIONAL NEWS",
           "heading": "6 Verified Stories",
-          "body": "From Al Jazeera: Somali refugees in the US face deportation under new plans. US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card. From Al Jazeera: Amid the rubble, Gaza’s ‘red gold’ strawberries grow again. Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricult",
+          "body": "From Al Jazeera: Israeli air attack on central Gaza kills mother and her teenage daughter. People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering. From Al Jazeera: Powerful floods leave 11 dead and more missing in Ecuador. Intense flooding in western Ecuadoran towns of San Vicente",
           "meta": [
             {
               "label": "Al Jazeera",
-              "value": "Somali refugees in the US face deportation un",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"
+              "value": "Israeli air attack on central Gaza kills moth",
+              "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
             },
             {
               "label": "Al Jazeera",
-              "value": "Amid the rubble, Gaza’s ‘red gold’ strawberri",
-              "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss"
-            },
-            {
-              "label": "Al Jazeera",
-              "value": "White House accused of ‘bypassing Congress’ i",
-              "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
-            },
-            {
-              "label": "Al Jazeera",
-              "value": "Diaz scores to put Bayern back on the winning",
-              "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss"
+              "value": "Powerful floods leave 11 dead and more missin",
+              "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
             },
             {
               "label": "ScienceDaily",
-              "value": "Engineers create revolutionary new sound tech",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm"
+              "value": "Ancient “penis worms” hold genetic secrets fr",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
             },
             {
               "label": "ScienceDaily",
-              "value": "Honeybee semen contains a secret weapon again",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+              "value": "Astronomers accidentally discover the most ch",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+            },
+            {
+              "label": "ScienceDaily",
+              "value": "Scientists discover a strange Arctic microbe ",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+            },
+            {
+              "label": "ScienceDaily",
+              "value": "Scientists reveal the hidden cost of losing w",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm"
             }
           ]
         },
         {
           "id": "m1",
           "type": "music",
-          "start": 131.83,
-          "end": 461.83,
-          "title": "k pop: DT 1 P 2da Temporada 29 03 22",
-          "kicker": "MUSIC — K POP",
-          "heading": "DT 1 P 2da Temporada 29 03 22",
-          "body": "Performed by STATION K-POP",
+          "start": 161.81,
+          "end": 483.27,
+          "title": "korean pop male bands: Hiroshima's Survivors, pt. 2",
+          "kicker": "MUSIC — KOREAN POP MALE BANDS",
+          "heading": "Hiroshima's Survivors, pt. 2",
+          "body": "Performed by Patrick Cox and Jennifer Goren",
           "meta": [
             {
               "label": "Artist",
-              "value": "STATION K-POP"
+              "value": "Patrick Cox and Jennifer Goren"
             },
             {
               "label": "Archive",
-              "value": "dt-1-p-2da-temporada-29-03-22",
-              "url": "https://archive.org/details/dt-1-p-2da-temporada-29-03-22"
+              "value": "HiroshimasSurvivorsPt.2",
+              "url": "https://archive.org/details/HiroshimasSurvivorsPt.2"
             }
           ]
         },
         {
           "id": "arts",
           "type": "events",
-          "start": 461.83,
-          "end": 515.38,
+          "start": 483.27,
+          "end": 536.81,
           "title": "Singapore Arts & Cultural Guide",
           "kicker": "07 · SINGAPORE ARTS",
           "heading": "5 Events This Week",
@@ -125,8 +125,8 @@
         {
           "id": "psych",
           "type": "psych",
-          "start": 515.38,
-          "end": 532.63,
+          "start": 536.81,
+          "end": 554.07,
           "title": "Personal Psychological Reinforcement",
           "kicker": "10 · CLINICAL & MOTIVATIONAL REINFORCEMENT",
           "heading": "Between stimulus and response there is a space. In that space is our power to choose our response. — Viktor Frankl",
@@ -145,12 +145,12 @@
         {
           "id": "closing",
           "type": "closing",
-          "start": 532.63,
-          "end": 552.14,
+          "start": 554.07,
+          "end": 574.3,
           "title": "Daily Closing Reflection",
           "kicker": "11 · CLOSING REFLECTION",
           "heading": "Intellectual Curiosity & Perspective",
-          "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Alyssa You Are Hardworking. Have a grounded day ahead.",
+          "body": "Closing reflection on Intellectual Curiosity & Perspective: Carrying a beginner's curiosity into familiar routines allows seasoned expertise and fresh observation to coexist without cynicism. Thank you for listening to Alyssa When Do You Want Dinner or Running. Have a grounded day ahead.",
           "meta": [
             {
               "label": "Theme",
