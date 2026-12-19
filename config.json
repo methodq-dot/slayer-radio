@@ -1,0 +1,72 @@
+{
+  "voice": "en-AU-NatashaNeural",
+  "station_name": "Aly Bread Rules",
+  "news_feeds": [
+    {
+      "name": "BBC World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "name": "WHO News"
+    }
+  ],
+  "singapore_events": {
+    "max_events": 5,
+    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(concert+OR+exhibition+OR+theatre+OR+festival)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en"
+  },
+  "music_order": [
+    "russian-folk",
+    "bulgarian-folk",
+    "future-rave",
+    "neurofunk",
+    "cumbia",
+    "black-metal"
+  ],
+  "genres": {
+    "jazz": {
+      "archive_query": "collection:jamendo AND jazz AND mediatype:audio",
+      "name": "Jazz"
+    },
+    "classical": {
+      "archive_query": "collection:jamendo AND classical AND mediatype:audio",
+      "name": "Classical"
+    },
+    "dark-ambient": {
+      "name": "Dark Ambient",
+      "archive_query": "collection:jamendo AND \"dark ambient\" AND mediatype:audio"
+    },
+    "neurofunk": {
+      "archive_query": "collection:jamendo AND neurofunk AND mediatype:audio",
+      "name": "Neurofunk"
+    },
+    "black-metal": {
+      "archive_query": "collection:jamendo AND \"black metal\" AND mediatype:audio",
+      "name": "Black Metal"
+    },
+    "russian-folk": {
+      "archive_query": "collection:jamendo AND (\"russian folk\" OR balalaika) AND mediatype:audio",
+      "name": "Russian Folk"
+    },
+    "cumbia": {
+      "archive_query": "collection:jamendo AND cumbia AND mediatype:audio",
+      "name": "Cumbia"
+    },
+    "synthwave": {
+      "archive_query": "collection:jamendo AND synthwave AND mediatype:audio",
+      "name": "Synthwave"
+    },
+    "future-rave": {
+      "name": "Future Rave",
+      "archive_query": "collection:jamendo AND \"future rave\" AND mediatype:audio"
+    },
+    "bulgarian-folk": {
+      "name": "Bulgarian Folk",
+      "archive_query": "collection:jamendo AND (\"bulgarian folk\" OR balkan) AND mediatype:audio"
+    }
+  }
+}
