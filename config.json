@@ -1,10 +1,5 @@
 {
   "station_name": "Slayer",
-  "singapore_events": {
-    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(exhibition+OR+festival+OR+literary)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en",
-    "max_events": 4
-  },
-  "voice": "en-US-AvaNeural",
   "hidden_genres": [
     "synthwave",
     "bulgarian-folk",
@@ -18,6 +13,11 @@
     "k-pop",
     "dark-ambient",
     "future-rave"
+  ],
+  "music_order": [
+    "mexican-cumbia",
+    "argentinian-cumbia",
+    "brazilian-cumbia"
   ],
   "news_feeds": [
     {
@@ -41,23 +41,23 @@
       "name": "ScienceDaily"
     }
   ],
+  "singapore_events": {
+    "max_events": 4,
+    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(concert+OR+exhibition+OR+theatre+OR+festival)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en"
+  },
   "genres": {
     "brazilian-cumbia": {
       "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"brazilian cumbia\" AND mediatype:audio",
       "name": "brazilian cumbia"
     },
+    "argentinian-cumbia": {
+      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"argentinian cumbia\" AND mediatype:audio",
+      "name": "argentinian cumbia"
+    },
     "mexican-cumbia": {
       "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"mexican cumbia\" AND mediatype:audio",
       "name": "mexican cumbia"
-    },
-    "argentinian-cumbia": {
-      "name": "argentinian cumbia",
-      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"argentinian cumbia\" AND mediatype:audio"
     }
   },
-  "music_order": [
-    "mexican-cumbia",
-    "argentinian-cumbia",
-    "brazilian-cumbia"
-  ]
+  "voice": "en-US-AvaNeural"
 }
