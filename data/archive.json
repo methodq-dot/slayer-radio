@@ -1,6 +1,312 @@
 {
   "episodes": [
     {
+      "date": "2026-12-21",
+      "label": "Mon, 21 Dec 2026",
+      "audioUrl": "./audio/2026-12-21.mp3?v=1797810359",
+      "durationSec": 1787.41,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 24.41,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily Singapore broadcast for Monday, 21 December 2026. Over the next half hour we bring you international headlines, 7 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflection",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 24.41,
+          "end": 164.47,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "10 Verified Stories",
+          "body": "Now for today's international news bulletin. From Al Jazeera. Indian mine blast death toll rises to 50 as rescue enters final phase. Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal. From Al Jazeera. What will the end of the UN mission in Lebanon mean? United Nations pe",
+          "meta": [
+            {
+              "label": "Al Jazeera",
+              "value": "Indian mine blast death toll rises to 50 as r",
+              "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "What will the end of the UN mission in Lebano",
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Jerusalem’s Latin Patriarch leads pre-Christm",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Local New York governments sue Trump over Lak",
+              "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Who is Iran’s new oil minister, Hamid Bovard?",
+              "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "US Senate fails to pass defence policy budget",
+              "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Beirut shooting leaves one person dead after ",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "More than 60 Palestinians arrested in Israeli",
+              "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Manchester United go bottom of Premier League",
+              "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Jerusalem Daily: Israeli protests against Eis",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 164.47,
+          "end": 494.47,
+          "title": "mexican cumbia: Entrevista Grupo Bronco",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Entrevista Grupo Bronco",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "EntrevistaGrupoBronco",
+              "url": "https://archive.org/details/EntrevistaGrupoBronco"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 494.47,
+          "end": 764.37,
+          "title": "mexican cumbia: ME PONES EN TENSION -GRUPO VELEROS",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "ME PONES EN TENSION -GRUPO VELEROS",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "MePonesEnTension-grupoVeleros",
+              "url": "https://archive.org/details/MePonesEnTension-grupoVeleros"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 764.37,
+          "end": 905.27,
+          "title": "mexican cumbia: Sonora Gigante I",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Sonora Gigante I",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "SonoraGiganteI",
+              "url": "https://archive.org/details/SonoraGiganteI"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 905.27,
+          "end": 1046.18,
+          "title": "mexican cumbia: Entrevista Carla Ameri",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Entrevista Carla Ameri",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "EntrevistaCarlaAmeri",
+              "url": "https://archive.org/details/EntrevistaCarlaAmeri"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1046.18,
+          "end": 1191.37,
+          "title": "mexican cumbia: Los Angeles Azules de Argentina",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Los Angeles Azules de Argentina",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "LosAngelesAzulesDeArgentina",
+              "url": "https://archive.org/details/LosAngelesAzulesDeArgentina"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1191.37,
+          "end": 1462.41,
+          "title": "mexican cumbia: La Guera - Cumbia Sonidera (2021)",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "La Guera - Cumbia Sonidera (2021)",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "la-guera-cumbia-sonidera-2021",
+              "url": "https://archive.org/details/la-guera-cumbia-sonidera-2021"
+            }
+          ]
+        },
+        {
+          "id": "m7",
+          "type": "music",
+          "start": 1462.41,
+          "end": 1704.37,
+          "title": "mexican cumbia: Mix Cumbia Mexicana",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Mix Cumbia Mexicana",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "los-angeles-azules-mi-confesion",
+              "url": "https://archive.org/details/los-angeles-azules-mi-confesion"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1704.37,
+          "end": 1753.18,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "Singapore Oceanarium Tickets Include Art Show Jan. 19 to 25 (check the official listing for ticket pricing) · At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows ($175) · BTS in Singapore: Ticket advisories, bag restrictions, concert timings and what to know before going (check the official listing for t",
+          "meta": [
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore Oceanarium Tickets Include A (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzQyeGpRYjhCWFU0clI1MG5MX3J1TVBvVEliNHBJaDVrZ3JBeDhVdldlcXV5STVVemhMRjFHVHpSV0E0eXhDbk5LQkpubVc1dWlnVDliM3M5ZEJ0OFN4Qm1YQVhhSmJjN2xodFJwMXgxRHpIM3pkZWxYc1dUejgtSg?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "At least $175,000 lost to BTS concert  ($175)",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS in Singapore: Ticket advisories, b (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYThVMURUVzVPTURpc2hZQ19rMnRQSXpsQS1XWFYwbl9DZ2FoaFRpbWJlek9wVncxYjZqbnN1VUZ6aEpHeUFoS0QwLVFTVG9VcXJRZzY3NlM3Tk9JaGtWQ09QRENJSjE3LVNtVUx1c1NfNkl5YnljUkcyOWJLdUVqeUtkbDdLVnpQZmxtdVIxdTd5U3Y4R2dKaXNuTHhGZGt2elpnRnlNNmxkbkFLTmNFXzc5enpmMjNvcnpwN0JGVlp5ZS1XMVE?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS Arirang Singapore: At least $175k  ($175)",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xQUVTbmRoRHZFdHhta3drRmt6MFo4UnlaVXhLblh4U2xjTlFJR2dzNWtfakxJQmdWMUR1MGp6eDAwUUNRV3ZKV0V4WEhwTUZxaXhraG9GUXN1VnIwa1JDLXNXejdnSnptMk1HYUZ1OGVJWVZPc3c?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS tickets stolen from Ticketmaster a (S$5)",
+              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOb1R1amFEYUdSVFJxdmt4MGg2Vi1LT0oycHRycm42UHVDTTF0NEYyT2dESVdnY2p0b3p0MjdUWWtUcjRQZlp3d3IzcWppdnZ0Q093blZibzl2VFFicVFiemc4OFNra2hjdTl2MlVpZ0FiSjRPQ1FhZWVxejFGRUE1QklkaHNfb0ZLNnNXRkgzZUdvMW81VDZOQkxvZHBkVThzYlRpMWwzangyYTRoQTI1dWxMc3Y5a3RncXRTOUZCbmJhd0NmMFpJd2tkR2FLRzlHbWxLenRRZmR1eFJ2QVItRW5KRmtJOWc0?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1753.18,
+          "end": 1768.28,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "You cannot stop the waves, but you can learn to surf. — Jon Kabat-Zinn",
+          "body": "In acceptance and commitment work, emotional discomfort is treated as weather to navigate rather than a flaw to eradicate. Even when the week feels demanding, balance comes from adjusting your stance rather than controlling the entire sea.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "In acceptance and commitment work, emotional discomfort is treate..."
+            },
+            {
+              "label": "Motivational",
+              "value": "Even when the week feels demanding, balance comes from adjusting ..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1768.28,
+          "end": 1787.41,
+          "title": "Daily Closing Reflection",
+          "kicker": "CLOSING REFLECTION",
+          "heading": "Holding Ambition and Contentment Together",
+          "body": "Daily closing reflection on Holding Ambition and Contentment Together. You can actively build toward a larger chapter while still appreciating what is already working right in front of you. Gratitude does not dull ambition, it steadies it. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Holding Ambition and Contentment Together"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "label": "Sun, 20 Dec 2026",
       "audioUrl": "./audio/2026-12-20.mp3?v=1797760394",
