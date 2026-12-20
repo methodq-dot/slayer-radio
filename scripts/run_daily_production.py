@@ -718,8 +718,8 @@ def download_next_track(
                 "genre_slug": genre_slug,
                 "genre": genre_name,
                 "recording_id": ident,
-                "title": str(doc.get("title") or ident),
-                "artist": creator_str,
+                "title": fix_mojibake(str(doc.get("title") or ident)),
+                "artist": fix_mojibake(creator_str),
                 "creator_norm": creator_norm,
                 "duration_est": eff_dur,
                 "license": doc.get("licenseurl") or "Creative Commons / Public Archive",
@@ -744,6 +744,18 @@ async def synth_tts(text: str, out_mp3: Path, voice: str, rate: str, retries: in
             print(f"TTS attempt {attempt}/{retries} failed ({out_mp3.name}): {e}")
             await asyncio.sleep(2 * attempt)
     raise RuntimeError(f"TTS failed for {out_mp3.name}: {last_err}")
+
+
+
+def fix_mojibake(s: str) -> str:
+    """Fix common UTF-8-as-Latin-1 mojibake (e.g. 'Humberto PabÃ³n' -> 'Humberto Pabón')."""
+    if not s:
+        return s
+    try:
+        fixed = s.encode("latin-1").decode("utf-8")
+        return fixed
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        return s
 
 
 def run_ffmpeg(args: list[str]):
@@ -916,15 +928,13 @@ def main():
         for i, t in enumerate(tracks)
     ]
 
-    mid = max(1, len(music_entries) // 2)
     ordered = [
-        tts_specs[0],
-        tts_specs[1],
-        *music_entries[:mid],
-        tts_specs[2],
-        *music_entries[mid:],
-        tts_specs[3],
-        tts_specs[4],
+        tts_specs[0],      # Opening
+        tts_specs[1],      # International News Bulletin
+        *music_entries,    # All curated music tracks
+        tts_specs[2],      # 3rd last: Singapore Arts & Cultural Guide
+        tts_specs[3],      # 2nd last: Personal Psychological Reinforcement
+        tts_specs[4],      # Last: Daily Closing Reflection
     ]
 
     print("[5/5] Mastering 192 kbps MP3 & updating manifests...")
@@ -964,7 +974,8 @@ def main():
         sys.exit(f"QA FAIL: Output MP3 size {size_mb:.1f} MB out of range")
 
     total_dur = round(get_duration(out_mp3), 2)
-    ep_obj = {"date": date_str, "label": label_str, "audioUrl": f"./audio/{date_str}.mp3", "durationSec": total_dur, "segments": manifest_segs}
+    version_tag = int(now_sgt.timestamp())
+    ep_obj = {"date": date_str, "label": label_str, "audioUrl": f"./audio/{date_str}.mp3?v={version_tag}", "durationSec": total_dur, "segments": manifest_segs}
     save_json(DATA_DIR / date_str / "manifest.json", ep_obj)
 
     archive = load_json(ARCHIVE_FILE, {"episodes": []})
