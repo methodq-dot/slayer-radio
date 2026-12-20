@@ -1,25 +1,9 @@
 {
-  "station_name": "Slayer",
-  "music_order": [
-    "mexican-cumbia",
-    "argentinian-cumbia",
-    "brazilian-cumbia"
-  ],
-  "singapore_events": {
-    "max_events": 4,
-    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(exhibition)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en"
-  },
-  "news_feeds": [
-    {
-      "url": "https://www.aljazeera.com/xml/rss/all.xml",
-      "name": "Al Jazeera"
-    },
-    {
-      "url": "https://www.sciencedaily.com/rss/all.xml",
-      "name": "ScienceDaily"
-    }
-  ],
   "genres": {
+    "brazilian-cumbia": {
+      "name": "brazilian cumbia",
+      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"brazilian cumbia\" AND mediatype:audio"
+    },
     "mexican-cumbia": {
       "name": "mexican cumbia",
       "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"mexican cumbia\" AND mediatype:audio"
@@ -27,13 +11,25 @@
     "argentinian-cumbia": {
       "name": "argentinian cumbia",
       "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"argentinian cumbia\" AND mediatype:audio"
-    },
-    "brazilian-cumbia": {
-      "name": "brazilian cumbia",
-      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"brazilian cumbia\" AND mediatype:audio"
     }
   },
+  "music_order": [
+    "mexican-cumbia",
+    "argentinian-cumbia",
+    "brazilian-cumbia"
+  ],
   "voice": "en-US-AvaNeural",
+  "news_feeds": [
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/rss/all.xml"
+    }
+  ],
+  "station_name": "Slayer",
   "hidden_genres": [
     "synthwave",
     "bulgarian-folk",
@@ -47,5 +43,9 @@
     "k-pop",
     "dark-ambient",
     "future-rave"
-  ]
+  ],
+  "singapore_events": {
+    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(concert+OR+exhibition+OR+theatre+OR+festival)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en",
+    "max_events": 4
+  }
 }
