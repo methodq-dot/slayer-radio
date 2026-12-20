@@ -1,5 +1,39 @@
 {
   "station_name": "Slayer",
+  "music_order": [
+    "mexican-cumbia",
+    "argentinian-cumbia",
+    "brazilian-cumbia"
+  ],
+  "singapore_events": {
+    "max_events": 4,
+    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(exhibition)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en"
+  },
+  "news_feeds": [
+    {
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "name": "Al Jazeera"
+    },
+    {
+      "url": "https://www.sciencedaily.com/rss/all.xml",
+      "name": "ScienceDaily"
+    }
+  ],
+  "genres": {
+    "mexican-cumbia": {
+      "name": "mexican cumbia",
+      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"mexican cumbia\" AND mediatype:audio"
+    },
+    "argentinian-cumbia": {
+      "name": "argentinian cumbia",
+      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"argentinian cumbia\" AND mediatype:audio"
+    },
+    "brazilian-cumbia": {
+      "name": "brazilian cumbia",
+      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"brazilian cumbia\" AND mediatype:audio"
+    }
+  },
+  "voice": "en-US-AvaNeural",
   "hidden_genres": [
     "synthwave",
     "bulgarian-folk",
@@ -13,51 +47,5 @@
     "k-pop",
     "dark-ambient",
     "future-rave"
-  ],
-  "music_order": [
-    "mexican-cumbia",
-    "argentinian-cumbia",
-    "brazilian-cumbia"
-  ],
-  "news_feeds": [
-    {
-      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "name": "BBC World"
-    },
-    {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/xml/rss/all.xml"
-    },
-    {
-      "name": "WHO News",
-      "url": "https://www.who.int/rss-feeds/news-english.xml"
-    },
-    {
-      "name": "NPR World",
-      "url": "https://feeds.npr.org/1004/rss.xml"
-    },
-    {
-      "url": "https://www.sciencedaily.com/rss/all.xml",
-      "name": "ScienceDaily"
-    }
-  ],
-  "singapore_events": {
-    "max_events": 4,
-    "google_news_rss": "https://news.google.com/rss/search?q=Singapore+(concert+OR+exhibition+OR+theatre+OR+festival)+tickets+this+week&hl=en-SG&gl=SG&ceid=SG:en"
-  },
-  "genres": {
-    "brazilian-cumbia": {
-      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"brazilian cumbia\" AND mediatype:audio",
-      "name": "brazilian cumbia"
-    },
-    "argentinian-cumbia": {
-      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"argentinian cumbia\" AND mediatype:audio",
-      "name": "argentinian cumbia"
-    },
-    "mexican-cumbia": {
-      "archive_query": "collection:(jamendo OR opensource_audio OR netlabels) AND \"mexican cumbia\" AND mediatype:audio",
-      "name": "mexican cumbia"
-    }
-  },
-  "voice": "en-US-AvaNeural"
+  ]
 }
