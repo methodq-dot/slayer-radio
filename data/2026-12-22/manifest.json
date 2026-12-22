@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-22",
+  "label": "Tue, 22 Dec 2026",
+  "audioUrl": "./audio/2026-12-22.mp3?v=1797905889",
+  "durationSec": 1655.25,
+  "segments": [
+    {
+      "id": "intro",
+      "type": "station",
+      "start": 0.0,
+      "end": 24.5,
+      "title": "Slayer Opening",
+      "kicker": "01 · OPENING",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily Singapore broadcast for Tuesday, 22 December 2026. Over the next half hour we bring you international headlines, 5 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflectio",
+      "meta": [
+        {
+          "label": "Broadcast",
+          "value": "07:00 SGT"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "start": 24.5,
+      "end": 156.17,
+      "title": "International News Bulletin",
+      "kicker": "02 · INTERNATIONAL NEWS",
+      "heading": "10 Verified Stories",
+      "body": "Now for today's international news bulletin. From Al Jazeera. Jailed Azerbaijani journalist dies in custody, prosecutors launch probe. Justice ministry lists acute cardiovascular failure as preliminary cause of death. From Al Jazeera. Six-storey building collapses in Konya, Turkiye. One person has been killed and six rescued alive after a",
+      "meta": [
+        {
+          "label": "Al Jazeera",
+          "value": "Jailed Azerbaijani journalist dies in custody",
+          "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Six-storey building collapses in Konya, Turki",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Poland detains four suspected of Russia-linke",
+          "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Sirens sound as Kuwait comes under Iranian at",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Iran war live: IRGC claims Kuwait attack; 3 I",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "North Korea adopts new measures to strengthen",
+          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Who is Saddam Haftar, eastern Libya’s new mil",
+          "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Iraq condemns drone strike amid suspicion of ",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Iraq orders probe after ‘flagrant violation’ ",
+          "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Boat carrying ‘over a dozen migrants’ reaches",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "type": "music",
+      "start": 156.17,
+      "end": 486.17,
+      "title": "mexican cumbia: Humberto Pabón",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Humberto Pabón",
+      "body": "Performed by www.cumbiadelapura.com.ar",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "www.cumbiadelapura.com.ar"
+        },
+        {
+          "label": "Archive",
+          "value": "HumbertoPabn",
+          "url": "https://archive.org/details/HumbertoPabn"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "type": "music",
+      "start": 486.17,
+      "end": 816.17,
+      "title": "mexican cumbia: Entrevista Grupo Bronco",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Entrevista Grupo Bronco",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "EntrevistaGrupoBronco",
+          "url": "https://archive.org/details/EntrevistaGrupoBronco"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "type": "music",
+      "start": 816.17,
+      "end": 957.07,
+      "title": "mexican cumbia: Entrevista Carla Ameri",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Entrevista Carla Ameri",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "EntrevistaCarlaAmeri",
+          "url": "https://archive.org/details/EntrevistaCarlaAmeri"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "type": "music",
+      "start": 957.07,
+      "end": 1239.01,
+      "title": "mexican cumbia: TUS MENTIRAS - CUMBIA",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "TUS MENTIRAS - CUMBIA",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial",
+          "url": "https://archive.org/details/tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "type": "music",
+      "start": 1239.01,
+      "end": 1569.01,
+      "title": "mexican cumbia: Asociacion Sonidera en Cumbia de la Pura",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Asociacion Sonidera en Cumbia de la Pura",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "AsociacionSonideraEnCumbiaDeLaPura",
+          "url": "https://archive.org/details/AsociacionSonideraEnCumbiaDeLaPura"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "type": "events",
+      "start": 1569.01,
+      "end": 1621.14,
+      "title": "Singapore Arts & Cultural Guide",
+      "kicker": "SINGAPORE ARTS",
+      "heading": "5 Events This Week",
+      "body": "At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows ($175) · Singapore Oceanarium Tickets Include Art Show Jan. 19 to 25 (check the official listing for ticket pricing) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 (check the official listing ",
+      "meta": [
+        {
+          "label": "Singapore Arts",
+          "value": "At least $175,000 lost to BTS concert  ($175)",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "Singapore Oceanarium Tickets Include A (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzQyeGpRYjhCWFU0clI1MG5MX3J1TVBvVEliNHBJaDVrZ3JBeDhVdldlcXV5STVVemhMRjFHVHpSV0E0eXhDbk5LQkpubVc1dWlnVDliM3M5ZEJ0OFN4Qm1YQVhhSmJjN2xodFJwMXgxRHpIM3pkZWxYc1dUejgtSg?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "BTS Singapore concert tickets linked t (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "At Least S$175,000 Lost in 188 BTS Sin (S$175)",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZTV1QzMwRjQ3OWNlSkYyNDJBdGxNdVJDZ0ZieUFFOTJsVWgzUkdLQ2JneFhuUWZuTFRfLWZyTWJSMmZ4TTN5MXU1LUo4TDJ1WG1NQUdXbVY5ZzhjLTJtbjBfOTl1dlZZbXlfVWFUSWlBQk1xS1dBZ3BhR2J3SVBLTDEtem1ucnJ2MmFuN1hBVGxZbndHdmJyanF3SzZVZEotajFVXw?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "Record-breaking BTS tour, currently in (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTV9HakdRV0s5N1RsT3lqQ3pxcFVwSUFRTm90cGVuSUdxd0gwUE9TeHg5bVh4WGJXY3N2MlJXMS04RVRIYVZSbGd2V3JhTHpEMnJZNUwzN3BkczdscmowWUF4ZEVGLWlOZF9SSnRneWhoMTAyaFZCV3NUdmFDSElKR1pkN2JCMi13R0pqZVdYMndlaUtMMk1QN2FPektkNmRTYTJXM0JSNVNFT0lfTmhDbg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "type": "psych",
+      "start": 1621.14,
+      "end": 1636.55,
+      "title": "Personal Psychological Reinforcement",
+      "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+      "heading": "Out of your vulnerabilities will come your strength. — Sigmund Freud",
+      "body": "Clients often mistake raw emotional sensitivity for weakness; reframing it as information helps transform shame into agency. Every hard lesson you have integrated sharpens the empathy and judgement you bring to complex human stories.",
+      "meta": [
+        {
+          "label": "Clinical",
+          "value": "Clients often mistake raw emotional sensitivity for weakness; ref..."
+        },
+        {
+          "label": "Motivational",
+          "value": "Every hard lesson you have integrated sharpens the empathy and ju..."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "start": 1636.55,
+      "end": 1655.25,
+      "title": "Daily Closing Reflection",
+      "kicker": "CLOSING REFLECTION",
+      "heading": "Energy Over Hours",
+      "body": "Daily closing reflection on Energy Over Hours. A day is rarely defined by how many hours you stayed busy, but by how well you matched your energy to what truly mattered. Protect your sharpest hours for your highest-value thinking. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+      "meta": [
+        {
+          "label": "Theme",
+          "value": "Energy Over Hours"
+        }
+      ]
+    }
+  ]
+}
