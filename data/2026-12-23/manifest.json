@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-23",
+  "label": "Wed, 23 Dec 2026",
+  "audioUrl": "./audio/2026-12-23.mp3?v=1797986339",
+  "durationSec": 1732.41,
+  "segments": [
+    {
+      "id": "intro",
+      "type": "station",
+      "start": 0.0,
+      "end": 24.41,
+      "title": "Slayer Opening",
+      "kicker": "01 · OPENING",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily Singapore broadcast for Wednesday, 23 December 2026. Over the next half hour we bring you international headlines, 6 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflect",
+      "meta": [
+        {
+          "label": "Broadcast",
+          "value": "07:00 SGT"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "start": 24.41,
+      "end": 162.36,
+      "title": "International News Bulletin",
+      "kicker": "02 · INTERNATIONAL NEWS",
+      "heading": "10 Verified Stories",
+      "body": "Now for today's international news bulletin. From Al Jazeera. Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire. Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia. From Al Jazeera. Iran war live, IRGC says four Iranians killed in Iraq attack, vows resp",
+      "meta": [
+        {
+          "label": "Al Jazeera",
+          "value": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ah",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Iran war live: IRGC says four Iranians killed",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Eisenkot arrives at Mar-a-Lago for first meet",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "US approves $12bn ballistic warning system fo",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Crane falls onto six-storey apartment buildin",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Mexico’s president condemns death of another ",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "More than 70 quarantined in Swiss border city",
+          "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Maradona’s medical team sentenced over footba",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Father tries to build a life in Spain after I",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Are Hezbollah protests an existential fight?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "type": "music",
+      "start": 162.36,
+      "end": 492.36,
+      "title": "mexican cumbia: Humberto Pabón",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Humberto Pabón",
+      "body": "Performed by www.cumbiadelapura.com.ar",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "www.cumbiadelapura.com.ar"
+        },
+        {
+          "label": "Archive",
+          "value": "HumbertoPabn",
+          "url": "https://archive.org/details/HumbertoPabn"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "type": "music",
+      "start": 492.36,
+      "end": 633.26,
+      "title": "mexican cumbia: Sonora Gigante I",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Sonora Gigante I",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "SonoraGiganteI",
+          "url": "https://archive.org/details/SonoraGiganteI"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "type": "music",
+      "start": 633.26,
+      "end": 963.26,
+      "title": "mexican cumbia: Entrevista Grupo Bronco",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Entrevista Grupo Bronco",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "EntrevistaGrupoBronco",
+          "url": "https://archive.org/details/EntrevistaGrupoBronco"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "type": "music",
+      "start": 963.26,
+      "end": 1241.29,
+      "title": "mexican cumbia: grupo adixion",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "grupo adixion",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "Asta-la-piel-grupo-adixion-2015-exclusiva-sonido-fantasia-live-cuacuilco",
+          "url": "https://archive.org/details/Asta-la-piel-grupo-adixion-2015-exclusiva-sonido-fantasia-live-cuacuilco"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "type": "music",
+      "start": 1241.29,
+      "end": 1449.09,
+      "title": "mexican cumbia: A.B Quintanilla y Los Kumbia Kings - Lo Mejor De... 2016",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "A.B Quintanilla y Los Kumbia Kings - Lo Mejor De... 2016",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "A.bQuintanillaYLosKumbiaKings-LoMejorDe...2016",
+          "url": "https://archive.org/details/A.bQuintanillaYLosKumbiaKings-LoMejorDe...2016"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "type": "music",
+      "start": 1449.09,
+      "end": 1647.81,
+      "title": "mexican cumbia: De Aquí A La Luna 1",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "De Aquí A La Luna 1",
+      "body": "Performed by Corazón colombiano",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Corazón colombiano"
+        },
+        {
+          "label": "Archive",
+          "value": "de-aqui-a-la-luna-1",
+          "url": "https://archive.org/details/de-aqui-a-la-luna-1"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "type": "events",
+      "start": 1647.81,
+      "end": 1699.74,
+      "title": "Singapore Arts & Cultural Guide",
+      "kicker": "SINGAPORE ARTS",
+      "heading": "5 Events This Week",
+      "body": "At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows ($175) · BTS tickets stolen from Ticketmaster accounts; at least S$5,000 lost in Singapore to scammers (S$5) · Singapore Oceanarium Tickets Include Art Show Jan. 19 to 25 (check the official listing for ticket pricing) · BTS Singapore concert tickets li",
+      "meta": [
+        {
+          "label": "Singapore Arts",
+          "value": "At least $175,000 lost to BTS concert  ($175)",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "BTS tickets stolen from Ticketmaster a (S$5)",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOb1R1amFEYUdSVFJxdmt4MGg2Vi1LT0oycHRycm42UHVDTTF0NEYyT2dESVdnY2p0b3p0MjdUWWtUcjRQZlp3d3IzcWppdnZ0Q093blZibzl2VFFicVFiemc4OFNra2hjdTl2MlVpZ0FiSjRPQ1FhZWVxejFGRUE1QklkaHNfb0ZLNnNXRkgzZUdvMW81VDZOQkxvZHBkVThzYlRpMWwzangyYTRoQTI1dWxMc3Y5a3RncXRTOUZCbmJhd0NmMFpJd2tkR2FLRzlHbWxLenRRZmR1eFJ2QVItRW5KRmtJOWc0?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "Singapore Oceanarium Tickets Include A (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzQyeGpRYjhCWFU0clI1MG5MX3J1TVBvVEliNHBJaDVrZ3JBeDhVdldlcXV5STVVemhMRjFHVHpSV0E0eXhDbk5LQkpubVc1dWlnVDliM3M5ZEJ0OFN4Qm1YQVhhSmJjN2xodFJwMXgxRHpIM3pkZWxYc1dUejgtSg?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "BTS Singapore concert tickets linked t (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "At Least S$175,000 Lost in 188 BTS Sin (S$175)",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZTV1QzMwRjQ3OWNlSkYyNDJBdGxNdVJDZ0ZieUFFOTJsVWgzUkdLQ2JneFhuUWZuTFRfLWZyTWJSMmZ4TTN5MXU1LUo4TDJ1WG1NQUdXbVY5ZzhjLTJtbjBfOTl1dlZZbXlfVWFUSWlBQk1xS1dBZ3BhR2J3SVBLTDEtem1ucnJ2MmFuN1hBVGxZbndHdmJyanF3SzZVZEotajFVXw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "type": "psych",
+      "start": 1699.74,
+      "end": 1713.42,
+      "title": "Personal Psychological Reinforcement",
+      "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+      "heading": "We do not see things as they are, we see them as we are. — Anais Nin",
+      "body": "Notice your own countertransference early. Naming your internal reactions privately keeps formulation anchored in the client's reality. Stepping back to check the lens you are wearing gives you clarity before making big decisions.",
+      "meta": [
+        {
+          "label": "Clinical",
+          "value": "Notice your own countertransference early. Naming your internal r..."
+        },
+        {
+          "label": "Motivational",
+          "value": "Stepping back to check the lens you are wearing gives you clarity..."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "start": 1713.42,
+      "end": 1732.41,
+      "title": "Daily Closing Reflection",
+      "kicker": "CLOSING REFLECTION",
+      "heading": "Boundaries as Kindness",
+      "body": "Daily closing reflection on Boundaries as Kindness. Clear boundaries prevent quiet resentment and make genuine generosity sustainable. Saying no to what drains you preserves a wholehearted yes for the work and people you value. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+      "meta": [
+        {
+          "label": "Theme",
+          "value": "Boundaries as Kindness"
+        }
+      ]
+    }
+  ]
+}
