@@ -1,6 +1,291 @@
 {
   "episodes": [
     {
+      "date": "2026-12-24",
+      "label": "Thu, 24 Dec 2026",
+      "audioUrl": "./audio/2026-12-24.mp3?v=1798072705",
+      "durationSec": 1682.74,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 24.26,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily Singapore broadcast for Thursday, 24 December 2026. Over the next half hour we bring you international headlines, 6 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflecti",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 24.26,
+          "end": 169.03,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "10 Verified Stories",
+          "body": "Now for today's international news bulletin. From Al Jazeera. Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead. Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028. From Al Jazeera. Iran war live, Houthi drones target Riyadh, 4 tankers ablaze in H",
+          "meta": [
+            {
+              "label": "Al Jazeera",
+              "value": "Malaysia’s Anwar survives Barisan Nasional ex",
+              "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Iran war live: Houthi drones target Riyadh; 4",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Myanmar to pause offensives over Christmas as",
+              "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Catherine Pollard sworn in as interim UN chie",
+              "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Zelenskyy condemns Russian strikes ahead of C",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Baby Jesus painted in a keffiyeh on Bethlehem",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Chile shuts down major copper mine amid envir",
+              "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Why are Democrats calling out Trump’s $25m Re",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "South Korean students protest ousting of Supr",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "International force to deploy to Gaza by Febr",
+              "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 169.03,
+          "end": 400.17,
+          "title": "mexican cumbia: kumbia vol 2",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "kumbia vol 2",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "cumbia-vol-2",
+              "url": "https://archive.org/details/cumbia-vol-2"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 400.17,
+          "end": 678.19,
+          "title": "mexican cumbia: grupo adixion",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "grupo adixion",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "Asta-la-piel-grupo-adixion-2015-exclusiva-sonido-fantasia-live-cuacuilco",
+              "url": "https://archive.org/details/Asta-la-piel-grupo-adixion-2015-exclusiva-sonido-fantasia-live-cuacuilco"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 678.19,
+          "end": 954.48,
+          "title": "mexican cumbia: La Guarachita De Los Carruseles ( Un Clasico)",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "La Guarachita De Los Carruseles ( Un Clasico)",
+          "body": "Performed by Sonido Sonoramico",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Sonido Sonoramico"
+            },
+            {
+              "label": "Archive",
+              "value": "la-guarachita-de-los-carruseles-un-clasico",
+              "url": "https://archive.org/details/la-guarachita-de-los-carruseles-un-clasico"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 954.48,
+          "end": 1134.48,
+          "title": "mexican cumbia: Pablo Marcos, vocalista de Sonora Llamarada",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Pablo Marcos, vocalista de Sonora Llamarada",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "PabloMarcosVocalistaDeSonoraLlamarada",
+              "url": "https://archive.org/details/PabloMarcosVocalistaDeSonoraLlamarada"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1134.48,
+          "end": 1464.48,
+          "title": "mexican cumbia: Entrevista a Ivan Hernandez",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Entrevista a Ivan Hernandez",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "EntrevistaAIvanHernandez",
+              "url": "https://archive.org/details/EntrevistaAIvanHernandez"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1464.48,
+          "end": 1605.39,
+          "title": "mexican cumbia: Entrevista Carla Ameri",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Entrevista Carla Ameri",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "EntrevistaCarlaAmeri",
+              "url": "https://archive.org/details/EntrevistaCarlaAmeri"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1605.39,
+          "end": 1645.9,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "BTS' Singapore concerts: Chen Xiuhuan gifts helper tickets, Rebecca Lim flies helper's daughter in (check the official listing for ticket pricing) · BTS tickets stolen from Ticketmaster accounts; at least $5,000 lost to scammers ($5) · BTS in Singapore: Ticket advisories, bag restrictions, concert timings and what to know before going (ch",
+          "meta": [
+            {
+              "label": "Singapore Arts",
+              "value": "BTS' Singapore concerts: Chen Xiuhuan  (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHhnM2pjeUs2SHo5RDdsa0txQ0F5UnJMSUN6MlR2MUNybmtoQ0pveXVVRHNXcXJTRUtLWWRqSjdsa3htM3dvOFd3MFZuTHd6ODNFdWtlRlpDR2R5V1o2aEw1Yjl1R3dPZ01ya21wOUhBWHFDYm1VSUk0amY2MWFGakpGQmw5MW1kQnZGYnl6UGFhWll0OThR?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS tickets stolen from Ticketmaster a ($5)",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVNfdUtzUkU4X3RqbU11RnJtR2FyOGdWaDdNRVpHWVZZbVJKYzBPS1lKZm5UcE1LRUF5R1hLdi15cVhLMVpZN3ByZHA1TTRnQ0RZV2d5YVpFQ1c3ZzlaN0JPaW1oQ1lPM2JoVDJVZUZXTVYwTlN3UEtDSnNDWHJzbzY2MUFpYU9GOXh2T3dhdUUydjJUaFJ5SXZaaUR2WlhQOHFBSGgyb2p1aEUxRmhrV0FqVV9RUQ?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS in Singapore: Ticket advisories, b (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYThVMURUVzVPTURpc2hZQ19rMnRQSXpsQS1XWFYwbl9DZ2FoaFRpbWJlek9wVncxYjZqbnN1VUZ6aEpHeUFoS0QwLVFTVG9VcXJRZzY3NlM3Tk9JaGtWQ09QRENJSjE3LVNtVUx1c1NfNkl5YnljUkcyOWJLdUVqeUtkbDdLVnpQZmxtdVIxdTd5U3Y4R2dKaXNuTHhGZGt2elpnRnlNNmxkbkFLTmNFXzc5enpmMjNvcnpwN0JGVlp5ZS1XMVE?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore Oceanarium Tickets Include A (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzQyeGpRYjhCWFU0clI1MG5MX3J1TVBvVEliNHBJaDVrZ3JBeDhVdldlcXV5STVVemhMRjFHVHpSV0E0eXhDbk5LQkpubVc1dWlnVDliM3M5ZEJ0OFN4Qm1YQVhhSmJjN2xodFJwMXgxRHpIM3pkZWxYc1dUejgtSg?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "\"The Hayley Williams Show\" (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hZXpMWUtjQTVOUUdKUWQ2X3JOVHpPS3dzREVRSFM4NThDX1N4RFRIVWpkZnM5MEIxblpGeUk0b3VrNS16NFFKWlhRdGhjWDJoaDNLNlZFYmZOQUlqTFlldXIwcw?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1645.9,
+          "end": 1662.12,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "In the middle of difficulty lies opportunity. — Albert Einstein",
+          "body": "Ruptures in the therapeutic alliance are not failures; repaired thoughtfully, they frequently produce the deepest corrective experience of treatment. When a plan stalls or shifts unexpectedly, stay curious about the stronger version waiting underneath.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "Ruptures in the therapeutic alliance are not failures; repaired t..."
+            },
+            {
+              "label": "Motivational",
+              "value": "When a plan stalls or shifts unexpectedly, stay curious about the..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1662.12,
+          "end": 1682.74,
+          "title": "Daily Closing Reflection",
+          "kicker": "CLOSING REFLECTION",
+          "heading": "Art as Emotional Calibration",
+          "body": "Daily closing reflection on Art as Emotional Calibration. Music, literature, and visual art exercise parts of perception that analytical work rarely touches. Let beauty and unfamiliar sound widen your perspective outside the clinic. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Art as Emotional Calibration"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "label": "Wed, 23 Dec 2026",
       "audioUrl": "./audio/2026-12-23.mp3?v=1797986339",
