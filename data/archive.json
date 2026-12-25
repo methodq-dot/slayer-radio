@@ -1,6 +1,291 @@
 {
   "episodes": [
     {
+      "date": "2026-12-25",
+      "label": "Fri, 25 Dec 2026",
+      "audioUrl": "./audio/2026-12-25.mp3?v=1798158707",
+      "durationSec": 1801.82,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 24.41,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily Singapore broadcast for Friday, 25 December 2026. Over the next half hour we bring you international headlines, 6 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflection",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 24.41,
+          "end": 158.93,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "10 Verified Stories",
+          "body": "Now for today's international news bulletin. From Al Jazeera. Iran war live, US says Iran ‘lying’ about tankers hitting mines in Hormuz. Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false. From Al Jazeera. In call with Macron, Iranian president rejects cyberattack accusations. Fre",
+          "meta": [
+            {
+              "label": "Al Jazeera",
+              "value": "Iran war live: US says Iran ‘lying’ about tan",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "In call with Macron, Iranian president reject",
+              "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Libya’s eastern commander hands military comm",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "What’s behind the $1 trillion US holiday shop",
+              "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "The UN’s blue helmets: Who risks their lives ",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Jerusalem Daily: Palestinians mark a muted Ch",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Raging storm leaves more than 250,000 US home",
+              "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Could temporary ceasefires lead to lasting pe",
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Al Jazeera reporter shares Christmas Eve in h",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Explosions rock former Kataib Hezbollah stron",
+              "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 158.93,
+          "end": 488.93,
+          "title": "mexican cumbia: Asociacion Sonidera en Cumbia de la Pura",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Asociacion Sonidera en Cumbia de la Pura",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "AsociacionSonideraEnCumbiaDeLaPura",
+              "url": "https://archive.org/details/AsociacionSonideraEnCumbiaDeLaPura"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 488.93,
+          "end": 634.12,
+          "title": "mexican cumbia: Los Angeles Azules de Argentina",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Los Angeles Azules de Argentina",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "LosAngelesAzulesDeArgentina",
+              "url": "https://archive.org/details/LosAngelesAzulesDeArgentina"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 634.12,
+          "end": 964.12,
+          "title": "mexican cumbia: Entrevista a Ivan Hernandez",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Entrevista a Ivan Hernandez",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "EntrevistaAIvanHernandez",
+              "url": "https://archive.org/details/EntrevistaAIvanHernandez"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 964.12,
+          "end": 1254.02,
+          "title": "mexican cumbia: Es El Amor",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Es El Amor",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "es-el-amor",
+              "url": "https://archive.org/details/es-el-amor"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1254.02,
+          "end": 1394.92,
+          "title": "mexican cumbia: Sonora Gigante I",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Sonora Gigante I",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "SonoraGiganteI",
+              "url": "https://archive.org/details/SonoraGiganteI"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1394.92,
+          "end": 1724.92,
+          "title": "mexican cumbia: Humberto Pabón",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Humberto Pabón",
+          "body": "Performed by www.cumbiadelapura.com.ar",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "www.cumbiadelapura.com.ar"
+            },
+            {
+              "label": "Archive",
+              "value": "HumbertoPabn",
+              "url": "https://archive.org/details/HumbertoPabn"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1724.92,
+          "end": 1767.4,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "BTS' Singapore concerts: Chen Xiuhuan gifts helper tickets, Rebecca Lim flies helper's daughter in (check the official listing for ticket pricing) · BTS in Singapore: Ticket advisories, bag restrictions, concert timings and what to know before going (check the official listing for ticket pricing) · Singapore Oceanarium Tickets Include Art",
+          "meta": [
+            {
+              "label": "Singapore Arts",
+              "value": "BTS' Singapore concerts: Chen Xiuhuan  (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHhnM2pjeUs2SHo5RDdsa0txQ0F5UnJMSUN6MlR2MUNybmtoQ0pveXVVRHNXcXJTRUtLWWRqSjdsa3htM3dvOFd3MFZuTHd6ODNFdWtlRlpDR2R5V1o2aEw1Yjl1R3dPZ01ya21wOUhBWHFDYm1VSUk0amY2MWFGakpGQmw5MW1kQnZGYnl6UGFhWll0OThR?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS in Singapore: Ticket advisories, b (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYThVMURUVzVPTURpc2hZQ19rMnRQSXpsQS1XWFYwbl9DZ2FoaFRpbWJlek9wVncxYjZqbnN1VUZ6aEpHeUFoS0QwLVFTVG9VcXJRZzY3NlM3Tk9JaGtWQ09QRENJSjE3LVNtVUx1c1NfNkl5YnljUkcyOWJLdUVqeUtkbDdLVnpQZmxtdVIxdTd5U3Y4R2dKaXNuTHhGZGt2elpnRnlNNmxkbkFLTmNFXzc5enpmMjNvcnpwN0JGVlp5ZS1XMVE?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore Oceanarium Tickets Include A (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzQyeGpRYjhCWFU0clI1MG5MX3J1TVBvVEliNHBJaDVrZ3JBeDhVdldlcXV5STVVemhMRjFHVHpSV0E0eXhDbk5LQkpubVc1dWlnVDliM3M5ZEJ0OFN4Qm1YQVhhSmJjN2xodFJwMXgxRHpIM3pkZWxYc1dUejgtSg?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "At least $175,000 lost to BTS concert  ($175)",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "\"The Hayley Williams Show\" (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hZXpMWUtjQTVOUUdKUWQ2X3JOVHpPS3dzREVRSFM4NThDX1N4RFRIVWpkZnM5MEIxblpGeUk0b3VrNS16NFFKWlhRdGhjWDJoaDNLNlZFYmZOQUlqTFlldXIwcw?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1767.4,
+          "end": 1781.87,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "He who has a why to live can bear almost any how. — Friedrich Nietzsche",
+          "body": "Values clarification anchors behavioural activation when motivation fades. Action follows meaning more reliably than it follows mood. Reconnect briefly with why this work matters to you before opening your calendar for the day.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "Values clarification anchors behavioural activation when motivati..."
+            },
+            {
+              "label": "Motivational",
+              "value": "Reconnect briefly with why this work matters to you before openin..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1781.87,
+          "end": 1801.82,
+          "title": "Daily Closing Reflection",
+          "kicker": "CLOSING REFLECTION",
+          "heading": "Tolerating Ambiguity Gracefully",
+          "body": "Daily closing reflection on Tolerating Ambiguity Gracefully. Most meaningful transitions pass through an in-between season where answers remain incomplete. Staying composed inside uncertainty is itself a rare and valuable skill. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Tolerating Ambiguity Gracefully"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "label": "Thu, 24 Dec 2026",
       "audioUrl": "./audio/2026-12-24.mp3?v=1798072705",
