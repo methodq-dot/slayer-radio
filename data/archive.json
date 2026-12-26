@@ -1,6 +1,291 @@
 {
   "episodes": [
     {
+      "date": "2026-12-27",
+      "label": "Sun, 27 Dec 2026",
+      "audioUrl": "./audio/2026-12-27.mp3?v=1798329235",
+      "durationSec": 1854.77,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 24.34,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily Singapore broadcast for Sunday, 27 December 2026. Over the next half hour we bring you international headlines, 6 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflection",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 24.34,
+          "end": 156.29,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "10 Verified Stories",
+          "body": "Now for today's international news bulletin. From Al Jazeera. Netanyahu rallies thousands against Israel’s new government in Tel Aviv. According to police, five officers hurt and three 'rioters' arrested after protesters clashed with security forces. From Al Jazeera. Man City beat Newcastle despite Donnarumma howler, while Brighton win ag",
+          "meta": [
+            {
+              "label": "Al Jazeera",
+              "value": "Netanyahu rallies thousands against Israel’s ",
+              "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Man City beat Newcastle despite Donnarumma ho",
+              "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "How Europe’s security organisation narrowly a",
+              "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Who are Manchester United’s top five January ",
+              "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Halal butchery in France faces online Islamop",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Israel says it targeted Hezbollah’s chief of ",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Poland and Finland report new Russian militar",
+              "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Hand signal saves pregnant domestic abuse vic",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Mexico announces seizure of 1.2 tonnes of coc",
+              "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Iraq on high alert after Kataib Hezbollah thr",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 156.29,
+          "end": 432.58,
+          "title": "mexican cumbia: La Guarachita De Los Carruseles ( Un Clasico)",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "La Guarachita De Los Carruseles ( Un Clasico)",
+          "body": "Performed by Sonido Sonoramico",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Sonido Sonoramico"
+            },
+            {
+              "label": "Archive",
+              "value": "la-guarachita-de-los-carruseles-un-clasico",
+              "url": "https://archive.org/details/la-guarachita-de-los-carruseles-un-clasico"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 432.58,
+          "end": 762.58,
+          "title": "mexican cumbia: Asociacion Sonidera en Cumbia de la Pura",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Asociacion Sonidera en Cumbia de la Pura",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "AsociacionSonideraEnCumbiaDeLaPura",
+              "url": "https://archive.org/details/AsociacionSonideraEnCumbiaDeLaPura"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 762.58,
+          "end": 907.77,
+          "title": "mexican cumbia: Los Angeles Azules de Argentina",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Los Angeles Azules de Argentina",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "LosAngelesAzulesDeArgentina",
+              "url": "https://archive.org/details/LosAngelesAzulesDeArgentina"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 907.77,
+          "end": 1202.27,
+          "title": "mexican cumbia: Mix Cumbia Mexicana",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Mix Cumbia Mexicana",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "los-angeles-azules-mi-confesion",
+              "url": "https://archive.org/details/los-angeles-azules-mi-confesion"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1202.27,
+          "end": 1532.27,
+          "title": "mexican cumbia: Entrevista a Ivan Hernandez",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Entrevista a Ivan Hernandez",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "EntrevistaAIvanHernandez",
+              "url": "https://archive.org/details/EntrevistaAIvanHernandez"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1532.27,
+          "end": 1767.84,
+          "title": "mexican cumbia: La Guera - Cumbia Sonidera (2021)",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "La Guera - Cumbia Sonidera (2021)",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "la-guera-cumbia-sonidera-2021",
+              "url": "https://archive.org/details/la-guera-cumbia-sonidera-2021"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1767.84,
+          "end": 1819.8,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "BTS' Singapore concerts: Chen Xiuhuan gifts helper tickets, Rebecca Lim flies helper's daughter in (check the official listing for ticket pricing) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 (check the official listing for ticket pricing) · At least $175,000 lost to BTS conce",
+          "meta": [
+            {
+              "label": "Singapore Arts",
+              "value": "BTS' Singapore concerts: Chen Xiuhuan  (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHhnM2pjeUs2SHo5RDdsa0txQ0F5UnJMSUN6MlR2MUNybmtoQ0pveXVVRHNXcXJTRUtLWWRqSjdsa3htM3dvOFd3MFZuTHd6ODNFdWtlRlpDR2R5V1o2aEw1Yjl1R3dPZ01ya21wOUhBWHFDYm1VSUk0amY2MWFGakpGQmw5MW1kQnZGYnl6UGFhWll0OThR?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS Singapore concert tickets linked t (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "At least $175,000 lost to BTS concert  ($175)",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore Oceanarium Tickets Include A (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzQyeGpRYjhCWFU0clI1MG5MX3J1TVBvVEliNHBJaDVrZ3JBeDhVdldlcXV5STVVemhMRjFHVHpSV0E0eXhDbk5LQkpubVc1dWlnVDliM3M5ZEJ0OFN4Qm1YQVhhSmJjN2xodFJwMXgxRHpIM3pkZWxYc1dUejgtSg?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore Art Week 2027: SEA’s Largest (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBa0FVX3lxTE50ZU5XTzlONzNTUU4tcldhSmUwczlQamMyd1BlcG10b0FfeG44LU1xQ3RZN09oMGVQTHhwQlZCTUdrRzNpb29hRVVoLW0yRXM1S3gzaTZvX1lqRUZvSHBZNDRoYjNfNG9OV2pJ?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1819.8,
+          "end": 1832.79,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "Feelings are much like waves, we cannot stop them from coming, but we can choose which ones to surf. — Jonatan Martensson",
+          "body": "Naming an emotion accurately reduces limbic reactivity and creates cognitive distance between feeling an impulse and acting on it. Let passing frustration remain a signal rather than a steering wheel today.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "Naming an emotion accurately reduces limbic reactivity and create..."
+            },
+            {
+              "label": "Motivational",
+              "value": "Let passing frustration remain a signal rather than a steering wh..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1832.79,
+          "end": 1854.77,
+          "title": "Daily Closing Reflection",
+          "kicker": "CLOSING REFLECTION",
+          "heading": "Global Context, Local Grounding",
+          "body": "Daily closing reflection on Global Context, Local Grounding. Staying informed about the wider world sharpens judgement, yet daily wellbeing is lived in your immediate neighbourhood, conversations, and routines. Balance broad awareness with local presence. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Global Context, Local Grounding"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "label": "Sat, 26 Dec 2026",
       "audioUrl": "./audio/2026-12-26.mp3?v=1798244648",
