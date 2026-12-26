@@ -1,6 +1,270 @@
 {
   "episodes": [
     {
+      "date": "2026-12-26",
+      "label": "Sat, 26 Dec 2026",
+      "audioUrl": "./audio/2026-12-26.mp3?v=1798244648",
+      "durationSec": 1647.42,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 24.5,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily Singapore broadcast for Saturday, 26 December 2026. Over the next half hour we bring you international headlines, 5 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflecti",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 24.5,
+          "end": 151.54,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "10 Verified Stories",
+          "body": "Now for today's international news bulletin. From Al Jazeera. Pro-unification parties agree to form Northern Cyprus government. This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification. From Al Jazeera. AI Disaster Deadlines. Four powerful people put a date on an AI disaster, a",
+          "meta": [
+            {
+              "label": "Al Jazeera",
+              "value": "Pro-unification parties agree to form Norther",
+              "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "AI Disaster Deadlines",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Brazil swelters on Christmas Day as Rio hits ",
+              "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Iran threatens US AI infrastructure if war re",
+              "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Analyst criticises closure of Al Jazeera in P",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "UK homeless remain on streets despite PM’s fe",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Christmas gifts bring cheer to children with ",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Ukrainians fear renewed attacks as Christmas ",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "As Trump again threatens Iran, what are the w",
+              "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Pakistan shuts Al Jazeera bureau in Islamabad",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 151.54,
+          "end": 429.56,
+          "title": "mexican cumbia: grupo adixion",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "grupo adixion",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "Asta-la-piel-grupo-adixion-2015-exclusiva-sonido-fantasia-live-cuacuilco",
+              "url": "https://archive.org/details/Asta-la-piel-grupo-adixion-2015-exclusiva-sonido-fantasia-live-cuacuilco"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 429.56,
+          "end": 628.06,
+          "title": "mexican cumbia: La Guera - Cumbia Sonidera (2021)",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "La Guera - Cumbia Sonidera (2021)",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "la-guera-cumbia-sonidera-2021",
+              "url": "https://archive.org/details/la-guera-cumbia-sonidera-2021"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 628.06,
+          "end": 904.36,
+          "title": "mexican cumbia: La Guarachita De Los Carruseles ( Un Clasico)",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "La Guarachita De Los Carruseles ( Un Clasico)",
+          "body": "Performed by Sonido Sonoramico",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Sonido Sonoramico"
+            },
+            {
+              "label": "Archive",
+              "value": "la-guarachita-de-los-carruseles-un-clasico",
+              "url": "https://archive.org/details/la-guarachita-de-los-carruseles-un-clasico"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 904.36,
+          "end": 1234.36,
+          "title": "mexican cumbia: Entrevista Grupo Bronco",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Entrevista Grupo Bronco",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "EntrevistaGrupoBronco",
+              "url": "https://archive.org/details/EntrevistaGrupoBronco"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1234.36,
+          "end": 1564.36,
+          "title": "mexican cumbia: Humberto Pabón",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Humberto Pabón",
+          "body": "Performed by www.cumbiadelapura.com.ar",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "www.cumbiadelapura.com.ar"
+            },
+            {
+              "label": "Archive",
+              "value": "HumbertoPabn",
+              "url": "https://archive.org/details/HumbertoPabn"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1564.36,
+          "end": 1612.31,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 (check the official listing for ticket pricing) · At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows ($175) · Singapore Oceanarium Tickets Include Art Show Jan. 19 to 25 (check the official listing ",
+          "meta": [
+            {
+              "label": "Singapore Arts",
+              "value": "BTS Singapore concert tickets linked t (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "At least $175,000 lost to BTS concert  ($175)",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore Oceanarium Tickets Include A (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzQyeGpRYjhCWFU0clI1MG5MX3J1TVBvVEliNHBJaDVrZ3JBeDhVdldlcXV5STVVemhMRjFHVHpSV0E0eXhDbk5LQkpubVc1dWlnVDliM3M5ZEJ0OFN4Qm1YQVhhSmJjN2xodFJwMXgxRHpIM3pkZWxYc1dUejgtSg?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore Art Week 2027: SEA’s Largest (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBa0FVX3lxTE50ZU5XTzlONzNTUU4tcldhSmUwczlQamMyd1BlcG10b0FfeG44LU1xQ3RZN09oMGVQTHhwQlZCTUdrRzNpb29hRVVoLW0yRXM1S3gzaTZvX1lqRUZvSHBZNDRoYjNfNG9OV2pJ?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore events: Week of Nov 13 - htt (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZk9LYkYycFlfNjh6N2J2T2hGUU0wVUpvcjB3MXRvZU5IZTBWSFA2R1IxZTdHU0ZEc0VTV0VLNWhlbUt6SWJ4ZGZjblp5cnhHZkh3Umo4ZTM5eFpxdEppdHd1SEt6d0ttZ2ZwZDhmQmxXcFdKZkpGdw?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1612.31,
+          "end": 1629.04,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "The privilege of a lifetime is to become who you truly are. — Carl Jung",
+          "body": "Individuation asks clients to separate inherited expectations from their own lived convictions, often requiring patience with uncertainty. Your career and voice are still evolving. Give yourself permission to build boldly rather than repeating old templates.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "Individuation asks clients to separate inherited expectations fro..."
+            },
+            {
+              "label": "Motivational",
+              "value": "Your career and voice are still evolving. Give yourself permissio..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1629.04,
+          "end": 1647.42,
+          "title": "Daily Closing Reflection",
+          "kicker": "CLOSING REFLECTION",
+          "heading": "Quiet Consistency",
+          "body": "Daily closing reflection on Quiet Consistency. Breakthroughs capture headlines, yet lasting mastery comes from ordinary days repeated with care. Show up steadily for the habits that align with who you are becoming. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Quiet Consistency"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "label": "Fri, 25 Dec 2026",
       "audioUrl": "./audio/2026-12-25.mp3?v=1798158707",
