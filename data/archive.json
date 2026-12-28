@@ -1,6 +1,312 @@
 {
   "episodes": [
     {
+      "date": "2026-12-28",
+      "label": "Mon, 28 Dec 2026",
+      "audioUrl": "./audio/2026-12-28.mp3?v=1798416524",
+      "durationSec": 1847.8,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 24.17,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily Singapore broadcast for Monday, 28 December 2026. Over the next half hour we bring you international headlines, 7 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflection",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 24.17,
+          "end": 160.61,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "10 Verified Stories",
+          "body": "Now for today's international news bulletin. From Al Jazeera. Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return. One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister. From Al Jazeera. Boat accident in Ecuador kills at least six during El Nino-fuelled storm",
+          "meta": [
+            {
+              "label": "Al Jazeera",
+              "value": "Deadly riots rock Bangladesh ahead of Sheikh ",
+              "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Boat accident in Ecuador kills at least six d",
+              "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Arsenal draw at relegation-threated Crystal P",
+              "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Gaza doctor Hussam Abu Safia enters third yea",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Serbia’s student-backed Saicic projected to w",
+              "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Trump threatens US remittance ban to stop all",
+              "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Houthis launch 14 ballistic missiles, drones ",
+              "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Can Iraq’s PM bring armed factions under gove",
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Sudan declares Ethiopia an aggressor state ov",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "CARICOM offers to mediate between Cuba and th",
+              "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 160.61,
+          "end": 301.51,
+          "title": "mexican cumbia: Sonora Gigante I",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Sonora Gigante I",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "SonoraGiganteI",
+              "url": "https://archive.org/details/SonoraGiganteI"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 301.51,
+          "end": 631.51,
+          "title": "mexican cumbia: Entrevista Grupo Bronco",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Entrevista Grupo Bronco",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "EntrevistaGrupoBronco",
+              "url": "https://archive.org/details/EntrevistaGrupoBronco"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 631.51,
+          "end": 870.05,
+          "title": "mexican cumbia: kumbia vol 2",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "kumbia vol 2",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "cumbia-vol-2",
+              "url": "https://archive.org/details/cumbia-vol-2"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 870.05,
+          "end": 1050.09,
+          "title": "mexican cumbia: Pablo Marcos, vocalista de Sonora Llamarada",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Pablo Marcos, vocalista de Sonora Llamarada",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "PabloMarcosVocalistaDeSonoraLlamarada",
+              "url": "https://archive.org/details/PabloMarcosVocalistaDeSonoraLlamarada"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1050.09,
+          "end": 1329.84,
+          "title": "mexican cumbia: Sonora Gigante II",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Sonora Gigante II",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "SonoraGiganteIi",
+              "url": "https://archive.org/details/SonoraGiganteIi"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1329.84,
+          "end": 1475.03,
+          "title": "mexican cumbia: Los Angeles Azules de Argentina",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Los Angeles Azules de Argentina",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "LosAngelesAzulesDeArgentina",
+              "url": "https://archive.org/details/LosAngelesAzulesDeArgentina"
+            }
+          ]
+        },
+        {
+          "id": "m7",
+          "type": "music",
+          "start": 1475.03,
+          "end": 1764.93,
+          "title": "mexican cumbia: Es El Amor",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Es El Amor",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "es-el-amor",
+              "url": "https://archive.org/details/es-el-amor"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1764.93,
+          "end": 1815.4,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 (check the official listing for ticket pricing) · At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows ($175) · BTS' Singapore concerts: Chen Xiuhuan gifts helper tickets, Rebecca Lim flies helper's d",
+          "meta": [
+            {
+              "label": "Singapore Arts",
+              "value": "BTS Singapore concert tickets linked t (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "At least $175,000 lost to BTS concert  ($175)",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS' Singapore concerts: Chen Xiuhuan  (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHhnM2pjeUs2SHo5RDdsa0txQ0F5UnJMSUN6MlR2MUNybmtoQ0pveXVVRHNXcXJTRUtLWWRqSjdsa3htM3dvOFd3MFZuTHd6ODNFdWtlRlpDR2R5V1o2aEw1Yjl1R3dPZ01ya21wOUhBWHFDYm1VSUk0amY2MWFGakpGQmw5MW1kQnZGYnl6UGFhWll0OThR?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore Art Week 2027: SEA’s Largest (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBa0FVX3lxTE50ZU5XTzlONzNTUU4tcldhSmUwczlQamMyd1BlcG10b0FfeG44LU1xQ3RZN09oMGVQTHhwQlZCTUdrRzNpb29hRVVoLW0yRXM1S3gzaTZvX1lqRUZvSHBZNDRoYjNfNG9OV2pJ?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore events: Week of Nov 13 - htt (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZk9LYkYycFlfNjh6N2J2T2hGUU0wVUpvcjB3MXRvZU5IZTBWSFA2R1IxZTdHU0ZEc0VTV0VLNWhlbUt6SWJ4ZGZjblp5cnhHZkh3Umo4ZTM5eFpxdEppdHd1SEt6d0ttZ2ZwZDhmQmxXcFdKZkpGdw?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1815.4,
+          "end": 1828.89,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "Courage is not the absence of fear, but rather the assessment that something else is more important than fear. — Franklin D. Roosevelt",
+          "body": "Effective exposure work relies on helping clients move toward what matters while fear is still present, rather than waiting for confidence first. You do not need complete certainty to take the next meaningful step forward.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "Effective exposure work relies on helping clients move toward wha..."
+            },
+            {
+              "label": "Motivational",
+              "value": "You do not need complete certainty to take the next meaningful st..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1828.89,
+          "end": 1847.8,
+          "title": "Daily Closing Reflection",
+          "kicker": "CLOSING REFLECTION",
+          "heading": "Releasing Yesterday's Noise",
+          "body": "Daily closing reflection on Releasing Yesterday's Noise. Yesterday's friction has already finished teaching what it could. Carrying it forward only taxes today's clarity. Begin fresh with what is genuinely in front of you. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Releasing Yesterday's Noise"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "label": "Sun, 27 Dec 2026",
       "audioUrl": "./audio/2026-12-27.mp3?v=1798329235",
