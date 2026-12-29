@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-29",
+  "label": "Tue, 29 Dec 2026",
+  "audioUrl": "./audio/2026-12-29.mp3?v=1798513779",
+  "durationSec": 1776.31,
+  "segments": [
+    {
+      "id": "intro",
+      "type": "station",
+      "start": 0.0,
+      "end": 24.38,
+      "title": "Slayer Opening",
+      "kicker": "01 · OPENING",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily Singapore broadcast for Tuesday, 29 December 2026. Over the next half hour we bring you international headlines, 5 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflectio",
+      "meta": [
+        {
+          "label": "Broadcast",
+          "value": "07:00 SGT"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "start": 24.38,
+      "end": 155.28,
+      "title": "International News Bulletin",
+      "kicker": "02 · INTERNATIONAL NEWS",
+      "heading": "10 Verified Stories",
+      "body": "Now for today's international news bulletin. From Al Jazeera. Asia’s stock markets climb, shrugging off US strikes on Cuba. Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks. From Al Jazeera. Thousands flee Sudan border fighting as Ethiopia tensions rise. UN chief warns of 'devastating",
+      "meta": [
+        {
+          "label": "Al Jazeera",
+          "value": "Asia’s stock markets climb, shrugging off US ",
+          "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Thousands flee Sudan border fighting as Ethio",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Eastern Libya’s new military commander Saddam",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "What does the US stand to gain from attacking",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Southern Australia warned of ‘catastrophic’ b",
+          "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Trump blames Cuba for funding Black Lives Mat",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Morocco’s Israel ties face public opposition ",
+          "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Why did the US attack Cuba?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "US strikes Cuba live: Havana slams imperial a",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "British couple imprisoned in Iran plead for i",
+          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "type": "music",
+      "start": 155.28,
+      "end": 425.18,
+      "title": "mexican cumbia: ME PONES EN TENSION -GRUPO VELEROS",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "ME PONES EN TENSION -GRUPO VELEROS",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "MePonesEnTension-grupoVeleros",
+          "url": "https://archive.org/details/MePonesEnTension-grupoVeleros"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "type": "music",
+      "start": 425.18,
+      "end": 755.18,
+      "title": "mexican cumbia: Asociacion Sonidera en Cumbia de la Pura",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Asociacion Sonidera en Cumbia de la Pura",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "AsociacionSonideraEnCumbiaDeLaPura",
+          "url": "https://archive.org/details/AsociacionSonideraEnCumbiaDeLaPura"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "type": "music",
+      "start": 755.18,
+      "end": 1085.18,
+      "title": "mexican cumbia: Humberto Pabón",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Humberto Pabón",
+      "body": "Performed by www.cumbiadelapura.com.ar",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "www.cumbiadelapura.com.ar"
+        },
+        {
+          "label": "Archive",
+          "value": "HumbertoPabn",
+          "url": "https://archive.org/details/HumbertoPabn"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "type": "music",
+      "start": 1085.18,
+      "end": 1415.18,
+      "title": "mexican cumbia: Entrevista a Ivan Hernandez",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Entrevista a Ivan Hernandez",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "EntrevistaAIvanHernandez",
+          "url": "https://archive.org/details/EntrevistaAIvanHernandez"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "type": "music",
+      "start": 1415.18,
+      "end": 1691.47,
+      "title": "mexican cumbia: La Guarachita De Los Carruseles ( Un Clasico)",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "La Guarachita De Los Carruseles ( Un Clasico)",
+      "body": "Performed by Sonido Sonoramico",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Sonido Sonoramico"
+        },
+        {
+          "label": "Archive",
+          "value": "la-guarachita-de-los-carruseles-un-clasico",
+          "url": "https://archive.org/details/la-guarachita-de-los-carruseles-un-clasico"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "type": "events",
+      "start": 1691.47,
+      "end": 1742.5,
+      "title": "Singapore Arts & Cultural Guide",
+      "kicker": "SINGAPORE ARTS",
+      "heading": "5 Events This Week",
+      "body": "Upcoming Concerts And Festivals In Singapore: Dates, Venues And Tickets (check the official listing for ticket pricing) · At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows ($175) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 (check the offic",
+      "meta": [
+        {
+          "label": "Singapore Arts",
+          "value": "Upcoming Concerts And Festivals In Sin (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "At least $175,000 lost to BTS concert  ($175)",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "BTS Singapore concert tickets linked t (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "BTS' Singapore concerts: Chen Xiuhuan  (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHhnM2pjeUs2SHo5RDdsa0txQ0F5UnJMSUN6MlR2MUNybmtoQ0pveXVVRHNXcXJTRUtLWWRqSjdsa3htM3dvOFd3MFZuTHd6ODNFdWtlRlpDR2R5V1o2aEw1Yjl1R3dPZ01ya21wOUhBWHFDYm1VSUk0amY2MWFGakpGQmw5MW1kQnZGYnl6UGFhWll0OThR?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "Singapore Art Week 2027: SEA’s Largest (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBhgFBVV95cUxNLWZQOE9SY21ld3dhV3pVUE1lQ3hseXN6a1NBN0piWkZybzFLQkpJcjVmNUFfbHBGVTJ4dFdfc2hhTXFZR08tTU43NXFITXZIOWROVnVOODJaSmhqUEwxQ3hQYUhqZXVIYWxtdWNRUnBPZUFFUW9PeVZqcC1WelhYbjRoeUZEQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "type": "psych",
+      "start": 1742.5,
+      "end": 1757.66,
+      "title": "Personal Psychological Reinforcement",
+      "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+      "heading": "The good life is a process, not a state of being. It is a direction, not a destination. — Carl Rogers",
+      "body": "Clients who measure recovery solely by symptom elimination often overlook quiet gains in flexibility, humour, and relational warmth. Notice the direction you are moving in today rather than grading yourself against a distant finish line.",
+      "meta": [
+        {
+          "label": "Clinical",
+          "value": "Clients who measure recovery solely by symptom elimination often ..."
+        },
+        {
+          "label": "Motivational",
+          "value": "Notice the direction you are moving in today rather than grading ..."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "start": 1757.66,
+      "end": 1776.31,
+      "title": "Daily Closing Reflection",
+      "kicker": "CLOSING REFLECTION",
+      "heading": "The Value of Play",
+      "body": "Daily closing reflection on The Value of Play. Playfulness is not the opposite of seriousness, it is what keeps serious minds flexible, inventive, and resilient. Make room for something today purely because you enjoy it. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+      "meta": [
+        {
+          "label": "Theme",
+          "value": "The Value of Play"
+        }
+      ]
+    }
+  ]
+}
