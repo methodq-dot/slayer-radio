@@ -1,6 +1,270 @@
 {
   "episodes": [
     {
+      "date": "2026-12-30",
+      "label": "Wed, 30 Dec 2026",
+      "audioUrl": "./audio/2026-12-30.mp3?v=1798594146",
+      "durationSec": 1736.15,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 24.26,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily Singapore broadcast for Wednesday, 30 December 2026. Over the next half hour we bring you international headlines, 5 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflect",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 24.26,
+          "end": 168.07,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "10 Verified Stories",
+          "body": "Now for today's international news bulletin. From Al Jazeera. Muslims in German town to lose prayer space after AfD resolution. Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease. From Al Jazeera. ‘Keeps hope alive’, A year of seeking accountability for US foreign policy. As 2026 s",
+          "meta": [
+            {
+              "label": "Al Jazeera",
+              "value": "Muslims in German town to lose prayer space a",
+              "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "‘Keeps hope alive’: A year of seeking account",
+              "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Mahamid Arabs fleeing Niger raise tensions al",
+              "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Iran war live: Trump says Tehran ‘desperate’ ",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Astronauts complete spacewalk to repair ISS c",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Manchester City draw at Everton to stumble in",
+              "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "What roles did Marco Rubio and Pete Hegseth p",
+              "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Iran warns Seoul over expanding naval operati",
+              "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Zelenskyy warns Russia planning significant N",
+              "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Palestinian-American father held in Israel’s ",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 168.07,
+          "end": 450.01,
+          "title": "mexican cumbia: TUS MENTIRAS - CUMBIA",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "TUS MENTIRAS - CUMBIA",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial",
+              "url": "https://archive.org/details/tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 450.01,
+          "end": 780.01,
+          "title": "mexican cumbia: Entrevista Grupo Bronco",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Entrevista Grupo Bronco",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "EntrevistaGrupoBronco",
+              "url": "https://archive.org/details/EntrevistaGrupoBronco"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 780.01,
+          "end": 1058.03,
+          "title": "mexican cumbia: grupo adixion",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "grupo adixion",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "Asta-la-piel-grupo-adixion-2015-exclusiva-sonido-fantasia-live-cuacuilco",
+              "url": "https://archive.org/details/Asta-la-piel-grupo-adixion-2015-exclusiva-sonido-fantasia-live-cuacuilco"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 1058.03,
+          "end": 1388.03,
+          "title": "mexican cumbia: Asociacion Sonidera en Cumbia de la Pura",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Asociacion Sonidera en Cumbia de la Pura",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "AsociacionSonideraEnCumbiaDeLaPura",
+              "url": "https://archive.org/details/AsociacionSonideraEnCumbiaDeLaPura"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1388.03,
+          "end": 1650.25,
+          "title": "mexican cumbia: La Novia Emferma",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "La Novia Emferma",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "GrupoEclipseLaNoviaEmferma",
+              "url": "https://archive.org/details/GrupoEclipseLaNoviaEmferma"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1650.25,
+          "end": 1703.56,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "Things To Do On New Year’s Eve In Singapore In 2026: Concerts, Fireworks And More (check the official listing for ticket pricing) · At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows ($175) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 (check",
+          "meta": [
+            {
+              "label": "Singapore Arts",
+              "value": "Things To Do On New Year’s Eve In Sing (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "At least $175,000 lost to BTS concert  ($175)",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS Singapore concert tickets linked t (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore Art Week 2027: SEA’s Largest (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBhgFBVV95cUxNLWZQOE9SY21ld3dhV3pVUE1lQ3hseXN6a1NBN0piWkZybzFLQkpJcjVmNUFfbHBGVTJ4dFdfc2hhTXFZR08tTU43NXFITXZIOWROVnVOODJaSmhqUEwxQ3hQYUhqZXVIYWxtdWNRUnBPZUFFUW9PeVZqcC1WelhYbjRoeUZEQQ?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS Arirang Singapore: At least $175k  ($175)",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xQUVTbmRoRHZFdHhta3drRmt6MFo4UnlaVXhLblh4U2xjTlFJR2dzNWtfakxJQmdWMUR1MGp6eDAwUUNRV3ZKV0V4WEhwTUZxaXhraG9GUXN1VnIwa1JDLXNXejdnSnptMk1HYUZ1OGVJWVZPc3c?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1703.56,
+          "end": 1717.76,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "When we are no longer able to change a situation, we are challenged to change ourselves. — Viktor Frankl",
+          "body": "Differentiating controllable effort from uncontrollable outcomes protects both clients and clinicians from chronic burnout. Direct your energy today toward the levers that actually belong to you, and set the rest down cleanly.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "Differentiating controllable effort from uncontrollable outcomes ..."
+            },
+            {
+              "label": "Motivational",
+              "value": "Direct your energy today toward the levers that actually belong t..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1717.76,
+          "end": 1736.15,
+          "title": "Daily Closing Reflection",
+          "kicker": "CLOSING REFLECTION",
+          "heading": "Separating Worth from Output",
+          "body": "Daily closing reflection on Separating Worth from Output. Productivity fluctuates with sleep, seasons, and circumstance, yet personal worth remains steady. Let your pace be humane without losing your edge. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Separating Worth from Output"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "label": "Tue, 29 Dec 2026",
       "audioUrl": "./audio/2026-12-29.mp3?v=1798513779",
