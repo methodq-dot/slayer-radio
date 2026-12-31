@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-31",
+  "label": "Thu, 31 Dec 2026",
+  "audioUrl": "./audio/2026-12-31.mp3?v=1798679658",
+  "durationSec": 1651.36,
+  "segments": [
+    {
+      "id": "intro",
+      "type": "station",
+      "start": 0.0,
+      "end": 24.41,
+      "title": "Slayer Opening",
+      "kicker": "01 · OPENING",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily Singapore broadcast for Thursday, 31 December 2026. Over the next half hour we bring you international headlines, 6 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflecti",
+      "meta": [
+        {
+          "label": "Broadcast",
+          "value": "07:00 SGT"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "start": 24.41,
+      "end": 151.7,
+      "title": "International News Bulletin",
+      "kicker": "02 · INTERNATIONAL NEWS",
+      "heading": "10 Verified Stories",
+      "body": "Now for today's international news bulletin. From Al Jazeera. Israeli drone strikes Syrian passenger bus in north Lebanon. An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah. From Al Jazeera. Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan. This is a ",
+      "meta": [
+        {
+          "label": "Al Jazeera",
+          "value": "Israeli drone strikes Syrian passenger bus in",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Al Jazeera cameraman killed in drone strike o",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "California hit with record breaking storm, im",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Why does Gadarif matter in Sudan’s war?",
+          "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Hong Kong lights up skies with its largest-ev",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Iran war live: More tankers catch fire after ",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Israeli president condemns racism after attac",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Liverpool come back to rout 10-man Aston Vill",
+          "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "How are Cubans reacting to the US attack on H",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Sudan presents UN with evidence of drone atta",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "type": "music",
+      "start": 151.7,
+      "end": 348.82,
+      "title": "mexican cumbia: A.B Quintanilla y Los Kumbia Kings - Lo Mejor De... 2016",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "A.B Quintanilla y Los Kumbia Kings - Lo Mejor De... 2016",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "A.bQuintanillaYLosKumbiaKings-LoMejorDe...2016",
+          "url": "https://archive.org/details/A.bQuintanillaYLosKumbiaKings-LoMejorDe...2016"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "type": "music",
+      "start": 348.82,
+      "end": 553.11,
+      "title": "mexican cumbia: 2004 - Aroma De Mujer - Me Puse Perfume",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "2004 - Aroma De Mujer - Me Puse Perfume",
+      "body": "Performed by Aroma De Mujer",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Aroma De Mujer"
+        },
+        {
+          "label": "Archive",
+          "value": "aroma-de-mujer-me-puse-perfume-2004",
+          "url": "https://archive.org/details/aroma-de-mujer-me-puse-perfume-2004"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "type": "music",
+      "start": 553.11,
+      "end": 835.05,
+      "title": "mexican cumbia: TUS MENTIRAS - CUMBIA",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "TUS MENTIRAS - CUMBIA",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial",
+          "url": "https://archive.org/details/tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "type": "music",
+      "start": 835.05,
+      "end": 1047.98,
+      "title": "mexican cumbia: La Guera - Cumbia Sonidera (2021)",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "La Guera - Cumbia Sonidera (2021)",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "la-guera-cumbia-sonidera-2021",
+          "url": "https://archive.org/details/la-guera-cumbia-sonidera-2021"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "type": "music",
+      "start": 1047.98,
+      "end": 1337.88,
+      "title": "mexican cumbia: Es El Amor",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Es El Amor",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "es-el-amor",
+          "url": "https://archive.org/details/es-el-amor"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "type": "music",
+      "start": 1337.88,
+      "end": 1567.52,
+      "title": "mexican cumbia: kumbia vol 2",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "kumbia vol 2",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "cumbia-vol-2",
+          "url": "https://archive.org/details/cumbia-vol-2"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "type": "events",
+      "start": 1567.52,
+      "end": 1619.36,
+      "title": "Singapore Arts & Cultural Guide",
+      "kicker": "SINGAPORE ARTS",
+      "heading": "5 Events This Week",
+      "body": "Upcoming Concerts And Festivals In Singapore: Dates, Venues And Tickets (check the official listing for ticket pricing) · At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows ($175) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 (check the offic",
+      "meta": [
+        {
+          "label": "Singapore Arts",
+          "value": "Upcoming Concerts And Festivals In Sin (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "At least $175,000 lost to BTS concert  ($175)",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "BTS Singapore concert tickets linked t (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "Singapore Art Week 2027: SEA’s Largest (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBhgFBVV95cUxNLWZQOE9SY21ld3dhV3pVUE1lQ3hseXN6a1NBN0piWkZybzFLQkpJcjVmNUFfbHBGVTJ4dFdfc2hhTXFZR08tTU43NXFITXZIOWROVnVOODJaSmhqUEwxQ3hQYUhqZXVIYWxtdWNRUnBPZUFFUW9PeVZqcC1WelhYbjRoeUZEQQ?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "BTS Arirang Singapore: At least $175k  ($175)",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xQUVTbmRoRHZFdHhta3drRmt6MFo4UnlaVXhLblh4U2xjTlFJR2dzNWtfakxJQmdWMUR1MGp6eDAwUUNRV3ZKV0V4WEhwTUZxaXhraG9GUXN1VnIwa1JDLXNXejdnSnptMk1HYUZ1OGVJWVZPc3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "type": "psych",
+      "start": 1619.36,
+      "end": 1634.08,
+      "title": "Personal Psychological Reinforcement",
+      "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+      "heading": "Do not believe everything you think. — Allan Lokos",
+      "body": "Cognitive defusion helps clients treat automatic thoughts as passing mental events rather than absolute verdicts about themselves or the future. Treat harsh self-talk as background noise today, not as an accurate performance review.",
+      "meta": [
+        {
+          "label": "Clinical",
+          "value": "Cognitive defusion helps clients treat automatic thoughts as pass..."
+        },
+        {
+          "label": "Motivational",
+          "value": "Treat harsh self-talk as background noise today, not as an accura..."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "start": 1634.08,
+      "end": 1651.36,
+      "title": "Daily Closing Reflection",
+      "kicker": "CLOSING REFLECTION",
+      "heading": "Depth Over Speed",
+      "body": "Daily closing reflection on Depth Over Speed. Rushing through meaningful conversations or creative work strips away nuance. Choosing depth on one important task today beats skimming across ten. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+      "meta": [
+        {
+          "label": "Theme",
+          "value": "Depth Over Speed"
+        }
+      ]
+    }
+  ]
+}
