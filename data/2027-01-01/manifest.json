@@ -1,0 +1,306 @@
+{
+  "date": "2027-01-01",
+  "label": "Fri, 01 Jan 2027",
+  "audioUrl": "./audio/2027-01-01.mp3?v=1798767164",
+  "durationSec": 1759.19,
+  "segments": [
+    {
+      "id": "intro",
+      "type": "station",
+      "start": 0.0,
+      "end": 24.24,
+      "title": "Slayer Opening",
+      "kicker": "01 · OPENING",
+      "heading": "Good Morning — This is Slayer",
+      "body": "Good morning. This is Slayer, your daily Singapore broadcast for Friday, 01 January 2027. Over the next half hour we bring you international headlines, 7 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflection.",
+      "meta": [
+        {
+          "label": "Broadcast",
+          "value": "07:00 SGT"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "start": 24.24,
+      "end": 160.13,
+      "title": "International News Bulletin",
+      "kicker": "02 · INTERNATIONAL NEWS",
+      "heading": "10 Verified Stories",
+      "body": "Now for today's international news bulletin. From Al Jazeera. Betting on the Cuba strike, What we know. US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack. From Al Jazeera. Kenya aid cuts deepen refugee hunger. More than 625,000 refugees risk losing food assistance as funding runs sho",
+      "meta": [
+        {
+          "label": "Al Jazeera",
+          "value": "Betting on the Cuba strike: What we know",
+          "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Kenya aid cuts deepen refugee hunger",
+          "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "US raises tariffs on Canadian autos from 25 t",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Iranian foreign minister says Tehran ‘ready f",
+          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Danes brave icy North Sea for New Year’s Eve ",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Iran war live: Tehran warns of ‘immediate’ re",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "China’s Xi urges Taiwanese to support ‘reunif",
+          "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "DR Congo, rebel alliance announce ‘humanitari",
+          "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "Trump taps EPA chief Lee Zeldin as acting US ",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
+        },
+        {
+          "label": "Al Jazeera",
+          "value": "UN condemns drone strike that killed Al Jazee",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "type": "music",
+      "start": 160.13,
+      "end": 395.94,
+      "title": "mexican cumbia: A.B Quintanilla y Los Kumbia Kings - Lo Mejor De... 2016",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "A.B Quintanilla y Los Kumbia Kings - Lo Mejor De... 2016",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "A.bQuintanillaYLosKumbiaKings-LoMejorDe...2016",
+          "url": "https://archive.org/details/A.bQuintanillaYLosKumbiaKings-LoMejorDe...2016"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "type": "music",
+      "start": 395.94,
+      "end": 675.68,
+      "title": "mexican cumbia: Sonora Gigante II",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Sonora Gigante II",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "SonoraGiganteIi",
+          "url": "https://archive.org/details/SonoraGiganteIi"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "type": "music",
+      "start": 675.68,
+      "end": 820.87,
+      "title": "mexican cumbia: Los Angeles Azules de Argentina",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Los Angeles Azules de Argentina",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "LosAngelesAzulesDeArgentina",
+          "url": "https://archive.org/details/LosAngelesAzulesDeArgentina"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "type": "music",
+      "start": 820.87,
+      "end": 1050.51,
+      "title": "mexican cumbia: kumbia vol 2",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "kumbia vol 2",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "cumbia-vol-2",
+          "url": "https://archive.org/details/cumbia-vol-2"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "type": "music",
+      "start": 1050.51,
+      "end": 1340.42,
+      "title": "mexican cumbia: Es El Amor",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Es El Amor",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "es-el-amor",
+          "url": "https://archive.org/details/es-el-amor"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "type": "music",
+      "start": 1340.42,
+      "end": 1481.32,
+      "title": "mexican cumbia: Entrevista Carla Ameri",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "Entrevista Carla Ameri",
+      "body": "Performed by Archive Artist",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Archive Artist"
+        },
+        {
+          "label": "Archive",
+          "value": "EntrevistaCarlaAmeri",
+          "url": "https://archive.org/details/EntrevistaCarlaAmeri"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "type": "music",
+      "start": 1481.32,
+      "end": 1680.04,
+      "title": "mexican cumbia: De Aquí A La Luna 1",
+      "kicker": "MUSIC — MEXICAN CUMBIA",
+      "heading": "De Aquí A La Luna 1",
+      "body": "Performed by Corazón colombiano",
+      "meta": [
+        {
+          "label": "Artist",
+          "value": "Corazón colombiano"
+        },
+        {
+          "label": "Archive",
+          "value": "de-aqui-a-la-luna-1",
+          "url": "https://archive.org/details/de-aqui-a-la-luna-1"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "type": "events",
+      "start": 1680.04,
+      "end": 1727.58,
+      "title": "Singapore Arts & Cultural Guide",
+      "kicker": "SINGAPORE ARTS",
+      "heading": "5 Events This Week",
+      "body": "Upcoming Concerts And Festivals In Singapore: Dates, Venues And Tickets (check the official listing for ticket pricing) · At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows ($175) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 (check the offic",
+      "meta": [
+        {
+          "label": "Singapore Arts",
+          "value": "Upcoming Concerts And Festivals In Sin (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "At least $175,000 lost to BTS concert  ($175)",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "BTS Singapore concert tickets linked t (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "Singapore Art Week 2027: SEA’s Largest (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBa0FVX3lxTE50ZU5XTzlONzNTUU4tcldhSmUwczlQamMyd1BlcG10b0FfeG44LU1xQ3RZN09oMGVQTHhwQlZCTUdrRzNpb29hRVVoLW0yRXM1S3gzaTZvX1lqRUZvSHBZNDRoYjNfNG9OV2pJ?oc=5"
+        },
+        {
+          "label": "Singapore Arts",
+          "value": "Singapore events: Week of Nov 13 - htt (check the official listing for ticket pricing)",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZk9LYkYycFlfNjh6N2J2T2hGUU0wVUpvcjB3MXRvZU5IZTBWSFA2R1IxZTdHU0ZEc0VTV0VLNWhlbUt6SWJ4ZGZjblp5cnhHZkh3Umo4ZTM5eFpxdEppdHd1SEt6d0ttZ2ZwZDhmQmxXcFdKZkpGdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "type": "psych",
+      "start": 1727.58,
+      "end": 1741.74,
+      "title": "Personal Psychological Reinforcement",
+      "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+      "heading": "Empathy is about finding echoes of another person in yourself. — Mohsin Hamid",
+      "body": "Attuned listening requires balancing emotional resonance with firm boundaries so you remain steady rather than absorbed by distress. Your warmth is a strength, and protecting your own energy ensures you can keep sharing it sustainably.",
+      "meta": [
+        {
+          "label": "Clinical",
+          "value": "Attuned listening requires balancing emotional resonance with fir..."
+        },
+        {
+          "label": "Motivational",
+          "value": "Your warmth is a strength, and protecting your own energy ensures..."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "start": 1741.74,
+      "end": 1759.19,
+      "title": "Daily Closing Reflection",
+      "kicker": "CLOSING REFLECTION",
+      "heading": "Noticing Quiet Wins",
+      "body": "Daily closing reflection on Noticing Quiet Wins. The mind scans effortlessly for what remains unfinished. Pause tonight to name two small things that went quietly right, and let them register fully. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+      "meta": [
+        {
+          "label": "Theme",
+          "value": "Noticing Quiet Wins"
+        }
+      ]
+    }
+  ]
+}
