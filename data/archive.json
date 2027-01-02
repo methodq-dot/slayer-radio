@@ -1,6 +1,291 @@
 {
   "episodes": [
     {
+      "date": "2027-01-02",
+      "label": "Sat, 02 Jan 2027",
+      "audioUrl": "./audio/2027-01-02.mp3?v=1798853293",
+      "durationSec": 1687.22,
+      "segments": [
+        {
+          "id": "intro",
+          "type": "station",
+          "start": 0.0,
+          "end": 24.19,
+          "title": "Slayer Opening",
+          "kicker": "01 · OPENING",
+          "heading": "Good Morning — This is Slayer",
+          "body": "Good morning. This is Slayer, your daily Singapore broadcast for Saturday, 02 January 2027. Over the next half hour we bring you international headlines, 6 curated music tracks spanning your selected genres, a guide to arts and cultural events in Singapore, quote-based clinical and motivational reinforcement, and a daily closing reflectio",
+          "meta": [
+            {
+              "label": "Broadcast",
+              "value": "07:00 SGT"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "type": "news",
+          "start": 24.19,
+          "end": 165.58,
+          "title": "International News Bulletin",
+          "kicker": "02 · INTERNATIONAL NEWS",
+          "heading": "10 Verified Stories",
+          "body": "Now for today's international news bulletin. From Al Jazeera. California hit by flash floods on New Year’s Day. A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides. From Al Jazeera. Uganda’s Mount Elgon families fight to keep their land. Residents facing eviction over lands",
+          "meta": [
+            {
+              "label": "Al Jazeera",
+              "value": "California hit by flash floods on New Year’s ",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Uganda’s Mount Elgon families fight to keep t",
+              "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Explosions reported in Tel Aviv and Jerusalem",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Iran war live: US, Israel launch fresh air st",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Trump says US and Israel have resumed strikes",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Missile alerts issued across Ukraine after Ne",
+              "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Celebration and fear collide on Cuba’s revolu",
+              "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "US and Israel launch joint attack on Iran, Te",
+              "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "UK migrant crossings fall to lowest level in ",
+              "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera",
+              "value": "Did Iran supply Cuba with drones? What we kno",
+              "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "music",
+          "start": 165.58,
+          "end": 445.32,
+          "title": "mexican cumbia: Sonora Gigante II",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Sonora Gigante II",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "SonoraGiganteIi",
+              "url": "https://archive.org/details/SonoraGiganteIi"
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "music",
+          "start": 445.32,
+          "end": 727.26,
+          "title": "mexican cumbia: TUS MENTIRAS - CUMBIA",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "TUS MENTIRAS - CUMBIA",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial",
+              "url": "https://archive.org/details/tus-mentiras-videoclip-oficial-grupo-cumbia-nova-oficial"
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "music",
+          "start": 727.26,
+          "end": 872.45,
+          "title": "mexican cumbia: Los Angeles Azules de Argentina",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Los Angeles Azules de Argentina",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "LosAngelesAzulesDeArgentina",
+              "url": "https://archive.org/details/LosAngelesAzulesDeArgentina"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "type": "music",
+          "start": 872.45,
+          "end": 1068.78,
+          "title": "mexican cumbia: kumbia vol 2",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "kumbia vol 2",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "cumbia-vol-2",
+              "url": "https://archive.org/details/cumbia-vol-2"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "type": "music",
+          "start": 1068.78,
+          "end": 1398.78,
+          "title": "mexican cumbia: Entrevista a Ivan Hernandez",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "Entrevista a Ivan Hernandez",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "EntrevistaAIvanHernandez",
+              "url": "https://archive.org/details/EntrevistaAIvanHernandez"
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "type": "music",
+          "start": 1398.78,
+          "end": 1606.58,
+          "title": "mexican cumbia: A.B Quintanilla y Los Kumbia Kings - Lo Mejor De... 2016",
+          "kicker": "MUSIC — MEXICAN CUMBIA",
+          "heading": "A.B Quintanilla y Los Kumbia Kings - Lo Mejor De... 2016",
+          "body": "Performed by Archive Artist",
+          "meta": [
+            {
+              "label": "Artist",
+              "value": "Archive Artist"
+            },
+            {
+              "label": "Archive",
+              "value": "A.bQuintanillaYLosKumbiaKings-LoMejorDe...2016",
+              "url": "https://archive.org/details/A.bQuintanillaYLosKumbiaKings-LoMejorDe...2016"
+            }
+          ]
+        },
+        {
+          "id": "arts",
+          "type": "events",
+          "start": 1606.58,
+          "end": 1654.12,
+          "title": "Singapore Arts & Cultural Guide",
+          "kicker": "SINGAPORE ARTS",
+          "heading": "5 Events This Week",
+          "body": "Upcoming Concerts And Festivals In Singapore: Dates, Venues And Tickets (check the official listing for ticket pricing) · At least $175,000 lost to BTS concert ticket scams since June ahead of Singapore shows ($175) · BTS Singapore concert tickets linked to unauthorised resale and scalping voided, up for purchase on Dec 1 (check the offic",
+          "meta": [
+            {
+              "label": "Singapore Arts",
+              "value": "Upcoming Concerts And Festivals In Sin (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk15bGxsWkFxQ0NFSEhXTi1WZ0JIdXZVTThCSEo1RXZJd0VOT0NreGZuVlFYcXoxeUxaYUV6VnY0VS05S3l1ZXNzemFaZ1JmR1VwWmwwekZoVzE4REhEUGtGeXlVQi0tVjJGSzhrR1VmVkZJTlE4REJ1bXpxLTVtdDZFWGF4OUI2TGJDakpOakNCLVlyczhUaEtkc1VGNHRwUjdlVUh2cExrMTE5?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "At least $175,000 lost to BTS concert  ($175)",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0N3TnVOUnJsOHlMeVpFTDdJOXBObkVjVEFyZU1Fck5KVWhNYllUQTdCbnFlZTdyZHNDWDdRTXdUWkZPRHk5RzJaN05DcUhuUlZDUW5qX2NFMEp5Nk5BcWhKT3VpSHlya1RYZHV3YnJNd1ptbFpJQ1NCNVRka1F6Wll4LXFhUVE4Q0hHU2tHZGprUWtMekdWUTBXTFFRM2FCQmVoYm5nUHhOSGhJZ2U2OG1jcmU2NWRwOWJyaXhrcmI?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "BTS Singapore concert tickets linked t (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkFUX1Rtdlh5NVZmTGZ2bGNoVUZkaFV2Q1EySHItWUpPaXlqeFhuQjB2cTVHMEZ3cUhuaGJjX1pyWFdQdm5ncFUwcUxuZ0tIUW56Y0c5X09MNWwxRjBEeDVtdkQ5aWhaMGVjTjQwOXlXQUZabU5SRjhwYUFzOUpNamNiQ21nNndpS0hnYmdGNE8wRU9qaC1RMU1vdlZaeTVRa1h5V2RNOEwxNEowQUIwdUtsX2ZIa0U?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore Art Week 2027: SEA’s Largest (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTg4YVpyOXA4aE51dHF0OXVCWl9Tcm9CWWRHU1djV05Ea0o5eG9qZVY1OHRaOE1OWEJrNjJGMXFMVmNyWUFGOUJQNlljaTk0clJpY0pIc3FxMGJqX0pRMFFBdHBnQdIBa0FVX3lxTE50ZU5XTzlONzNTUU4tcldhSmUwczlQamMyd1BlcG10b0FfeG44LU1xQ3RZN09oMGVQTHhwQlZCTUdrRzNpb29hRVVoLW0yRXM1S3gzaTZvX1lqRUZvSHBZNDRoYjNfNG9OV2pJ?oc=5"
+            },
+            {
+              "label": "Singapore Arts",
+              "value": "Singapore events: Week of Nov 13 - htt (check the official listing for ticket pricing)",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZk9LYkYycFlfNjh6N2J2T2hGUU0wVUpvcjB3MXRvZU5IZTBWSFA2R1IxZTdHU0ZEc0VTV0VLNWhlbUt6SWJ4ZGZjblp5cnhHZkh3Umo4ZTM5eFpxdEppdHd1SEt6d0ttZ2ZwZDhmQmxXcFdKZkpGdw?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "type": "psych",
+          "start": 1654.12,
+          "end": 1668.88,
+          "title": "Personal Psychological Reinforcement",
+          "kicker": "CLINICAL & MOTIVATIONAL REINFORCEMENT",
+          "heading": "Everything that irritates us about others can lead us to an understanding of ourselves. — Carl Jung",
+          "body": "Interpersonal friction often illuminates unspoken boundaries, unmet needs, or rigid rules worth exploring with honest curiosity. When something catches your patience today, treat it as useful data rather than a detour.",
+          "meta": [
+            {
+              "label": "Clinical",
+              "value": "Interpersonal friction often illuminates unspoken boundaries, unm..."
+            },
+            {
+              "label": "Motivational",
+              "value": "When something catches your patience today, treat it as useful da..."
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "type": "closing",
+          "start": 1668.88,
+          "end": 1687.22,
+          "title": "Daily Closing Reflection",
+          "kicker": "CLOSING REFLECTION",
+          "heading": "Adaptability as Strength",
+          "body": "Daily closing reflection on Adaptability as Strength. Plans shift, tools break, and timelines move. The real measure of competence is how smoothly you recalibrate without losing momentum or humour. Thank you for listening to Slayer. Have a grounded, steady day ahead.",
+          "meta": [
+            {
+              "label": "Theme",
+              "value": "Adaptability as Strength"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "label": "Fri, 01 Jan 2027",
       "audioUrl": "./audio/2027-01-01.mp3?v=1798767164",
